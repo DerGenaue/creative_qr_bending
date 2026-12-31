@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creative_qr_bending"
+version = "0.1.0"
+description = "Picture-like QR codes that surprisingly still scan: solver, damage check and phone simulation"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Daniel (DerGenaue)" }]
+dependencies = [
+    "numpy>=1.26",
+    "pillow>=10",
+    "opencv-python-headless>=4.9",
+    "zxing-cpp>=3.0",
+    "cairosvg>=2.7",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+zbar = ["pyzbar>=0.1.9"]  # also needs the zbar library, see readers.py
+
+[tool.setuptools]
+packages = ["creative_qr_bending", "creative_qr_bending.java"]
+
+[tool.setuptools.package-data]
+"creative_qr_bending" = ["*.mjs"]
+"creative_qr_bending.java" = ["*.java"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

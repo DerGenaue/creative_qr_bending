@@ -1,7 +1,7 @@
 """Simulate scanner apps: would a phone read this code from a screen?
 
 How far to trust it. The simulation was tuned to one phone and one monitor and compared with
-31 codes that a person scanned there (see data/phone_tests.csv).
+codes that a person scanned there (see data/phone_live_artworks.csv).
 - Codes at normal size: fast / unreliable / fails is usually right. In the first test round
   the share of successful tries was within a third of the real one for 93% of the codes, in a
   second round that was not used for tuning for 81%.

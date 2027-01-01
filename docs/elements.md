@@ -168,7 +168,7 @@ It sits beside the bottom-left corner marker, and is often called the *dark modu
 **But don't**
 
 - invert only a part of the code. If the markers, half of the code or a large area inside is swapped, no scanner reads it.
-- leave out the dark border on a light page. Without it, only WeChat can read the code. One point is enough in our tests, more is safer.
+- leave out the dark border on a light page. Without it, WeChat was the only library in our test that could read the code. One point is enough in our tests, more is safer.
 - forget that bloom makes light corner markers *wider*. In our simulated screen photos, markers drawn 6.6 wide instead of 7 read much better in ZXing and jsQR. Take that as a starting value.
 - use it where people scan with all kinds of apps.
 

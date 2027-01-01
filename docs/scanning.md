@@ -127,22 +127,22 @@ So a failure in a strict app doesn't mean the code is broken. It does show you w
 
 ## 7. Other libraries
 
-We ran 25 of our pictures through more open-source readers, as clean image files at five sizes. A picture counts if it was read at one size or more.
+We ran 20 pictures through more open-source readers, as clean image files at five sizes: 15 artworks, five of them in two versions. A picture counts if it was read at one size or more.
 
 | Reader | Pictures read | Used for |
 |---|---|---|
-| zxing-cpp | 25 | apps, many languages |
-| WeChat reader (in OpenCV's "contrib" package, without its neural networks) | 25 | Python, C++ |
-| zxing-js, html5-qrcode | 24 | websites |
-| jsQR | 22 | websites |
-| qr-scanner | 22 | websites |
-| zbar | 11 | Python, Linux |
-| paulmillr/qr | 6 | websites |
+| zxing-cpp | 20 | apps, many languages |
+| WeChat reader (in OpenCV's "contrib" package, without its neural networks) | 20 | Python, C++ |
+| zxing-js, html5-qrcode | 19 | websites |
+| qr-scanner | 19 | websites |
+| jsQR | 18 | websites |
+| zbar | 9 | Python, Linux |
+| paulmillr/qr | 4 | websites |
 | OpenCV's built-in reader | 2 | Python, C++ |
 | quirc | 2 | small devices |
 | rqrr | 0 | Rust |
 
-**The cheapest improvement:** make the dot in each small marker exactly 1 point wide. Ours were up to 1.25. With only this change, jsQR and zxing-js read all 25. zxing-cpp and zbar got slightly worse.
+**The cheapest improvement:** make the dot in each small marker exactly 1 point wide. Ours were up to 1.25. With only this change, jsQR and zxing-js read all 20. zxing-cpp and zbar got slightly worse.
 
 There is one exception. When the bottom-right small marker is a bright ring on a dark background, a dot of about 1.2 was better in our phone simulation. With 1.0, four of our pictures got clearly worse. The likely reason is ordinary [blur](#3-what-the-camera-does-to-your-code): the bright ring swells in the photo and closes the small dot. Once this marker is lost, the whole grid shifts. The effect was there without any bloom.
 
@@ -152,7 +152,7 @@ There is one exception. When the bottom-right small marker is a bright ring on a
 - **Points:** it averages over each whole square instead of looking at the middle. It also judges dark only against the close surroundings, so large dark areas turn white.
 - **Corners:** it looks for the sharp corners of square markers. On a round marker it lands about 1.5 points too far inside.
 
-We checked this in a build of OpenCV where each of these steps can be corrected. With all three corrected, it read 23 of the 25. The last two also needed their format information repaired.
+We checked this in a build of OpenCV where each of these steps can be corrected. With all three corrected, it read 18 of the 20. The last two, both versions of the raked sand, also needed their format information repaired.
 
 If you must support OpenCV, keep the corners square, the dotted line intact and the points nearly full squares. The last one takes away most of the freedom, so we decided against it.
 
@@ -166,9 +166,9 @@ Most people scan with an app whose code is closed. This is what we could find ou
 | **iPhone apps using Apple's Vision** | [Based on machine learning since iOS 16](https://developer.apple.com/videos/play/wwdc2022/10024/), and reads inverted codes since iOS 17. In a [simulation by a QR code seller](https://threedollarqrcode.com/research/), round corner markers read from nearly as far away as square ones, but a star in the centre from less than half the distance. |
 | **Android apps using Google's ML Kit** | A small neural network and Google's own reader. [Google says](https://github.com/googlesamples/mlkit/issues/459) it needs a quiet zone. |
 | **Android's quick settings scanner** (our test) | Part of Google Play services on that phone. Very tolerant: from a screen it read at once an inverted code, points only 0.35 wide, round corner markers with a centre 2 or 4 wide, and a code with no light border on a dark page. In a longer test with 105 codes, it only failed on extremes: contrast of 1.25:1, two colours of equal brightness, points a third of a width off centre, corner markers clearly too small or too big, flower-shaped ones, and both copies of the size information destroyed. Corner markers turned by 15° took 23 seconds. It zooms in by itself when it seems to see a code but can't read it; Google [describes this](https://developers.google.com/ml-kit/vision/barcode-scanning/android) for its ML Kit. So zooming without a result points to the reading, not to the finding. |
-| **Google Lens** (our test) | Nearly as tolerant as the quick settings scanner. Among the same codes, it only failed on round corner markers with a centre 2 wide and on corner markers turned by 15°. In a longer test with 67 codes, it mostly failed on the same extremes as that scanner, plus a gap in the ring of the corner markers. |
+| **Google Lens** (our test) | Nearly as tolerant as the quick settings scanner. Among the same codes, it only failed on round corner markers with a centre 2 wide and on corner markers turned by 15°. In a longer test with 67 codes, it mostly failed on the same extremes as that scanner. It also missed a code with a gap in the corner marker ring facing the next marker, and one where a copy of the format information named another mask. Each of these was tried only once. |
 | **Sony camera app** (our test) | Tolerant about points, strict about corners. From a screen it read at once an inverted code, points only 0.35 wide and round corner markers with a centre 4 wide. It didn't read a centre only 2 wide, a star in the centre, a ring of 12 dots, a hole in the centre, a gap in the ring, contrast of 2:1, a tilt of 45°, or a code with no light border on a dark page. Without the bottom-right small marker it was unreliable: sometimes slow, mostly nothing. It behaves like ZXing with inversion switched on: in a second test, ZXing in our phone simulation predicted 23 of 24 changes correctly, 11 of the 12 failures included. So ZXing is a good stand-in for it, though we don't know what is really inside. |
-| **Chrome's built-in reader** (our test) | Web pages can use it on Android. It read inverted codes and most odd corner markers, but as clean pictures it failed on all the others in the row above, and on most of our artworks. So it doesn't tell you what the quick settings scanner can read. |
+| **Chrome's built-in reader** (our test) | Web pages can use it on Android. It read inverted codes and, as clean pictures, also a star or a heart in the centre, a ring of 12 dots and a contrast of 2:1. It failed on points only 0.35 wide, round corner markers with a centre 2 or 4 wide, a hole in the centre, a gap facing the next marker, corner markers turned by 15°, a code with no light border on a dark page, and most of our artworks. So it doesn't tell you what the quick settings scanner can read. |
 | **Huawei's Scan Kit** | Three neural networks, and a filter against screen patterns. |
 | **Samsung camera, WhatsApp, Instagram, banking apps** | Nothing useful is public. |
 
@@ -233,14 +233,14 @@ You see which presets the code passes, how small and how blurred it can get for 
 - **Only a few rules are fixed.** They are the ones where the shape decides: quirc and OpenCV look for sharp corners, and OpenCV counts the dotted lines. Contrast, the size of the points and damage have no rule. The test pictures show whether they are good enough, and the check only names them to explain a failure.
 - **Blur is a share of the whole code, not of a point.** So a fine grid has a harder time by itself.
 - **A reader passes if it reads 5 of 24 simulated camera pictures.** A live scanner sees several pictures per second, and one good one is enough.
-- **The quiet zone in balanced and loose** may come from a light page around the picture. Without any light border on a dark page, the code fails.
+- **The quiet zone in balanced and loose** may come from a light page around the picture. Without any light border on a dark page, the code fails this check. On the phone, the quick settings scanner and Google Lens still read such codes (4 of 4 tries each), but Binary Eye, the Sony camera app and QR Scanner (PFA) never did (0 of 9 together).
 - **Missing readers are never counted as passed.** They are listed as skipped, and the preset stays "unknown". quirc is the hardest to install, see [`readers.py`](../creative_qr_bending/readers.py). You can also leave it out: `--rule readers=ZXing,zxing-cpp,zbar,OpenCV`.
 - **The bottom-right small marker** gets its own line. If ZXing misses it, the grid is off by up to several points in that corner, and that is worse than any blur.
 
 **What is measured, and what is chosen.** All values in the table are chosen. These measurements guided us:
 
 - **Strict:** plain black and white codes up to 53 × 53 have to pass. With a blur of 1%, no library read a plain 53 × 53 code in our test pictures, because that is half a point. At the chosen values, all five read it, quirc in only about 4 of 10 pictures.
-- **Loose and balanced:** set so that they fit the [phone results](../data) of our artworks. Loose agrees with 20 of 23 pictures shown large, balanced with 7 of 8 shown small. These are the same results that we used to choose the values, so expect a bit less for yours.
+- **Loose and balanced:** set so that they fit the [phone results](../data) of our artworks. Loose agrees with 18 of 20 pictures shown large, balanced with 7 of 8 shown small. These are the same results that we used to choose the values, so expect a bit less for yours.
 - **A check with other codes:** 67 plain codes, each with one or a few changes, on the camera app of one Sony Xperia 1 VI. It read 32 of the 33 that pass balanced, and 41 of the 51 that pass loose. Balanced is careful: the phone also read 16 of the 34 that fail it.
 - **Looking beside the middle:** in our simulated photos, ZXing typically missed the middle by 0.06 to 0.16 points. All our pictures below 0.1, except one, were slow or unreliable on the phone at some point.
 

@@ -96,7 +96,7 @@ class Reader:
         answer = self._process.stdout.readline().decode()
         if not answer:
             raise RuntimeError("ZXing stopped unexpectedly")
-        return answer.rstrip("\n").split("\x01")
+        return answer.rstrip("\r\n").split("\x01")
 
     def read(self, grey, inverted=False):
         """Everything found: a list of (format, text)."""

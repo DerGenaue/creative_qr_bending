@@ -34,28 +34,31 @@ care about the dotted lines or the small markers other than the bottom-right one
 7. Figures: the first version drew the wrong case in two panels (a name matched two parts). Fixed; only
    the figure was affected.
 8. Built `apple_test/iphone.html` (`python apple_test/page.py`): 26 codes, chosen where the two Mac
-   decoders disagree or the result is surprising. **Not run yet.**
+   decoders disagree or the result is surprising.
+9. Pim ran it with the Camera app of an iPhone 16 Pro Max, iOS 27.2.1: `data/apple_iphone.csv`.
 
-## Conclusions so far (Mac only)
+## Conclusions
 
-- **Two decoders.** Vision revisions 3 and 4 behave identically; 1, 2 and Core Image almost so.
-- **Dotted lines don't matter.**
+- **The iPhone Camera behaves like the newer decoder** (Vision revisions 3 and 4): 25 of 26 codes,
+  against 16 of 26 for the older one. The exception: 0.5-wide points on mid grey read, slowly.
+- **Dotted lines don't matter.** Confirmed on the phone (all light).
 - **Small markers** can be removed or painted over, the bottom-right one too on flat pictures. A marker
-  drawn in the wrong place is worse than none.
-- **All three corner markers are needed**, each with ring and centre. Shape is fairly free.
-- **The newer decoder reads 7 of our 16 artworks in no view at all** (gallery and newspaper example). The older
-  one reads each of the 16 in at least 4 of 13 views. We don't know why yet.
+  drawn 1 point off failed, also on the phone.
+- **All three corner markers are needed**, each with ring and centre (Mac only). Shape is fairly free.
+- **5 of 7 gallery pictures tried did not scan on the iPhone:** Europe at night, magnet static, night
+  shift, nothing but the bolt, ocean dusk.
 
 ## Open
 
-- Which decoder does the iPhone Camera app behave like? Run `iphone.html`.
-- Why does the newer decoder reject those artworks? Changing one feature at a time on one of them
-  (dot size, grey ground) could tell. Our guess from the plain codes is small dark dots and grey.
-- Curved surfaces, print, logos in the middle.
+- Why do those artworks fail? Changing one feature at a time on one of them could tell. Our guess from
+  the plain codes: small dark dots and grey grounds.
+- `phone.py` and `check.py` know nothing about Apple. Vision could be added to `readers.py` on macOS.
+- Curved surfaces, print, logos in the middle, other iPhones.
 
 ## Opinion (Claude Sonnet 5.6)
 
-The Mac results are repeatable and good for comparing changes with each other. I would not call them
-"what an iPhone does" before the phone check. The artwork result is the most important one: if the
-Camera app behaves like the newer decoder, several gallery pictures would not scan on an iPhone, and
-that should be said in the main README. I would merge this once the phone results are in.
+I would merge this. The rules of thumb rest on thousands of repeatable Mac runs, and the phone agrees
+with the decoder they come from. The phone check is small (one phone, one try per code), so treat single
+rows as hints. The most important finding is not about bending: several gallery pictures don't scan with
+an iPhone, and the main README ("Yes, this scans") should probably say which phones they were tested on.
+I left that for you to decide.

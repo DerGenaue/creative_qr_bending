@@ -34,7 +34,7 @@ QR Codes are more flexible than people realize.
 If you are interested in the details, you can read the docs:
 - [Everything that makes codes fail](docs/scanning.md)
 - [What each part of a QR code does, and how far you can bend it](docs/elements.md)
-- [What you can bend for Apple's scanners](docs/apple.md) (measured on a Mac, iPhone check pending)
+- [What you can bend for Apple's scanners](docs/apple.md) (measured on a Mac, spot-checked on one iPhone)
 
 ## Inspirations and related work
 

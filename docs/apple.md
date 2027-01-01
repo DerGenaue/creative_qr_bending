@@ -1,25 +1,69 @@
 # What you can bend for Apple's scanners
 
-**Status: measured on a Mac only. Not yet checked with an iPhone camera.**
+**The iPhone Camera app behaves like Apple's newer detector.** When in doubt, go by the "New decoder"
+columns below.
 
-Apple's QR detectors, run on picture files on macOS 26.6.2. For what each part of a code is, see
+Measured with Apple's detectors on picture files (macOS 26.6.2), then checked with the Camera app of an
+iPhone 16 Pro Max (iOS 27.2.1) on 26 of the codes. For what each part of a code is, see
 [the elements of a QR code](elements.md). All sizes are in points.
 
 ## Two decoders
 
-| Here called | Vision revisions and APIs that behaved that way |
-|---|---|
-| **Old** | `VNDetectBarcodesRequest` revisions 1 and 2, Core Image `CIDetector` |
-| **New** | `VNDetectBarcodesRequest` revisions 3 and 4 (4 is the default) |
+| Here called | Vision revisions and APIs that behaved that way | iPhone agreed on |
+|---|---|---|
+| **Old** | `VNDetectBarcodesRequest` revisions 1 and 2, Core Image `CIDetector` | 16 of 26 |
+| **New** | `VNDetectBarcodesRequest` revisions 3 and 4 (4 is the default) | 25 of 26 |
+
+"Agreed" means the phone read a code that the detector read in half of its views or more, and didn't
+read one that the detector read in fewer. The one exception to New: small dots on mid grey, which the
+phone read slowly.
 
 We infer two decoders from behaviour: revisions 3 and 4 gave identical results on all 9,802 pictures,
-revisions 1, 2 and Core Image differed on one. We don't know which of them the iPhone Camera app
-behaves like. **To be safe, design for both.**
+revisions 1, 2 and Core Image differed on one.
 
 - **New** forgives more: low contrast, corner marker proportions, turned or odd shapes.
-- **Old** forgives small dots and points on a grey ground, and reads far more of our artworks.
+- **Old** forgives small dots and points on a grey ground, and reads far more of our artworks. Apps that
+  still use it may exist.
 
-## Rules of thumb (good for both)
+## iPhone check
+
+One try per code, from a monitor, in random order.
+
+<!-- iphone -->
+| Code | Grid | iPhone | Old decoder | New decoder |
+|---|---|---|---|---|
+| magnet_iron_filings_static | artwork | ❌ no | 11/13 | 0/13 |
+| windscreen_wiper | artwork | ✅ at once | 5/13 | 9/13 |
+| all light | 97 | ✅ at once | 19/26 | 20/26 |
+| gap in ring facing next marker | 45 | ❌ no | 0/26 | 0/26 |
+| nothing_but_the_bolt | artwork | ❌ no | 9/13 | 0/13 |
+| plain code | 97 | ✅ at once | 19/26 | 20/26 |
+| 0.5 wide on mid grey | 97 | ✅ takes a while | 16/26 | 4/26 |
+| liquid | artwork | ✅ at once | 12/13 | 12/13 |
+| ocean_dusk | artwork | ❌ no | 10/13 | 0/13 |
+| moved diagonally by 1 | 45 | ❌ no | 0/26 | 0/26 |
+| round | 45 | ✅ at once | 24/26 | 24/26 |
+| 0 points | 45 | ✅ at once | 24/26 | 24/26 |
+| 25% dark | 45 | ❌ no | 2/26 | 1/26 |
+| plain code | 45 | ✅ at once | 24/26 | 24/26 |
+| heart centre | 69 | ✅ at once | 12/26 | 19/26 |
+| night_shift_truck | artwork | ❌ no | 8/13 | 0/13 |
+| turned 15 degrees | 45 | ✅ at once | 15/26 | 20/26 |
+| noise | 97 | ✅ at once | 18/26 | 20/26 |
+| europe_at_night | artwork | ❌ no | 7/13 | 0/13 |
+| blank | 97 | ✅ at once | 19/26 | 20/26 |
+| moved diagonally by 1 | 45 | ❌ no | 4/26 | 3/26 |
+| contrast 1.25:1 | 45 | ✅ at once | 6/26 | 24/26 |
+| ring 0.5 thick, centre 3 | 45 | ✅ at once | 4/26 | 18/26 |
+| unreadable on purpose | 45 | ❌ no | 0/26 | 0/26 |
+| inverted | 45 | ✅ at once | 22/26 | 23/26 |
+| dark points as dots 0.3 | 69 | ❌ no | 14/26 | 4/26 |
+<!-- end -->
+
+The last two columns are Mac views read. **Five of the seven artworks tried did not scan:** Europe at
+night, magnet (static), night shift, nothing but the bolt and ocean dusk. Windscreen wiper and liquid did.
+
+## Rules of thumb (safe for both)
 
 | Part | What you can do |
 |---|---|
@@ -34,7 +78,7 @@ behaves like. **To be safe, design for both.**
 | **Format information** | One copy may be destroyed. Not both. |
 | **Size information** | One copy may be destroyed. Not both, and they must not state a wrong size. |
 | **Points** | Keep them 0.8 wide or more, and within 0.15 of their place. |
-| **Contrast** | 3:1 or more. Two colours of equal brightness don't work. |
+| **Contrast** | 3:1 or more is safe for both. The iPhone also read 1.25:1 here. |
 | **Inverted, mirrored** | Read, by both. |
 
 ![Corner marker examples](images/apple-corners.png)
@@ -278,8 +322,8 @@ Views read, out of 13 each (3 clean sizes, turned, tilted, blurred, 6 simulated 
 
 ## How far to trust this
 
-- **No iPhone yet.** These are macOS libraries on picture files. The Camera app may differ, and iOS may
-  ship other versions.
+- **One iPhone, one screen, one try per code.** Most of the tables are macOS libraries on picture files.
+  Other iPhones and iOS versions may differ.
 - **The photos are simulated** with [`sim.py`](../creative_qr_bending/sim.py), which was fitted to a Sony
   phone. It has only 3 hand positions per size.
 - **One change at a time.** A real picture has many small weaknesses, and they add up.
@@ -295,6 +339,7 @@ Needs a Mac with the Swift command line tools, Node.js and `pip install .`. Take
 python apple_test/run.py                # writes data/apple_mac*.csv
 python apple_test/summary.py --write    # updates the tables above
 python apple_test/figures.py            # the example pictures
+python apple_test/page.py               # iphone.html: open it, scan with a phone, save the CSV
 ```
 
 If Swift complains that the SDK is not supported, point `SDKROOT` at an older one in

@@ -47,6 +47,10 @@ def tables():
         rows = [(c, cell(score(r, OLD)), cell(score(r, NEW))) for (p, c), r in changes.items() if p == part]
         out[part] = table(["Change", "Old decoder", "New decoder"], rows)
     art = group(load("apple_mac_artworks.csv"), "artwork")
+    phone = load("apple_iphone.csv")
+    out["iphone"] = table(["Code", "Grid", "iPhone", "Old decoder", "New decoder"], [
+        (r["change"], r["points_per_side"] or "artwork",
+         "❌ no" if r["read"] == "no" else f"✅ {r['speed']}", r["mac_classic"], r["mac_new"]) for r in phone])
     out["artworks"] = table(["Artwork", "Old decoder", "New decoder"], [
         (name, *(f"{sum(r[e] == 'yes' for r in rows)} of {len(rows)}" for e in (OLD, NEW)))
         for (name,), rows in art.items()])

@@ -1,0 +1,1297 @@
+corner_marker,points_per_side,pixels_per_point,turned_degrees,code,zxing_java,zxing_cpp_local,zxing_cpp_global,wechat,jsqr,zbar,quirc,opencv,opencv_aruco
+square,37,3,0,1,yes,yes,yes,yes,yes,yes,yes,yes,yes
+square,37,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+square,37,3,20,1,yes,yes,yes,yes,yes,yes,yes,yes,yes
+square,37,3,20,2,yes,yes,yes,yes,yes,yes,yes,yes,yes
+square,37,3,45,1,yes,yes,yes,yes,yes,yes,yes,yes,no
+square,37,3,45,2,yes,yes,yes,yes,yes,yes,no,yes,no
+square,37,4.8,0,1,yes,yes,yes,yes,yes,yes,yes,yes,yes
+square,37,4.8,0,2,yes,yes,yes,yes,yes,yes,yes,yes,yes
+square,37,4.8,20,1,yes,yes,yes,yes,yes,yes,yes,yes,yes
+square,37,4.8,20,2,yes,yes,yes,yes,yes,yes,no,yes,yes
+square,37,4.8,45,1,yes,yes,yes,yes,yes,yes,yes,yes,yes
+square,37,4.8,45,2,yes,yes,yes,yes,yes,yes,yes,yes,yes
+square,69,3,0,1,yes,yes,yes,yes,yes,yes,no,yes,yes
+square,69,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+square,69,3,20,1,yes,yes,yes,yes,yes,yes,no,yes,yes
+square,69,3,20,2,yes,yes,yes,yes,yes,yes,yes,yes,yes
+square,69,3,45,1,no,yes,yes,yes,no,yes,yes,yes,no
+square,69,3,45,2,no,yes,yes,yes,no,yes,no,no,no
+square,69,4.8,0,1,yes,yes,yes,yes,yes,yes,yes,no,yes
+square,69,4.8,0,2,yes,yes,yes,yes,yes,yes,yes,yes,yes
+square,69,4.8,20,1,yes,yes,yes,yes,yes,yes,yes,no,yes
+square,69,4.8,20,2,yes,yes,yes,yes,yes,yes,no,yes,yes
+square,69,4.8,45,1,no,yes,yes,yes,no,yes,no,yes,yes
+square,69,4.8,45,2,yes,yes,yes,yes,yes,yes,no,yes,yes
+square,97,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+square,97,3,0,2,no,yes,yes,yes,no,yes,no,no,no
+square,97,3,20,1,yes,yes,yes,yes,no,yes,no,no,no
+square,97,3,20,2,yes,yes,yes,yes,yes,yes,no,no,no
+square,97,3,45,1,yes,yes,yes,yes,no,yes,no,no,no
+square,97,3,45,2,no,yes,yes,yes,no,yes,no,no,no
+square,97,4.8,0,1,yes,yes,yes,yes,yes,yes,no,yes,yes
+square,97,4.8,0,2,no,yes,yes,yes,no,yes,yes,yes,yes
+square,97,4.8,20,1,yes,yes,yes,yes,yes,yes,no,yes,yes
+square,97,4.8,20,2,yes,yes,yes,yes,yes,yes,no,no,no
+square,97,4.8,45,1,yes,yes,yes,yes,yes,yes,no,no,no
+square,97,4.8,45,2,no,yes,yes,yes,no,yes,yes,no,yes
+circle,37,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+circle,37,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+circle,37,3,20,1,yes,yes,yes,yes,yes,no,no,no,no
+circle,37,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+circle,37,3,45,1,yes,yes,yes,yes,yes,no,no,no,no
+circle,37,3,45,2,yes,yes,yes,yes,yes,no,no,no,no
+circle,37,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+circle,37,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+circle,37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+circle,37,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+circle,37,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+circle,37,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+circle,69,3,0,1,yes,no,yes,yes,yes,yes,no,no,no
+circle,69,3,0,2,yes,no,yes,yes,yes,yes,no,no,no
+circle,69,3,20,1,yes,yes,yes,yes,yes,no,no,no,no
+circle,69,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+circle,69,3,45,1,no,no,yes,yes,no,no,no,no,no
+circle,69,3,45,2,no,no,yes,yes,yes,no,no,no,no
+circle,69,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+circle,69,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+circle,69,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+circle,69,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+circle,69,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+circle,69,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+circle,97,3,0,1,yes,no,yes,yes,yes,yes,no,no,no
+circle,97,3,0,2,yes,yes,no,yes,yes,yes,no,no,no
+circle,97,3,20,1,no,no,no,yes,no,no,no,no,no
+circle,97,3,20,2,yes,yes,yes,yes,no,no,no,no,no
+circle,97,3,45,1,no,yes,yes,yes,no,no,no,no,no
+circle,97,3,45,2,no,no,no,yes,no,no,no,no,no
+circle,97,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+circle,97,4.8,0,2,no,yes,yes,yes,no,yes,no,no,no
+circle,97,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+circle,97,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+circle,97,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+circle,97,4.8,45,2,no,yes,yes,yes,yes,no,no,no,no
+square with soft corners,37,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,37,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,37,3,20,1,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,37,3,20,2,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,37,3,45,1,yes,yes,yes,yes,yes,no,no,no,no
+square with soft corners,37,3,45,2,yes,yes,yes,yes,yes,no,no,no,no
+square with soft corners,37,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,37,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,37,4.8,20,1,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,37,4.8,20,2,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,37,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+square with soft corners,37,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+square with soft corners,69,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,69,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,69,3,20,1,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,69,3,20,2,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,69,3,45,1,no,yes,yes,yes,no,yes,no,no,no
+square with soft corners,69,3,45,2,no,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,69,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,69,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,69,4.8,20,1,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,69,4.8,20,2,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,69,4.8,45,1,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,69,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+square with soft corners,97,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,97,3,0,2,no,yes,yes,yes,no,yes,no,no,no
+square with soft corners,97,3,20,1,no,yes,yes,yes,no,yes,no,no,no
+square with soft corners,97,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+square with soft corners,97,3,45,1,no,yes,yes,yes,no,no,no,no,no
+square with soft corners,97,3,45,2,no,yes,yes,yes,no,no,no,no,no
+square with soft corners,97,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,97,4.8,0,2,no,yes,yes,yes,no,yes,no,no,no
+square with soft corners,97,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+square with soft corners,97,4.8,20,2,yes,yes,yes,yes,yes,yes,no,no,no
+square with soft corners,97,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+square with soft corners,97,4.8,45,2,no,yes,yes,yes,no,no,no,no,no
+leaf,37,3,0,1,yes,yes,yes,yes,yes,yes,no,yes,no
+leaf,37,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+leaf,37,3,20,1,yes,yes,yes,yes,yes,yes,no,yes,no
+leaf,37,3,20,2,yes,yes,yes,yes,yes,no,no,yes,no
+leaf,37,3,45,1,yes,yes,yes,yes,yes,yes,no,no,no
+leaf,37,3,45,2,yes,yes,yes,yes,yes,no,no,no,no
+leaf,37,4.8,0,1,yes,yes,yes,yes,yes,yes,no,yes,no
+leaf,37,4.8,0,2,yes,yes,yes,yes,yes,yes,no,yes,no
+leaf,37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+leaf,37,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+leaf,37,4.8,45,1,yes,yes,yes,yes,yes,no,no,yes,no
+leaf,37,4.8,45,2,yes,yes,yes,yes,yes,yes,no,yes,no
+leaf,69,3,0,1,yes,yes,yes,yes,yes,yes,no,yes,no
+leaf,69,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+leaf,69,3,20,1,yes,yes,yes,yes,yes,no,no,yes,no
+leaf,69,3,20,2,yes,yes,yes,yes,yes,yes,no,yes,no
+leaf,69,3,45,1,no,yes,no,yes,no,no,no,yes,no
+leaf,69,3,45,2,no,yes,yes,yes,no,yes,no,no,no
+leaf,69,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+leaf,69,4.8,0,2,yes,yes,yes,yes,yes,yes,no,yes,no
+leaf,69,4.8,20,1,yes,yes,yes,yes,yes,no,no,yes,no
+leaf,69,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,yes
+leaf,69,4.8,45,1,yes,yes,yes,yes,yes,no,no,yes,no
+leaf,69,4.8,45,2,yes,yes,yes,yes,yes,no,no,yes,no
+leaf,97,3,0,1,yes,yes,no,yes,yes,yes,no,no,no
+leaf,97,3,0,2,no,yes,yes,yes,no,yes,no,no,no
+leaf,97,3,20,1,no,yes,yes,yes,no,no,no,no,no
+leaf,97,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+leaf,97,3,45,1,no,no,no,yes,no,no,no,no,no
+leaf,97,3,45,2,no,yes,yes,no,no,no,no,no,no
+leaf,97,4.8,0,1,yes,yes,yes,yes,yes,yes,no,yes,no
+leaf,97,4.8,0,2,no,yes,yes,yes,no,yes,no,yes,no
+leaf,97,4.8,20,1,yes,yes,yes,yes,yes,no,no,yes,no
+leaf,97,4.8,20,2,yes,yes,yes,yes,yes,no,no,yes,no
+leaf,97,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+leaf,97,4.8,45,2,no,yes,yes,yes,yes,yes,no,no,no
+octagon,37,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+octagon,37,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+octagon,37,3,20,1,yes,yes,yes,yes,yes,no,no,no,no
+octagon,37,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+octagon,37,3,45,1,yes,yes,yes,yes,yes,no,no,no,no
+octagon,37,3,45,2,yes,yes,yes,yes,yes,no,no,no,no
+octagon,37,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+octagon,37,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+octagon,37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+octagon,37,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+octagon,37,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+octagon,37,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+octagon,69,3,0,1,yes,no,yes,yes,yes,yes,no,no,no
+octagon,69,3,0,2,yes,no,yes,yes,yes,yes,no,no,no
+octagon,69,3,20,1,yes,no,no,yes,yes,no,no,no,no
+octagon,69,3,20,2,yes,yes,no,yes,yes,no,no,no,no
+octagon,69,3,45,1,no,no,no,yes,no,no,no,no,no
+octagon,69,3,45,2,no,no,yes,yes,no,no,no,no,no
+octagon,69,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+octagon,69,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+octagon,69,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+octagon,69,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+octagon,69,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+octagon,69,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+octagon,97,3,0,1,yes,yes,no,yes,yes,yes,no,no,no
+octagon,97,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+octagon,97,3,20,1,no,no,no,yes,no,no,no,no,no
+octagon,97,3,20,2,yes,no,no,yes,yes,no,no,no,no
+octagon,97,3,45,1,no,yes,no,yes,no,no,no,no,no
+octagon,97,3,45,2,no,no,yes,yes,no,no,no,no,no
+octagon,97,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+octagon,97,4.8,0,2,no,yes,yes,yes,no,yes,no,no,no
+octagon,97,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+octagon,97,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+octagon,97,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+octagon,97,4.8,45,2,no,yes,yes,yes,yes,no,no,no,no
+"hexagon, regular (6.06 wide)",37,3,0,1,no,yes,yes,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",37,3,0,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",37,3,20,1,no,yes,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",37,3,20,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",37,3,45,1,yes,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",37,3,45,2,no,no,no,yes,yes,no,no,no,no
+"hexagon, regular (6.06 wide)",37,4.8,0,1,no,yes,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",37,4.8,0,2,no,yes,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",37,4.8,20,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",37,4.8,20,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",37,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",37,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",69,3,0,1,no,no,no,yes,no,yes,no,no,no
+"hexagon, regular (6.06 wide)",69,3,0,2,no,yes,yes,yes,no,yes,no,no,no
+"hexagon, regular (6.06 wide)",69,3,20,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",69,3,20,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",69,3,45,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",69,3,45,2,no,yes,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",69,4.8,0,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",69,4.8,0,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",69,4.8,20,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",69,4.8,20,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,3,0,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,3,0,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,3,20,1,no,yes,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,3,20,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,3,45,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,3,45,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,4.8,0,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,4.8,0,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,4.8,20,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,4.8,20,2,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"hexagon, regular (6.06 wide)",97,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"hexagon, stretched to 7 x 7",37,3,0,1,yes,yes,yes,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",37,3,0,2,yes,yes,yes,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",37,3,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",37,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",37,3,45,1,yes,no,yes,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",37,3,45,2,yes,no,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",37,4.8,0,1,yes,yes,yes,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",37,4.8,0,2,yes,yes,yes,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",37,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",37,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",37,4.8,45,2,yes,yes,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",69,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"hexagon, stretched to 7 x 7",69,3,0,2,yes,no,yes,yes,yes,yes,no,no,no
+"hexagon, stretched to 7 x 7",69,3,20,1,yes,yes,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",69,3,20,2,yes,yes,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",69,3,45,1,yes,no,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",69,3,45,2,no,yes,no,yes,no,no,no,no,no
+"hexagon, stretched to 7 x 7",69,4.8,0,1,yes,no,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",69,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"hexagon, stretched to 7 x 7",69,4.8,20,1,yes,no,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",69,4.8,20,2,yes,no,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",69,4.8,45,1,yes,no,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",69,4.8,45,2,yes,no,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",97,3,0,1,no,no,no,yes,no,no,no,no,no
+"hexagon, stretched to 7 x 7",97,3,0,2,yes,yes,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",97,3,20,1,yes,yes,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",97,3,20,2,yes,no,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",97,3,45,1,yes,no,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",97,3,45,2,no,no,no,yes,no,no,no,no,no
+"hexagon, stretched to 7 x 7",97,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"hexagon, stretched to 7 x 7",97,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"hexagon, stretched to 7 x 7",97,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",97,4.8,20,2,yes,yes,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",97,4.8,45,1,yes,no,no,yes,yes,no,no,no,no
+"hexagon, stretched to 7 x 7",97,4.8,45,2,yes,no,no,yes,yes,no,no,no,no
+diamond,37,3,0,1,no,yes,yes,yes,yes,no,no,no,no
+diamond,37,3,0,2,no,yes,yes,yes,yes,no,no,no,no
+diamond,37,3,20,1,yes,yes,no,no,yes,no,no,no,no
+diamond,37,3,20,2,no,no,yes,no,yes,no,no,no,no
+diamond,37,3,45,1,no,yes,no,no,yes,no,no,no,no
+diamond,37,3,45,2,yes,no,yes,no,yes,no,no,no,no
+diamond,37,4.8,0,1,yes,yes,yes,yes,yes,no,no,no,no
+diamond,37,4.8,0,2,yes,yes,yes,yes,yes,no,no,no,no
+diamond,37,4.8,20,1,yes,yes,yes,no,yes,no,no,no,no
+diamond,37,4.8,20,2,yes,yes,yes,no,yes,no,no,no,no
+diamond,37,4.8,45,1,yes,yes,yes,no,yes,no,no,no,no
+diamond,37,4.8,45,2,yes,yes,yes,no,yes,no,no,no,no
+diamond,69,3,0,1,yes,yes,no,yes,yes,no,no,no,no
+diamond,69,3,0,2,no,no,no,yes,no,no,no,no,no
+diamond,69,3,20,1,no,no,no,no,yes,no,no,no,no
+diamond,69,3,20,2,no,no,no,no,yes,no,no,no,no
+diamond,69,3,45,1,no,yes,no,no,yes,no,no,no,no
+diamond,69,3,45,2,no,no,yes,no,yes,no,no,no,no
+diamond,69,4.8,0,1,yes,yes,yes,yes,yes,no,no,no,no
+diamond,69,4.8,0,2,no,yes,yes,yes,yes,no,no,no,no
+diamond,69,4.8,20,1,no,yes,no,no,yes,no,no,no,no
+diamond,69,4.8,20,2,no,yes,yes,no,yes,no,no,no,no
+diamond,69,4.8,45,1,yes,no,no,no,yes,no,no,no,no
+diamond,69,4.8,45,2,yes,yes,no,no,yes,no,no,no,no
+diamond,97,3,0,1,no,no,no,yes,no,no,no,no,no
+diamond,97,3,0,2,no,yes,no,yes,no,no,no,no,no
+diamond,97,3,20,1,no,no,no,no,no,no,no,no,no
+diamond,97,3,20,2,no,no,no,no,yes,no,no,no,no
+diamond,97,3,45,1,no,no,no,no,yes,no,no,no,no
+diamond,97,3,45,2,no,no,yes,no,no,no,no,no,no
+diamond,97,4.8,0,1,yes,yes,yes,yes,yes,no,no,no,no
+diamond,97,4.8,0,2,no,yes,yes,yes,no,no,no,no,no
+diamond,97,4.8,20,1,no,yes,yes,no,yes,no,no,no,no
+diamond,97,4.8,20,2,no,yes,yes,no,yes,no,no,no,no
+diamond,97,4.8,45,1,yes,yes,yes,no,yes,no,no,no,no
+diamond,97,4.8,45,2,yes,no,yes,no,yes,no,no,no,no
+square turned by 15 degrees,37,3,0,1,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,37,3,0,2,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,37,3,20,1,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,37,3,20,2,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,37,3,45,1,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,37,3,45,2,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,37,4.8,0,1,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,37,4.8,0,2,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,37,4.8,20,1,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,37,4.8,20,2,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,37,4.8,45,1,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,37,4.8,45,2,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,3,0,1,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,3,0,2,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,3,20,1,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,3,20,2,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,3,45,1,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,3,45,2,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,4.8,0,1,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,4.8,0,2,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,4.8,20,1,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,4.8,20,2,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,97,3,0,1,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,97,3,0,2,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,97,3,20,1,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,97,3,20,2,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,97,3,45,1,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,97,3,45,2,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,97,4.8,0,1,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,97,4.8,0,2,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,97,4.8,20,1,no,no,no,yes,no,no,no,no,no
+square turned by 15 degrees,97,4.8,20,2,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,97,4.8,45,1,no,no,no,no,no,no,no,no,no
+square turned by 15 degrees,97,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"star, 5 points",37,3,0,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",37,3,0,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",37,3,20,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",37,3,20,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",37,3,45,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",37,3,45,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",37,4.8,0,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",37,4.8,0,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",37,4.8,20,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",37,4.8,20,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",37,4.8,45,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",37,4.8,45,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,3,0,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,3,0,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,3,20,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,3,20,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,3,45,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,3,45,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,4.8,0,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,4.8,0,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,4.8,20,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,4.8,20,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,4.8,45,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",69,4.8,45,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,3,0,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,3,0,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,3,20,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,3,20,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,3,45,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,3,45,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,4.8,0,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,4.8,0,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,4.8,20,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,4.8,20,2,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,4.8,45,1,no,no,no,no,no,no,no,no,no
+"star, 5 points",97,4.8,45,2,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",37,3,0,1,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",37,3,0,2,no,yes,no,no,no,no,no,no,no
+"flower, 6 petals",37,3,20,1,no,yes,no,no,no,no,no,no,no
+"flower, 6 petals",37,3,20,2,no,yes,no,no,no,no,no,no,no
+"flower, 6 petals",37,3,45,1,no,yes,no,no,no,no,no,no,no
+"flower, 6 petals",37,3,45,2,no,yes,no,no,no,no,no,no,no
+"flower, 6 petals",37,4.8,0,1,no,yes,no,no,no,no,no,no,no
+"flower, 6 petals",37,4.8,0,2,no,yes,yes,no,no,no,no,no,no
+"flower, 6 petals",37,4.8,20,1,no,no,yes,yes,no,no,no,no,no
+"flower, 6 petals",37,4.8,20,2,no,yes,yes,no,no,no,no,no,no
+"flower, 6 petals",37,4.8,45,1,no,yes,no,no,no,no,no,no,no
+"flower, 6 petals",37,4.8,45,2,no,yes,no,no,no,no,no,no,no
+"flower, 6 petals",69,3,0,1,no,no,no,yes,no,no,no,no,no
+"flower, 6 petals",69,3,0,2,no,no,no,yes,no,no,no,no,no
+"flower, 6 petals",69,3,20,1,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",69,3,20,2,no,no,no,yes,no,no,no,no,no
+"flower, 6 petals",69,3,45,1,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",69,3,45,2,no,no,no,yes,no,no,no,no,no
+"flower, 6 petals",69,4.8,0,1,no,no,no,yes,no,no,no,no,no
+"flower, 6 petals",69,4.8,0,2,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",69,4.8,20,1,no,no,no,yes,no,no,no,no,no
+"flower, 6 petals",69,4.8,20,2,no,no,no,yes,no,no,no,no,no
+"flower, 6 petals",69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"flower, 6 petals",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"flower, 6 petals",97,3,0,1,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",97,3,0,2,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",97,3,20,1,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",97,3,20,2,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",97,3,45,1,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",97,3,45,2,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",97,4.8,0,1,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",97,4.8,0,2,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",97,4.8,20,1,no,no,no,yes,no,no,no,no,no
+"flower, 6 petals",97,4.8,20,2,no,no,no,yes,no,no,no,no,no
+"flower, 6 petals",97,4.8,45,1,no,no,no,no,no,no,no,no,no
+"flower, 6 petals",97,4.8,45,2,no,no,no,no,no,no,no,no,no
+"square ring, round centre",37,3,0,1,yes,yes,yes,yes,yes,yes,yes,yes,no
+"square ring, round centre",37,3,0,2,yes,yes,yes,yes,yes,yes,no,yes,no
+"square ring, round centre",37,3,20,1,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"square ring, round centre",37,3,20,2,no,yes,yes,yes,yes,yes,yes,yes,yes
+"square ring, round centre",37,3,45,1,no,no,no,yes,yes,no,no,no,no
+"square ring, round centre",37,3,45,2,no,no,no,yes,yes,no,no,no,no
+"square ring, round centre",37,4.8,0,1,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"square ring, round centre",37,4.8,0,2,yes,yes,yes,yes,yes,yes,yes,yes,no
+"square ring, round centre",37,4.8,20,1,yes,yes,yes,yes,yes,yes,yes,yes,no
+"square ring, round centre",37,4.8,20,2,yes,yes,yes,yes,yes,yes,no,yes,no
+"square ring, round centre",37,4.8,45,1,yes,yes,yes,yes,no,yes,no,no,no
+"square ring, round centre",37,4.8,45,2,no,yes,yes,yes,no,yes,no,no,no
+"square ring, round centre",69,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"square ring, round centre",69,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"square ring, round centre",69,3,20,1,yes,yes,yes,yes,yes,yes,no,yes,yes
+"square ring, round centre",69,3,20,2,no,yes,yes,yes,yes,yes,yes,yes,yes
+"square ring, round centre",69,3,45,1,no,no,yes,yes,no,no,no,no,no
+"square ring, round centre",69,3,45,2,no,yes,no,yes,no,no,no,no,no
+"square ring, round centre",69,4.8,0,1,yes,yes,yes,yes,no,yes,yes,yes,no
+"square ring, round centre",69,4.8,0,2,yes,yes,yes,yes,no,yes,yes,yes,no
+"square ring, round centre",69,4.8,20,1,yes,yes,yes,yes,no,yes,yes,no,yes
+"square ring, round centre",69,4.8,20,2,yes,yes,yes,yes,yes,yes,no,yes,no
+"square ring, round centre",69,4.8,45,1,yes,yes,no,yes,yes,yes,no,no,yes
+"square ring, round centre",69,4.8,45,2,no,yes,no,yes,no,yes,no,no,yes
+"square ring, round centre",97,3,0,1,yes,yes,yes,yes,no,yes,no,no,no
+"square ring, round centre",97,3,0,2,no,yes,yes,yes,yes,yes,no,no,no
+"square ring, round centre",97,3,20,1,no,yes,yes,yes,no,no,no,yes,no
+"square ring, round centre",97,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"square ring, round centre",97,3,45,1,no,no,no,yes,no,no,no,no,no
+"square ring, round centre",97,3,45,2,no,no,no,yes,no,no,no,no,no
+"square ring, round centre",97,4.8,0,1,yes,yes,yes,yes,yes,yes,no,yes,no
+"square ring, round centre",97,4.8,0,2,no,yes,yes,yes,no,yes,yes,no,yes
+"square ring, round centre",97,4.8,20,1,yes,yes,yes,yes,yes,yes,no,yes,no
+"square ring, round centre",97,4.8,20,2,yes,yes,yes,yes,no,yes,no,no,no
+"square ring, round centre",97,4.8,45,1,yes,yes,no,yes,no,no,no,no,no
+"square ring, round centre",97,4.8,45,2,no,yes,no,yes,no,yes,no,no,yes
+"round ring, square centre",37,3,0,1,no,yes,no,yes,yes,yes,no,no,no
+"round ring, square centre",37,3,0,2,no,no,no,yes,no,yes,no,no,no
+"round ring, square centre",37,3,20,1,yes,yes,no,yes,yes,no,no,no,no
+"round ring, square centre",37,3,20,2,yes,yes,no,yes,yes,no,no,no,no
+"round ring, square centre",37,3,45,1,no,yes,no,yes,yes,no,no,no,no
+"round ring, square centre",37,3,45,2,no,yes,no,yes,yes,no,no,no,no
+"round ring, square centre",37,4.8,0,1,yes,yes,no,yes,yes,yes,no,no,no
+"round ring, square centre",37,4.8,0,2,yes,no,no,yes,yes,yes,no,no,no
+"round ring, square centre",37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round ring, square centre",37,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round ring, square centre",37,4.8,45,1,no,yes,no,yes,yes,no,no,no,no
+"round ring, square centre",37,4.8,45,2,no,yes,no,yes,no,no,no,no,no
+"round ring, square centre",69,3,0,1,yes,no,no,yes,no,yes,no,no,no
+"round ring, square centre",69,3,0,2,yes,no,yes,yes,yes,yes,no,no,no
+"round ring, square centre",69,3,20,1,yes,yes,no,yes,yes,no,no,no,no
+"round ring, square centre",69,3,20,2,yes,yes,no,yes,yes,no,no,no,no
+"round ring, square centre",69,3,45,1,no,no,no,yes,no,no,no,no,no
+"round ring, square centre",69,3,45,2,no,no,yes,yes,no,no,no,no,no
+"round ring, square centre",69,4.8,0,1,yes,no,no,yes,no,yes,no,no,no
+"round ring, square centre",69,4.8,0,2,yes,no,yes,yes,yes,yes,no,no,no
+"round ring, square centre",69,4.8,20,1,yes,yes,yes,yes,no,no,no,no,no
+"round ring, square centre",69,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round ring, square centre",69,4.8,45,1,no,yes,no,yes,yes,no,no,no,no
+"round ring, square centre",69,4.8,45,2,no,yes,no,yes,no,no,no,no,no
+"round ring, square centre",97,3,0,1,no,no,no,yes,no,yes,no,no,no
+"round ring, square centre",97,3,0,2,no,yes,no,yes,no,yes,no,no,no
+"round ring, square centre",97,3,20,1,yes,no,no,yes,no,no,no,no,no
+"round ring, square centre",97,3,20,2,yes,yes,no,yes,yes,no,no,no,no
+"round ring, square centre",97,3,45,1,no,no,no,yes,no,no,no,no,no
+"round ring, square centre",97,3,45,2,no,yes,no,yes,no,no,no,no,no
+"round ring, square centre",97,4.8,0,1,yes,yes,no,yes,no,yes,no,no,no
+"round ring, square centre",97,4.8,0,2,no,no,no,yes,no,yes,no,no,no
+"round ring, square centre",97,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round ring, square centre",97,4.8,20,2,yes,yes,yes,yes,no,no,no,no,no
+"round ring, square centre",97,4.8,45,1,no,yes,no,yes,no,no,no,no,no
+"round ring, square centre",97,4.8,45,2,no,yes,no,yes,no,no,no,no,no
+"square outside, round hole",37,3,0,1,yes,no,no,yes,no,yes,yes,no,no
+"square outside, round hole",37,3,0,2,yes,no,no,yes,yes,yes,no,no,no
+"square outside, round hole",37,3,20,1,no,yes,yes,yes,yes,no,yes,yes,no
+"square outside, round hole",37,3,20,2,no,yes,yes,yes,no,yes,yes,yes,no
+"square outside, round hole",37,3,45,1,no,no,no,yes,yes,no,no,no,no
+"square outside, round hole",37,3,45,2,no,no,no,yes,no,no,no,no,no
+"square outside, round hole",37,4.8,0,1,yes,no,no,yes,no,yes,yes,yes,no
+"square outside, round hole",37,4.8,0,2,yes,no,no,yes,no,yes,yes,yes,no
+"square outside, round hole",37,4.8,20,1,yes,yes,yes,yes,no,no,yes,yes,no
+"square outside, round hole",37,4.8,20,2,yes,yes,yes,yes,yes,no,no,yes,no
+"square outside, round hole",37,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"square outside, round hole",37,4.8,45,2,no,no,no,no,no,no,no,no,no
+"square outside, round hole",69,3,0,1,no,no,no,yes,no,yes,no,yes,no
+"square outside, round hole",69,3,0,2,yes,no,no,yes,yes,yes,no,no,no
+"square outside, round hole",69,3,20,1,no,yes,no,yes,yes,yes,no,no,no
+"square outside, round hole",69,3,20,2,no,no,no,yes,yes,yes,yes,no,no
+"square outside, round hole",69,3,45,1,no,no,no,yes,no,no,no,no,no
+"square outside, round hole",69,3,45,2,no,no,no,yes,no,no,no,no,no
+"square outside, round hole",69,4.8,0,1,yes,no,no,yes,no,yes,yes,no,no
+"square outside, round hole",69,4.8,0,2,yes,no,no,yes,no,yes,yes,yes,no
+"square outside, round hole",69,4.8,20,1,yes,yes,yes,yes,no,no,yes,yes,no
+"square outside, round hole",69,4.8,20,2,yes,yes,yes,yes,no,yes,no,yes,no
+"square outside, round hole",69,4.8,45,1,no,no,no,no,no,no,no,no,no
+"square outside, round hole",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"square outside, round hole",97,3,0,1,yes,no,no,yes,no,yes,no,no,no
+"square outside, round hole",97,3,0,2,no,no,no,yes,no,yes,no,no,no
+"square outside, round hole",97,3,20,1,no,yes,no,yes,no,no,no,no,no
+"square outside, round hole",97,3,20,2,no,yes,yes,yes,no,no,no,no,no
+"square outside, round hole",97,3,45,1,no,no,no,yes,no,no,no,no,no
+"square outside, round hole",97,3,45,2,no,no,no,no,no,no,no,no,no
+"square outside, round hole",97,4.8,0,1,yes,no,no,yes,no,yes,no,yes,no
+"square outside, round hole",97,4.8,0,2,no,no,no,yes,no,yes,yes,yes,no
+"square outside, round hole",97,4.8,20,1,yes,yes,yes,yes,no,no,no,no,no
+"square outside, round hole",97,4.8,20,2,yes,yes,yes,yes,no,no,no,no,no
+"square outside, round hole",97,4.8,45,1,no,no,no,no,no,no,no,no,no
+"square outside, round hole",97,4.8,45,2,no,no,no,no,no,no,no,no,no
+"round, gap 1 facing the next marker",37,3,0,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",37,3,0,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",37,3,20,1,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",37,3,20,2,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",37,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",37,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",37,4.8,0,1,no,no,no,yes,no,yes,no,no,no
+"round, gap 1 facing the next marker",37,4.8,0,2,no,no,no,yes,no,yes,no,no,no
+"round, gap 1 facing the next marker",37,4.8,20,1,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",37,4.8,20,2,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",37,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",37,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",69,3,0,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",69,3,0,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",69,3,20,1,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",69,3,20,2,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",69,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",69,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",69,4.8,0,1,no,no,no,yes,no,yes,no,no,no
+"round, gap 1 facing the next marker",69,4.8,0,2,no,no,no,yes,no,yes,no,no,no
+"round, gap 1 facing the next marker",69,4.8,20,1,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",69,4.8,20,2,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",97,3,0,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",97,3,0,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",97,3,20,1,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",97,3,20,2,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",97,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",97,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",97,4.8,0,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",97,4.8,0,2,no,no,no,yes,no,yes,no,no,no
+"round, gap 1 facing the next marker",97,4.8,20,1,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",97,4.8,20,2,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",97,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 facing the next marker",97,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",37,3,0,1,no,no,no,yes,yes,yes,no,no,no
+"round, gap 1 at 45 degrees",37,3,0,2,no,no,no,yes,yes,yes,no,no,no
+"round, gap 1 at 45 degrees",37,3,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",37,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",37,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",37,3,45,2,no,no,no,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",37,4.8,0,1,no,no,no,yes,yes,yes,no,no,no
+"round, gap 1 at 45 degrees",37,4.8,0,2,no,no,no,yes,yes,yes,no,no,no
+"round, gap 1 at 45 degrees",37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",37,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",37,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",37,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",69,3,0,1,no,no,no,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",69,3,0,2,no,no,no,yes,yes,yes,no,no,no
+"round, gap 1 at 45 degrees",69,3,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",69,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",69,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",69,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",69,4.8,0,1,no,no,no,yes,no,yes,no,no,no
+"round, gap 1 at 45 degrees",69,4.8,0,2,no,no,no,yes,no,yes,no,no,no
+"round, gap 1 at 45 degrees",69,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",69,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",97,3,0,1,no,no,no,yes,yes,yes,no,no,no
+"round, gap 1 at 45 degrees",97,3,0,2,no,no,no,yes,no,yes,no,no,no
+"round, gap 1 at 45 degrees",97,3,20,1,no,yes,yes,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",97,3,20,2,yes,yes,yes,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",97,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",97,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",97,4.8,0,1,no,no,no,yes,yes,yes,no,no,no
+"round, gap 1 at 45 degrees",97,4.8,0,2,no,no,no,yes,no,yes,no,no,no
+"round, gap 1 at 45 degrees",97,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",97,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 1 at 45 degrees",97,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 1 at 45 degrees",97,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,3,0,1,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,3,0,2,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,3,20,1,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,3,20,2,no,no,yes,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,4.8,0,1,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,4.8,0,2,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,4.8,20,1,no,no,yes,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,4.8,20,2,no,no,yes,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",37,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",69,3,0,1,no,no,no,no,no,no,no,no,no
+"round, gap 2 facing the next marker",69,3,0,2,no,no,no,no,no,no,no,no,no
+"round, gap 2 facing the next marker",69,3,20,1,no,no,yes,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",69,3,20,2,no,no,yes,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",69,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",69,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",69,4.8,0,1,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",69,4.8,0,2,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",69,4.8,20,1,no,yes,yes,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",69,4.8,20,2,no,no,yes,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",97,3,0,1,no,no,no,no,no,no,no,no,no
+"round, gap 2 facing the next marker",97,3,0,2,no,no,no,no,no,no,no,no,no
+"round, gap 2 facing the next marker",97,3,20,1,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",97,3,20,2,no,no,yes,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",97,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",97,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",97,4.8,0,1,no,no,no,no,no,no,no,no,no
+"round, gap 2 facing the next marker",97,4.8,0,2,no,no,no,no,no,no,no,no,no
+"round, gap 2 facing the next marker",97,4.8,20,1,no,no,yes,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",97,4.8,20,2,no,yes,yes,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",97,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, gap 2 facing the next marker",97,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, gap 2 at 45 degrees",37,3,0,1,no,no,no,yes,yes,yes,no,no,no
+"round, gap 2 at 45 degrees",37,3,0,2,no,no,no,yes,yes,yes,no,no,no
+"round, gap 2 at 45 degrees",37,3,20,1,no,no,no,yes,yes,no,no,no,no
+"round, gap 2 at 45 degrees",37,3,20,2,yes,no,no,yes,no,no,no,no,no
+"round, gap 2 at 45 degrees",37,3,45,1,no,no,no,no,no,no,no,no,no
+"round, gap 2 at 45 degrees",37,3,45,2,no,no,no,no,no,no,no,no,no
+"round, gap 2 at 45 degrees",37,4.8,0,1,no,no,no,yes,yes,yes,no,no,no
+"round, gap 2 at 45 degrees",37,4.8,0,2,no,no,no,yes,yes,yes,no,no,no
+"round, gap 2 at 45 degrees",37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 2 at 45 degrees",37,4.8,20,2,yes,no,yes,yes,yes,no,no,no,no
+"round, gap 2 at 45 degrees",37,4.8,45,1,no,no,no,no,yes,no,no,no,no
+"round, gap 2 at 45 degrees",37,4.8,45,2,no,no,no,no,no,no,no,no,no
+"round, gap 2 at 45 degrees",69,3,0,1,no,no,no,yes,yes,yes,no,no,no
+"round, gap 2 at 45 degrees",69,3,0,2,no,no,no,yes,yes,yes,no,no,no
+"round, gap 2 at 45 degrees",69,3,20,1,no,no,yes,yes,no,no,no,no,no
+"round, gap 2 at 45 degrees",69,3,20,2,yes,no,yes,yes,yes,no,no,no,no
+"round, gap 2 at 45 degrees",69,3,45,1,no,no,no,no,no,no,no,no,no
+"round, gap 2 at 45 degrees",69,3,45,2,no,no,no,no,no,no,no,no,no
+"round, gap 2 at 45 degrees",69,4.8,0,1,no,no,no,yes,no,yes,no,no,no
+"round, gap 2 at 45 degrees",69,4.8,0,2,no,no,no,yes,no,yes,no,no,no
+"round, gap 2 at 45 degrees",69,4.8,20,1,yes,yes,yes,yes,no,no,no,no,no
+"round, gap 2 at 45 degrees",69,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, gap 2 at 45 degrees",69,4.8,45,1,no,no,no,no,no,no,no,no,no
+"round, gap 2 at 45 degrees",69,4.8,45,2,no,no,no,no,no,no,no,no,no
+"round, gap 2 at 45 degrees",97,3,0,1,no,no,no,yes,yes,yes,no,no,no
+"round, gap 2 at 45 degrees",97,3,0,2,no,no,no,yes,no,yes,no,no,no
+"round, gap 2 at 45 degrees",97,3,20,1,no,no,yes,yes,no,no,no,no,no
+"round, gap 2 at 45 degrees",97,3,20,2,yes,no,no,yes,yes,no,no,no,no
+"round, gap 2 at 45 degrees",97,3,45,1,no,no,no,no,no,no,no,no,no
+"round, gap 2 at 45 degrees",97,3,45,2,no,no,no,no,no,no,no,no,no
+"round, gap 2 at 45 degrees",97,4.8,0,1,no,no,no,yes,yes,yes,no,no,no
+"round, gap 2 at 45 degrees",97,4.8,0,2,no,no,no,yes,no,yes,no,no,no
+"round, gap 2 at 45 degrees",97,4.8,20,1,yes,yes,yes,yes,no,no,no,no,no
+"round, gap 2 at 45 degrees",97,4.8,20,2,yes,yes,yes,yes,no,no,no,no,no
+"round, gap 2 at 45 degrees",97,4.8,45,1,no,no,no,no,no,no,no,no,no
+"round, gap 2 at 45 degrees",97,4.8,45,2,no,no,no,no,no,no,no,no,no
+"square, gap 1 facing the next marker",37,3,0,1,no,no,no,yes,no,yes,yes,no,no
+"square, gap 1 facing the next marker",37,3,0,2,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 facing the next marker",37,3,20,1,no,yes,yes,yes,no,yes,yes,yes,no
+"square, gap 1 facing the next marker",37,3,20,2,no,yes,yes,no,no,yes,yes,yes,no
+"square, gap 1 facing the next marker",37,3,45,1,no,no,no,no,no,yes,yes,no,no
+"square, gap 1 facing the next marker",37,3,45,2,no,no,no,no,no,yes,no,yes,no
+"square, gap 1 facing the next marker",37,4.8,0,1,no,no,no,yes,no,yes,yes,no,no
+"square, gap 1 facing the next marker",37,4.8,0,2,no,no,no,yes,no,yes,yes,no,no
+"square, gap 1 facing the next marker",37,4.8,20,1,no,yes,yes,yes,no,yes,yes,yes,no
+"square, gap 1 facing the next marker",37,4.8,20,2,no,yes,yes,yes,no,yes,no,yes,no
+"square, gap 1 facing the next marker",37,4.8,45,1,no,no,no,no,no,yes,yes,yes,no
+"square, gap 1 facing the next marker",37,4.8,45,2,no,no,no,no,no,yes,yes,yes,no
+"square, gap 1 facing the next marker",69,3,0,1,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 facing the next marker",69,3,0,2,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 facing the next marker",69,3,20,1,no,yes,yes,no,no,yes,no,yes,no
+"square, gap 1 facing the next marker",69,3,20,2,no,yes,yes,yes,no,yes,yes,yes,no
+"square, gap 1 facing the next marker",69,3,45,1,no,no,no,yes,no,yes,yes,yes,no
+"square, gap 1 facing the next marker",69,3,45,2,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 facing the next marker",69,4.8,0,1,no,no,no,yes,no,yes,yes,no,no
+"square, gap 1 facing the next marker",69,4.8,0,2,no,no,no,yes,no,yes,yes,no,no
+"square, gap 1 facing the next marker",69,4.8,20,1,no,yes,yes,yes,no,yes,yes,no,no
+"square, gap 1 facing the next marker",69,4.8,20,2,no,yes,yes,yes,no,yes,no,yes,no
+"square, gap 1 facing the next marker",69,4.8,45,1,no,no,no,no,no,yes,no,yes,no
+"square, gap 1 facing the next marker",69,4.8,45,2,no,no,no,no,no,yes,no,yes,no
+"square, gap 1 facing the next marker",97,3,0,1,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 facing the next marker",97,3,0,2,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 facing the next marker",97,3,20,1,no,yes,yes,yes,no,yes,no,no,no
+"square, gap 1 facing the next marker",97,3,20,2,no,no,yes,yes,no,no,no,no,no
+"square, gap 1 facing the next marker",97,3,45,1,no,no,no,no,no,yes,no,no,no
+"square, gap 1 facing the next marker",97,3,45,2,no,no,no,no,no,yes,no,no,no
+"square, gap 1 facing the next marker",97,4.8,0,1,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 facing the next marker",97,4.8,0,2,no,no,no,yes,no,yes,yes,no,no
+"square, gap 1 facing the next marker",97,4.8,20,1,no,yes,yes,yes,no,yes,no,yes,no
+"square, gap 1 facing the next marker",97,4.8,20,2,no,yes,yes,yes,no,yes,no,no,no
+"square, gap 1 facing the next marker",97,4.8,45,1,no,no,no,no,no,yes,no,no,no
+"square, gap 1 facing the next marker",97,4.8,45,2,no,no,no,yes,no,yes,yes,no,no
+"square, gap 1 at corner",37,3,0,1,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 at corner",37,3,0,2,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 at corner",37,3,20,1,yes,yes,yes,yes,yes,yes,no,yes,no
+"square, gap 1 at corner",37,3,20,2,yes,yes,yes,yes,no,yes,no,yes,no
+"square, gap 1 at corner",37,3,45,1,no,no,no,yes,yes,yes,no,no,no
+"square, gap 1 at corner",37,3,45,2,no,no,no,yes,yes,no,no,no,no
+"square, gap 1 at corner",37,4.8,0,1,no,no,no,yes,no,yes,no,yes,no
+"square, gap 1 at corner",37,4.8,0,2,no,no,no,yes,yes,yes,no,yes,no
+"square, gap 1 at corner",37,4.8,20,1,yes,yes,yes,yes,no,yes,no,yes,no
+"square, gap 1 at corner",37,4.8,20,2,yes,yes,yes,yes,no,yes,no,yes,no
+"square, gap 1 at corner",37,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"square, gap 1 at corner",37,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"square, gap 1 at corner",69,3,0,1,no,no,no,yes,yes,yes,no,yes,no
+"square, gap 1 at corner",69,3,0,2,no,no,no,yes,yes,yes,no,no,no
+"square, gap 1 at corner",69,3,20,1,yes,yes,yes,yes,yes,yes,no,yes,no
+"square, gap 1 at corner",69,3,20,2,yes,yes,yes,yes,yes,yes,no,yes,no
+"square, gap 1 at corner",69,3,45,1,no,no,no,no,no,yes,no,no,no
+"square, gap 1 at corner",69,3,45,2,no,no,no,yes,no,no,no,no,no
+"square, gap 1 at corner",69,4.8,0,1,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 at corner",69,4.8,0,2,no,no,no,yes,no,yes,no,yes,no
+"square, gap 1 at corner",69,4.8,20,1,yes,yes,yes,yes,yes,yes,no,yes,no
+"square, gap 1 at corner",69,4.8,20,2,yes,yes,yes,yes,yes,yes,no,yes,no
+"square, gap 1 at corner",69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"square, gap 1 at corner",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"square, gap 1 at corner",97,3,0,1,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 at corner",97,3,0,2,no,no,no,yes,no,yes,no,no,no
+"square, gap 1 at corner",97,3,20,1,yes,yes,yes,yes,no,yes,no,no,no
+"square, gap 1 at corner",97,3,20,2,no,yes,yes,yes,yes,yes,no,no,no
+"square, gap 1 at corner",97,3,45,1,no,no,no,no,no,no,no,no,no
+"square, gap 1 at corner",97,3,45,2,no,no,no,no,no,no,no,no,no
+"square, gap 1 at corner",97,4.8,0,1,no,no,no,yes,no,yes,no,yes,no
+"square, gap 1 at corner",97,4.8,0,2,no,no,no,yes,no,yes,no,yes,no
+"square, gap 1 at corner",97,4.8,20,1,yes,yes,yes,yes,yes,yes,no,yes,no
+"square, gap 1 at corner",97,4.8,20,2,yes,yes,yes,yes,yes,yes,no,no,no
+"square, gap 1 at corner",97,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"square, gap 1 at corner",97,4.8,45,2,no,no,no,yes,no,no,no,no,no
+ring of 16 dots,37,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+ring of 16 dots,37,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+ring of 16 dots,37,3,20,1,yes,yes,yes,yes,yes,no,no,no,no
+ring of 16 dots,37,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+ring of 16 dots,37,3,45,1,yes,no,yes,yes,yes,no,no,no,no
+ring of 16 dots,37,3,45,2,no,yes,yes,yes,yes,no,no,no,no
+ring of 16 dots,37,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+ring of 16 dots,37,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+ring of 16 dots,37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+ring of 16 dots,37,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+ring of 16 dots,37,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+ring of 16 dots,37,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+ring of 16 dots,69,3,0,1,yes,no,no,yes,yes,yes,no,no,no
+ring of 16 dots,69,3,0,2,no,no,yes,yes,no,yes,no,no,no
+ring of 16 dots,69,3,20,1,yes,no,no,yes,yes,no,no,no,no
+ring of 16 dots,69,3,20,2,yes,yes,no,yes,yes,no,no,no,no
+ring of 16 dots,69,3,45,1,yes,no,no,yes,no,no,no,no,no
+ring of 16 dots,69,3,45,2,no,no,no,yes,yes,no,no,no,no
+ring of 16 dots,69,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+ring of 16 dots,69,4.8,0,2,yes,yes,no,yes,yes,yes,no,no,no
+ring of 16 dots,69,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+ring of 16 dots,69,4.8,20,2,yes,yes,no,yes,yes,no,no,no,no
+ring of 16 dots,69,4.8,45,1,no,yes,no,yes,yes,no,no,no,no
+ring of 16 dots,69,4.8,45,2,yes,yes,no,yes,yes,no,no,no,no
+ring of 16 dots,97,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+ring of 16 dots,97,3,0,2,no,yes,yes,yes,no,no,no,no,no
+ring of 16 dots,97,3,20,1,yes,no,no,yes,yes,no,no,no,no
+ring of 16 dots,97,3,20,2,yes,no,no,yes,yes,no,no,no,no
+ring of 16 dots,97,3,45,1,no,no,no,yes,yes,no,no,no,no
+ring of 16 dots,97,3,45,2,no,no,no,yes,no,no,no,no,no
+ring of 16 dots,97,4.8,0,1,yes,yes,no,yes,yes,yes,no,no,no
+ring of 16 dots,97,4.8,0,2,yes,yes,no,yes,yes,yes,no,no,no
+ring of 16 dots,97,4.8,20,1,yes,yes,no,yes,yes,no,no,no,no
+ring of 16 dots,97,4.8,20,2,yes,yes,no,yes,yes,no,no,no,no
+ring of 16 dots,97,4.8,45,1,no,yes,no,yes,yes,no,no,no,no
+ring of 16 dots,97,4.8,45,2,yes,yes,no,yes,yes,no,no,no,no
+ring of 12 dots,37,3,0,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,37,3,0,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,37,3,20,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,37,3,20,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,37,3,45,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,37,3,45,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,37,4.8,0,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,37,4.8,0,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,37,4.8,20,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,37,4.8,20,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,37,4.8,45,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,37,4.8,45,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,3,0,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,3,0,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,3,20,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,3,20,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,3,45,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,3,45,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,4.8,0,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,4.8,0,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,4.8,20,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,4.8,20,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,97,3,0,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,97,3,0,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,97,3,20,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,97,3,20,2,no,no,no,no,no,no,no,no,no
+ring of 12 dots,97,3,45,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,97,3,45,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,97,4.8,0,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,97,4.8,0,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,97,4.8,20,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,97,4.8,20,2,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,97,4.8,45,1,no,no,no,yes,no,no,no,no,no
+ring of 12 dots,97,4.8,45,2,no,no,no,yes,no,no,no,no,no
+square ring of 24 dots,37,3,0,1,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,37,3,0,2,no,yes,yes,yes,no,yes,yes,yes,no
+square ring of 24 dots,37,3,20,1,no,yes,yes,yes,yes,yes,no,no,no
+square ring of 24 dots,37,3,20,2,no,yes,yes,yes,no,yes,no,yes,no
+square ring of 24 dots,37,3,45,1,no,yes,yes,yes,yes,yes,no,no,no
+square ring of 24 dots,37,3,45,2,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,37,4.8,0,1,no,yes,yes,yes,no,yes,no,yes,no
+square ring of 24 dots,37,4.8,0,2,no,yes,yes,yes,no,yes,yes,no,yes
+square ring of 24 dots,37,4.8,20,1,no,no,yes,yes,no,yes,yes,yes,yes
+square ring of 24 dots,37,4.8,20,2,no,yes,yes,yes,no,yes,no,yes,yes
+square ring of 24 dots,37,4.8,45,1,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,37,4.8,45,2,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,69,3,0,1,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,69,3,0,2,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,69,3,20,1,no,yes,yes,yes,yes,yes,no,no,yes
+square ring of 24 dots,69,3,20,2,no,yes,yes,yes,yes,yes,no,no,no
+square ring of 24 dots,69,3,45,1,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,69,3,45,2,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,69,4.8,0,1,no,yes,yes,yes,no,yes,no,yes,no
+square ring of 24 dots,69,4.8,0,2,no,yes,yes,yes,no,yes,no,yes,yes
+square ring of 24 dots,69,4.8,20,1,no,no,no,yes,no,yes,no,yes,yes
+square ring of 24 dots,69,4.8,20,2,no,no,yes,yes,yes,yes,no,no,no
+square ring of 24 dots,69,4.8,45,1,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,69,4.8,45,2,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,97,3,0,1,no,no,yes,yes,no,yes,no,no,no
+square ring of 24 dots,97,3,0,2,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,97,3,20,1,no,yes,yes,yes,no,no,no,no,no
+square ring of 24 dots,97,3,20,2,no,yes,yes,yes,no,no,yes,no,no
+square ring of 24 dots,97,3,45,1,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,97,3,45,2,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,97,4.8,0,1,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,97,4.8,0,2,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,97,4.8,20,1,no,yes,yes,yes,no,yes,no,no,yes
+square ring of 24 dots,97,4.8,20,2,no,no,yes,yes,no,yes,no,no,yes
+square ring of 24 dots,97,4.8,45,1,no,yes,yes,yes,no,yes,no,no,no
+square ring of 24 dots,97,4.8,45,2,no,yes,yes,yes,no,yes,no,no,no
+"square, heart in centre",37,3,0,1,yes,yes,yes,yes,yes,no,yes,yes,no
+"square, heart in centre",37,3,0,2,yes,yes,yes,yes,no,yes,no,no,no
+"square, heart in centre",37,3,20,1,no,yes,yes,yes,yes,no,yes,yes,yes
+"square, heart in centre",37,3,20,2,no,yes,yes,yes,no,no,yes,yes,no
+"square, heart in centre",37,3,45,1,no,no,no,yes,yes,no,no,no,no
+"square, heart in centre",37,3,45,2,no,no,no,yes,no,no,no,no,no
+"square, heart in centre",37,4.8,0,1,yes,yes,yes,yes,no,yes,yes,yes,no
+"square, heart in centre",37,4.8,0,2,yes,yes,yes,yes,yes,yes,yes,no,yes
+"square, heart in centre",37,4.8,20,1,no,yes,yes,yes,no,yes,yes,yes,yes
+"square, heart in centre",37,4.8,20,2,no,yes,yes,yes,no,yes,no,yes,no
+"square, heart in centre",37,4.8,45,1,no,no,no,yes,no,no,no,no,yes
+"square, heart in centre",37,4.8,45,2,no,no,no,yes,no,no,no,no,yes
+"square, heart in centre",69,3,0,1,yes,yes,yes,yes,no,yes,no,no,no
+"square, heart in centre",69,3,0,2,yes,yes,yes,yes,no,no,no,no,no
+"square, heart in centre",69,3,20,1,no,yes,yes,yes,yes,no,no,no,no
+"square, heart in centre",69,3,20,2,no,yes,yes,yes,yes,no,yes,no,no
+"square, heart in centre",69,3,45,1,no,no,no,yes,no,no,no,no,no
+"square, heart in centre",69,3,45,2,no,no,no,yes,no,no,no,no,no
+"square, heart in centre",69,4.8,0,1,yes,yes,yes,yes,no,yes,yes,no,yes
+"square, heart in centre",69,4.8,0,2,yes,yes,yes,yes,no,yes,yes,yes,no
+"square, heart in centre",69,4.8,20,1,yes,yes,yes,yes,no,yes,yes,yes,yes
+"square, heart in centre",69,4.8,20,2,no,yes,yes,yes,yes,yes,no,yes,yes
+"square, heart in centre",69,4.8,45,1,no,no,no,yes,no,no,no,no,yes
+"square, heart in centre",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"square, heart in centre",97,3,0,1,yes,yes,yes,yes,no,yes,no,no,no
+"square, heart in centre",97,3,0,2,yes,yes,yes,yes,no,no,no,no,no
+"square, heart in centre",97,3,20,1,no,yes,yes,yes,no,no,no,no,no
+"square, heart in centre",97,3,20,2,no,yes,yes,yes,no,no,no,no,no
+"square, heart in centre",97,3,45,1,no,no,no,no,no,no,no,no,no
+"square, heart in centre",97,3,45,2,no,no,no,yes,no,no,no,no,no
+"square, heart in centre",97,4.8,0,1,no,yes,yes,yes,no,yes,no,no,no
+"square, heart in centre",97,4.8,0,2,no,yes,yes,yes,no,yes,yes,no,no
+"square, heart in centre",97,4.8,20,1,no,yes,yes,yes,no,yes,no,no,yes
+"square, heart in centre",97,4.8,20,2,no,yes,yes,yes,no,yes,no,no,no
+"square, heart in centre",97,4.8,45,1,no,yes,no,yes,no,no,no,no,no
+"square, heart in centre",97,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",37,3,0,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",37,3,0,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",37,3,20,1,no,yes,no,yes,no,no,no,no,no
+"square, star in centre",37,3,20,2,no,yes,no,yes,no,no,no,no,no
+"square, star in centre",37,3,45,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",37,3,45,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",37,4.8,0,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",37,4.8,0,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",37,4.8,20,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",37,4.8,20,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",37,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",37,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",69,3,0,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",69,3,0,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",69,3,20,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",69,3,20,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",69,3,45,1,no,no,no,no,no,no,no,no,no
+"square, star in centre",69,3,45,2,no,no,no,no,no,no,no,no,no
+"square, star in centre",69,4.8,0,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",69,4.8,0,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",69,4.8,20,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",69,4.8,20,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",97,3,0,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",97,3,0,2,no,yes,no,yes,no,no,no,no,no
+"square, star in centre",97,3,20,1,no,yes,no,yes,no,no,no,no,no
+"square, star in centre",97,3,20,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",97,3,45,1,no,no,no,no,no,no,no,no,no
+"square, star in centre",97,3,45,2,no,no,no,no,no,no,no,no,no
+"square, star in centre",97,4.8,0,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",97,4.8,0,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",97,4.8,20,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",97,4.8,20,2,no,no,no,yes,no,no,no,no,no
+"square, star in centre",97,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"square, star in centre",97,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"square, light hole 1 in centre",37,3,0,1,no,no,no,no,no,yes,yes,no,yes
+"square, light hole 1 in centre",37,3,0,2,no,no,no,no,no,yes,no,no,no
+"square, light hole 1 in centre",37,3,20,1,no,no,no,no,no,no,yes,no,yes
+"square, light hole 1 in centre",37,3,20,2,no,no,no,no,no,no,yes,no,yes
+"square, light hole 1 in centre",37,3,45,1,no,no,no,no,no,no,yes,no,no
+"square, light hole 1 in centre",37,3,45,2,no,no,no,no,no,no,no,no,no
+"square, light hole 1 in centre",37,4.8,0,1,no,no,no,no,no,yes,yes,no,yes
+"square, light hole 1 in centre",37,4.8,0,2,no,no,no,no,no,yes,yes,no,yes
+"square, light hole 1 in centre",37,4.8,20,1,no,no,no,no,no,no,yes,no,yes
+"square, light hole 1 in centre",37,4.8,20,2,no,no,no,no,no,no,no,no,yes
+"square, light hole 1 in centre",37,4.8,45,1,no,no,no,no,no,no,no,no,yes
+"square, light hole 1 in centre",37,4.8,45,2,no,no,no,no,no,no,no,no,yes
+"square, light hole 1 in centre",69,3,0,1,no,no,no,no,no,yes,no,no,yes
+"square, light hole 1 in centre",69,3,0,2,no,no,no,no,no,yes,no,no,no
+"square, light hole 1 in centre",69,3,20,1,no,no,no,no,no,no,no,no,yes
+"square, light hole 1 in centre",69,3,20,2,no,no,no,no,no,no,yes,no,yes
+"square, light hole 1 in centre",69,3,45,1,no,no,no,no,no,no,yes,no,no
+"square, light hole 1 in centre",69,3,45,2,no,no,no,no,no,no,no,no,no
+"square, light hole 1 in centre",69,4.8,0,1,no,no,no,no,no,yes,yes,no,yes
+"square, light hole 1 in centre",69,4.8,0,2,no,no,no,no,no,yes,yes,no,yes
+"square, light hole 1 in centre",69,4.8,20,1,no,no,no,no,no,no,yes,no,yes
+"square, light hole 1 in centre",69,4.8,20,2,no,no,no,no,no,no,no,no,yes
+"square, light hole 1 in centre",69,4.8,45,1,no,no,no,no,no,no,no,no,yes
+"square, light hole 1 in centre",69,4.8,45,2,no,no,no,no,no,no,no,no,yes
+"square, light hole 1 in centre",97,3,0,1,no,no,no,no,no,yes,no,no,no
+"square, light hole 1 in centre",97,3,0,2,no,no,no,no,no,yes,no,no,no
+"square, light hole 1 in centre",97,3,20,1,no,no,no,yes,no,no,no,no,no
+"square, light hole 1 in centre",97,3,20,2,no,no,no,no,no,no,no,no,no
+"square, light hole 1 in centre",97,3,45,1,no,no,no,no,no,no,no,no,no
+"square, light hole 1 in centre",97,3,45,2,no,no,no,no,no,no,no,no,no
+"square, light hole 1 in centre",97,4.8,0,1,no,no,no,no,no,yes,no,no,yes
+"square, light hole 1 in centre",97,4.8,0,2,no,no,no,no,no,yes,yes,no,yes
+"square, light hole 1 in centre",97,4.8,20,1,no,no,no,no,no,no,no,no,yes
+"square, light hole 1 in centre",97,4.8,20,2,no,no,no,no,no,no,no,no,no
+"square, light hole 1 in centre",97,4.8,45,1,no,no,no,no,no,no,no,no,no
+"square, light hole 1 in centre",97,4.8,45,2,no,no,no,no,no,no,no,no,yes
+"round, light hole 1 in centre",37,3,0,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",37,3,0,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",37,3,20,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",37,3,20,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",37,3,45,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",37,3,45,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",37,4.8,0,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",37,4.8,0,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",37,4.8,20,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",37,4.8,20,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",37,4.8,45,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",37,4.8,45,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,3,0,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,3,0,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,3,20,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,3,20,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,3,45,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,3,45,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,4.8,0,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,4.8,0,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,4.8,20,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,4.8,20,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,4.8,45,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",69,4.8,45,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",97,3,0,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",97,3,0,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",97,3,20,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",97,3,20,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",97,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, light hole 1 in centre",97,3,45,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",97,4.8,0,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",97,4.8,0,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",97,4.8,20,1,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",97,4.8,20,2,no,no,no,no,no,no,no,no,no
+"round, light hole 1 in centre",97,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, light hole 1 in centre",97,4.8,45,2,no,no,no,no,no,no,no,no,no
+"flower, 8 petals",37,3,0,1,no,yes,yes,yes,yes,no,no,no,no
+"flower, 8 petals",37,3,0,2,no,yes,yes,yes,yes,no,no,no,no
+"flower, 8 petals",37,3,20,1,no,yes,yes,no,yes,no,no,no,no
+"flower, 8 petals",37,3,20,2,no,yes,yes,no,yes,no,no,no,no
+"flower, 8 petals",37,3,45,1,yes,yes,no,yes,yes,no,no,no,no
+"flower, 8 petals",37,3,45,2,no,yes,yes,yes,yes,no,no,no,no
+"flower, 8 petals",37,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"flower, 8 petals",37,4.8,0,2,yes,yes,yes,yes,yes,no,no,no,no
+"flower, 8 petals",37,4.8,20,1,yes,no,no,no,yes,no,no,no,no
+"flower, 8 petals",37,4.8,20,2,yes,yes,yes,no,yes,no,no,no,no
+"flower, 8 petals",37,4.8,45,1,yes,no,no,yes,yes,no,no,no,no
+"flower, 8 petals",37,4.8,45,2,yes,no,yes,yes,yes,no,no,no,no
+"flower, 8 petals",69,3,0,1,no,yes,yes,yes,yes,no,no,no,no
+"flower, 8 petals",69,3,0,2,no,no,no,yes,no,no,no,no,no
+"flower, 8 petals",69,3,20,1,no,yes,no,no,yes,no,no,no,no
+"flower, 8 petals",69,3,20,2,no,no,no,no,yes,no,no,no,no
+"flower, 8 petals",69,3,45,1,yes,no,no,no,yes,no,no,no,no
+"flower, 8 petals",69,3,45,2,no,yes,no,yes,yes,no,no,no,no
+"flower, 8 petals",69,4.8,0,1,yes,yes,no,yes,yes,no,no,no,no
+"flower, 8 petals",69,4.8,0,2,yes,no,no,yes,yes,no,no,no,no
+"flower, 8 petals",69,4.8,20,1,yes,no,no,no,yes,no,no,no,no
+"flower, 8 petals",69,4.8,20,2,yes,no,no,no,yes,no,no,no,no
+"flower, 8 petals",69,4.8,45,1,yes,no,no,yes,yes,no,no,no,no
+"flower, 8 petals",69,4.8,45,2,yes,no,no,yes,yes,no,no,no,no
+"flower, 8 petals",97,3,0,1,no,no,no,yes,yes,no,no,no,no
+"flower, 8 petals",97,3,0,2,no,yes,yes,yes,no,no,no,no,no
+"flower, 8 petals",97,3,20,1,no,no,no,no,yes,no,no,no,no
+"flower, 8 petals",97,3,20,2,no,no,no,no,yes,no,no,no,no
+"flower, 8 petals",97,3,45,1,no,no,no,yes,yes,no,no,no,no
+"flower, 8 petals",97,3,45,2,no,yes,no,yes,no,no,no,no,no
+"flower, 8 petals",97,4.8,0,1,yes,no,no,yes,yes,no,no,no,no
+"flower, 8 petals",97,4.8,0,2,yes,no,no,yes,yes,no,no,no,no
+"flower, 8 petals",97,4.8,20,1,yes,no,no,no,yes,no,no,no,no
+"flower, 8 petals",97,4.8,20,2,yes,yes,no,no,yes,no,no,no,no
+"flower, 8 petals",97,4.8,45,1,no,yes,no,yes,yes,no,no,no,no
+"flower, 8 petals",97,4.8,45,2,yes,no,no,yes,yes,no,no,no,no
+"star, 8 soft points",37,3,0,1,no,yes,no,no,yes,no,no,no,no
+"star, 8 soft points",37,3,0,2,no,no,no,yes,yes,no,no,no,no
+"star, 8 soft points",37,3,20,1,no,no,no,no,yes,no,no,no,no
+"star, 8 soft points",37,3,20,2,no,no,no,no,yes,no,no,no,no
+"star, 8 soft points",37,3,45,1,no,yes,no,no,yes,no,no,no,no
+"star, 8 soft points",37,3,45,2,no,yes,no,no,yes,no,no,no,no
+"star, 8 soft points",37,4.8,0,1,no,yes,yes,yes,yes,no,no,no,no
+"star, 8 soft points",37,4.8,0,2,no,yes,yes,yes,yes,no,no,no,no
+"star, 8 soft points",37,4.8,20,1,yes,yes,no,no,yes,no,no,no,no
+"star, 8 soft points",37,4.8,20,2,yes,yes,yes,no,yes,no,no,no,no
+"star, 8 soft points",37,4.8,45,1,no,yes,no,yes,no,no,no,no,no
+"star, 8 soft points",37,4.8,45,2,no,no,yes,no,yes,no,no,no,no
+"star, 8 soft points",69,3,0,1,no,yes,no,yes,no,no,no,no,no
+"star, 8 soft points",69,3,0,2,no,yes,no,yes,no,no,no,no,no
+"star, 8 soft points",69,3,20,1,no,no,no,no,no,no,no,no,no
+"star, 8 soft points",69,3,20,2,no,yes,no,no,yes,no,no,no,no
+"star, 8 soft points",69,3,45,1,no,no,no,no,yes,no,no,no,no
+"star, 8 soft points",69,3,45,2,no,no,no,no,yes,no,no,no,no
+"star, 8 soft points",69,4.8,0,1,no,yes,yes,no,no,no,no,no,no
+"star, 8 soft points",69,4.8,0,2,no,yes,yes,yes,yes,no,no,no,no
+"star, 8 soft points",69,4.8,20,1,yes,yes,yes,no,yes,no,no,no,no
+"star, 8 soft points",69,4.8,20,2,no,no,yes,no,yes,no,no,no,no
+"star, 8 soft points",69,4.8,45,1,no,yes,yes,yes,yes,no,no,no,no
+"star, 8 soft points",69,4.8,45,2,no,no,no,yes,yes,no,no,no,no
+"star, 8 soft points",97,3,0,1,no,no,no,no,no,no,no,no,no
+"star, 8 soft points",97,3,0,2,no,yes,no,no,no,no,no,no,no
+"star, 8 soft points",97,3,20,1,no,no,no,no,yes,no,no,no,no
+"star, 8 soft points",97,3,20,2,no,yes,no,no,no,no,no,no,no
+"star, 8 soft points",97,3,45,1,no,no,no,no,no,no,no,no,no
+"star, 8 soft points",97,3,45,2,no,no,no,no,yes,no,no,no,no
+"star, 8 soft points",97,4.8,0,1,yes,yes,yes,no,yes,no,no,no,no
+"star, 8 soft points",97,4.8,0,2,no,yes,yes,no,yes,no,no,no,no
+"star, 8 soft points",97,4.8,20,1,no,yes,no,no,yes,no,no,no,no
+"star, 8 soft points",97,4.8,20,2,no,yes,no,no,yes,no,no,no,no
+"star, 8 soft points",97,4.8,45,1,no,yes,yes,no,yes,no,no,no,no
+"star, 8 soft points",97,4.8,45,2,yes,no,yes,no,yes,no,no,no,no
+"round, centre 2 wide",37,3,0,1,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",37,3,0,2,no,no,no,yes,yes,no,no,no,no
+"round, centre 2 wide",37,3,20,1,no,no,no,yes,yes,no,no,no,no
+"round, centre 2 wide",37,3,20,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",37,3,45,1,no,no,no,yes,yes,no,no,no,no
+"round, centre 2 wide",37,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",37,4.8,0,1,no,no,no,yes,yes,no,no,no,no
+"round, centre 2 wide",37,4.8,0,2,yes,no,no,yes,yes,no,no,no,no
+"round, centre 2 wide",37,4.8,20,1,no,no,no,yes,yes,no,no,no,no
+"round, centre 2 wide",37,4.8,20,2,yes,no,no,yes,yes,no,no,no,no
+"round, centre 2 wide",37,4.8,45,1,yes,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",37,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",69,3,0,1,no,yes,no,yes,yes,no,no,no,no
+"round, centre 2 wide",69,3,0,2,no,no,no,yes,yes,no,no,no,no
+"round, centre 2 wide",69,3,20,1,no,no,no,yes,yes,no,no,no,no
+"round, centre 2 wide",69,3,20,2,no,no,no,yes,yes,no,no,no,no
+"round, centre 2 wide",69,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",69,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",69,4.8,0,1,yes,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",69,4.8,0,2,yes,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",69,4.8,20,1,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",69,4.8,20,2,yes,no,no,yes,yes,no,no,no,no
+"round, centre 2 wide",69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,3,0,1,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,3,0,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,3,20,1,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,3,20,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,4.8,0,1,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,4.8,0,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,4.8,20,1,yes,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,4.8,20,2,yes,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, centre 2 wide",97,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2.4 wide",37,3,0,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",37,3,0,2,yes,no,no,yes,yes,yes,no,no,no
+"round, centre 2.4 wide",37,3,20,1,yes,no,no,yes,yes,no,no,no,no
+"round, centre 2.4 wide",37,3,20,2,yes,no,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",37,3,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",37,3,45,2,no,yes,no,yes,yes,no,no,no,no
+"round, centre 2.4 wide",37,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 2.4 wide",37,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 2.4 wide",37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",37,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",37,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",37,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",69,3,0,1,yes,no,no,yes,yes,no,no,no,no
+"round, centre 2.4 wide",69,3,0,2,no,no,no,yes,yes,yes,no,no,no
+"round, centre 2.4 wide",69,3,20,1,yes,yes,no,yes,yes,no,no,no,no
+"round, centre 2.4 wide",69,3,20,2,yes,yes,no,yes,yes,no,no,no,no
+"round, centre 2.4 wide",69,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, centre 2.4 wide",69,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2.4 wide",69,4.8,0,1,yes,yes,no,yes,yes,yes,no,no,no
+"round, centre 2.4 wide",69,4.8,0,2,yes,yes,no,yes,yes,yes,no,no,no
+"round, centre 2.4 wide",69,4.8,20,1,yes,yes,yes,yes,no,no,no,no,no
+"round, centre 2.4 wide",69,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",69,4.8,45,1,no,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",69,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",97,3,0,1,yes,yes,no,yes,yes,yes,no,no,no
+"round, centre 2.4 wide",97,3,0,2,no,yes,no,yes,yes,no,no,no,no
+"round, centre 2.4 wide",97,3,20,1,no,no,yes,yes,no,no,no,no,no
+"round, centre 2.4 wide",97,3,20,2,yes,yes,no,yes,yes,no,no,no,no
+"round, centre 2.4 wide",97,3,45,1,no,yes,no,yes,no,no,no,no,no
+"round, centre 2.4 wide",97,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, centre 2.4 wide",97,4.8,0,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",97,4.8,0,2,no,yes,no,yes,no,yes,no,no,no
+"round, centre 2.4 wide",97,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",97,4.8,20,2,yes,yes,no,yes,yes,no,no,no,no
+"round, centre 2.4 wide",97,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.4 wide",97,4.8,45,2,no,yes,no,yes,no,no,no,no,no
+"round, centre 2.7 wide",37,3,0,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",37,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 2.7 wide",37,3,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",37,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",37,3,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",37,3,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",37,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 2.7 wide",37,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 2.7 wide",37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",37,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",37,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",37,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",69,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 2.7 wide",69,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 2.7 wide",69,3,20,1,yes,yes,no,yes,yes,no,no,no,no
+"round, centre 2.7 wide",69,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",69,3,45,1,no,no,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",69,3,45,2,no,no,yes,yes,no,no,no,no,no
+"round, centre 2.7 wide",69,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 2.7 wide",69,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 2.7 wide",69,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",69,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",69,4.8,45,1,no,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",69,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",97,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 2.7 wide",97,3,0,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",97,3,20,1,no,no,yes,yes,no,no,no,no,no
+"round, centre 2.7 wide",97,3,20,2,no,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",97,3,45,1,no,no,yes,yes,no,no,no,no,no
+"round, centre 2.7 wide",97,3,45,2,no,yes,yes,yes,no,no,no,no,no
+"round, centre 2.7 wide",97,4.8,0,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",97,4.8,0,2,no,yes,yes,yes,no,yes,no,no,no
+"round, centre 2.7 wide",97,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",97,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",97,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 2.7 wide",97,4.8,45,2,no,yes,yes,yes,no,no,no,no,no
+"round, centre 3.3 wide",37,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.3 wide",37,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.3 wide",37,3,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",37,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",37,3,45,1,yes,yes,no,yes,yes,no,no,no,no
+"round, centre 3.3 wide",37,3,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",37,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.3 wide",37,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.3 wide",37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",37,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",37,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",37,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",69,3,0,1,yes,no,yes,yes,yes,yes,no,no,no
+"round, centre 3.3 wide",69,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.3 wide",69,3,20,1,yes,yes,no,yes,yes,no,no,no,no
+"round, centre 3.3 wide",69,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",69,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, centre 3.3 wide",69,3,45,2,no,no,yes,yes,no,no,no,no,no
+"round, centre 3.3 wide",69,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.3 wide",69,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.3 wide",69,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",69,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",69,4.8,45,1,no,yes,yes,yes,no,no,no,no,no
+"round, centre 3.3 wide",69,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",97,3,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.3 wide",97,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.3 wide",97,3,20,1,no,no,yes,yes,no,no,no,no,no
+"round, centre 3.3 wide",97,3,20,2,no,yes,yes,yes,no,no,no,no,no
+"round, centre 3.3 wide",97,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, centre 3.3 wide",97,3,45,2,no,yes,no,yes,no,no,no,no,no
+"round, centre 3.3 wide",97,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.3 wide",97,4.8,0,2,no,yes,yes,yes,no,yes,no,no,no
+"round, centre 3.3 wide",97,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",97,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",97,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.3 wide",97,4.8,45,2,no,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",37,3,0,1,no,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.6 wide",37,3,0,2,no,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.6 wide",37,3,20,1,no,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",37,3,20,2,no,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",37,3,45,1,yes,yes,no,yes,yes,no,no,no,no
+"round, centre 3.6 wide",37,3,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",37,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.6 wide",37,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.6 wide",37,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",37,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",37,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",37,4.8,45,2,yes,yes,yes,yes,no,no,no,no,no
+"round, centre 3.6 wide",69,3,0,1,no,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.6 wide",69,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.6 wide",69,3,20,1,no,no,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",69,3,20,2,no,yes,no,yes,yes,no,no,no,no
+"round, centre 3.6 wide",69,3,45,1,no,no,yes,yes,no,no,no,no,no
+"round, centre 3.6 wide",69,3,45,2,no,no,yes,yes,no,no,no,no,no
+"round, centre 3.6 wide",69,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.6 wide",69,4.8,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.6 wide",69,4.8,20,1,yes,yes,yes,yes,no,no,no,no,no
+"round, centre 3.6 wide",69,4.8,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",69,4.8,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",69,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",97,3,0,1,no,no,no,yes,yes,yes,no,no,no
+"round, centre 3.6 wide",97,3,0,2,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.6 wide",97,3,20,1,no,no,yes,yes,no,no,no,no,no
+"round, centre 3.6 wide",97,3,20,2,no,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",97,3,45,1,no,no,yes,yes,no,no,no,no,no
+"round, centre 3.6 wide",97,3,45,2,no,yes,yes,yes,no,no,no,no,no
+"round, centre 3.6 wide",97,4.8,0,1,yes,yes,yes,yes,yes,yes,no,no,no
+"round, centre 3.6 wide",97,4.8,0,2,no,yes,yes,yes,no,yes,no,no,no
+"round, centre 3.6 wide",97,4.8,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 3.6 wide",97,4.8,20,2,yes,yes,yes,yes,no,no,no,no,no
+"round, centre 3.6 wide",97,4.8,45,1,yes,yes,yes,yes,no,no,no,no,no
+"round, centre 3.6 wide",97,4.8,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, centre 4 wide",37,3,0,1,no,yes,no,yes,no,yes,no,no,no
+"round, centre 4 wide",37,3,0,2,no,no,no,yes,no,yes,no,no,no
+"round, centre 4 wide",37,3,20,1,no,no,no,yes,yes,no,no,no,no
+"round, centre 4 wide",37,3,20,2,no,no,no,yes,no,no,no,no,no
+"round, centre 4 wide",37,3,45,1,no,yes,no,yes,no,no,no,no,no
+"round, centre 4 wide",37,3,45,2,no,yes,no,yes,no,no,no,no,no
+"round, centre 4 wide",37,4.8,0,1,no,yes,no,yes,yes,yes,no,no,no
+"round, centre 4 wide",37,4.8,0,2,no,no,no,yes,yes,yes,no,no,no
+"round, centre 4 wide",37,4.8,20,1,no,yes,no,yes,no,no,no,no,no
+"round, centre 4 wide",37,4.8,20,2,no,yes,no,yes,yes,no,no,no,no
+"round, centre 4 wide",37,4.8,45,1,no,yes,no,yes,no,no,no,no,no
+"round, centre 4 wide",37,4.8,45,2,no,yes,yes,yes,no,no,no,no,no
+"round, centre 4 wide",69,3,0,1,no,no,no,yes,no,yes,no,no,no
+"round, centre 4 wide",69,3,0,2,no,yes,no,yes,yes,yes,no,no,no
+"round, centre 4 wide",69,3,20,1,no,no,no,yes,yes,no,no,no,no
+"round, centre 4 wide",69,3,20,2,no,no,no,yes,no,no,no,no,no
+"round, centre 4 wide",69,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, centre 4 wide",69,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, centre 4 wide",69,4.8,0,1,no,yes,no,yes,no,yes,no,no,no
+"round, centre 4 wide",69,4.8,0,2,no,yes,no,yes,no,yes,no,no,no
+"round, centre 4 wide",69,4.8,20,1,no,yes,no,yes,no,no,no,no,no
+"round, centre 4 wide",69,4.8,20,2,no,yes,no,yes,no,no,no,no,no
+"round, centre 4 wide",69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, centre 4 wide",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, centre 4 wide",97,3,0,1,no,yes,no,yes,no,yes,no,no,no
+"round, centre 4 wide",97,3,0,2,no,yes,no,yes,no,yes,no,no,no
+"round, centre 4 wide",97,3,20,1,no,no,no,yes,no,no,no,no,no
+"round, centre 4 wide",97,3,20,2,no,no,no,yes,no,no,no,no,no
+"round, centre 4 wide",97,3,45,1,no,no,no,yes,no,no,no,no,no
+"round, centre 4 wide",97,3,45,2,no,yes,no,yes,no,no,no,no,no
+"round, centre 4 wide",97,4.8,0,1,no,yes,yes,yes,no,yes,no,no,no
+"round, centre 4 wide",97,4.8,0,2,no,yes,no,yes,no,yes,no,no,no
+"round, centre 4 wide",97,4.8,20,1,no,yes,no,yes,no,no,no,no,no
+"round, centre 4 wide",97,4.8,20,2,no,yes,yes,yes,no,no,no,no,no
+"round, centre 4 wide",97,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, centre 4 wide",97,4.8,45,2,no,yes,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",37,3,0,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",37,3,0,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",37,3,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",37,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",37,3,45,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",37,3,45,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",37,4.8,0,1,no,no,no,yes,no,yes,no,no,no
+"round, light hole 0.5 in centre",37,4.8,0,2,no,no,no,yes,no,yes,no,no,no
+"round, light hole 0.5 in centre",37,4.8,20,1,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",37,4.8,20,2,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",37,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",37,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",69,3,0,1,yes,no,yes,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",69,3,0,2,yes,no,yes,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",69,3,20,1,yes,yes,yes,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",69,3,20,2,yes,yes,yes,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",69,3,45,1,no,no,yes,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",69,3,45,2,no,no,yes,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",69,4.8,0,1,no,no,no,yes,no,yes,no,no,no
+"round, light hole 0.5 in centre",69,4.8,0,2,no,no,no,yes,no,yes,no,no,no
+"round, light hole 0.5 in centre",69,4.8,20,1,no,yes,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",69,4.8,20,2,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",69,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",69,4.8,45,2,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",97,3,0,1,yes,no,yes,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",97,3,0,2,yes,yes,no,yes,yes,no,no,no,no
+"round, light hole 0.5 in centre",97,3,20,1,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",97,3,20,2,yes,yes,yes,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",97,3,45,1,no,yes,yes,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",97,3,45,2,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",97,4.8,0,1,no,yes,no,yes,no,yes,no,no,no
+"round, light hole 0.5 in centre",97,4.8,0,2,no,no,no,yes,no,yes,no,no,no
+"round, light hole 0.5 in centre",97,4.8,20,1,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",97,4.8,20,2,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",97,4.8,45,1,no,no,no,yes,no,no,no,no,no
+"round, light hole 0.5 in centre",97,4.8,45,2,no,no,no,yes,no,no,no,no,no

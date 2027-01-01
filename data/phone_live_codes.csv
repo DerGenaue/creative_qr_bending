@@ -1,0 +1,475 @@
+run,test,app,order,code,number_of_changes,changes,screen_pixels_per_point,read,speed,ms
+1,adaptive test,Sony camera app,1,plain,0,,9,yes,at once,2673
+1,adaptive test,Sony camera app,2,changed,1,dotted lines random,9,yes,at once,2901
+1,adaptive test,Sony camera app,3,changed,2,small markers missing except bottom right + dotted lines random,9,yes,at once,2388
+1,adaptive test,Sony camera app,4,changed,2,small markers missing except bottom right + format information: top-left copy destroyed,9,yes,at once,3844
+1,adaptive test,Sony camera app,5,changed,2,corner markers round + format information: top-left copy destroyed,9,yes,at once,3815
+1,adaptive test,Sony camera app,6,changed,2,corner markers round + inverted,9,yes,at once,3112
+1,adaptive test,Sony camera app,7,unreadable on purpose,0,,9,no,,14783
+1,adaptive test,Sony camera app,8,changed,2,bottom-right small marker missing + inverted,9,no,,9238
+1,adaptive test,Sony camera app,9,changed,2,inverted + dark points as dots = 0.45,9,yes,at once,2731
+1,adaptive test,Sony camera app,10,changed,2,dark points as dots = 0.45 + quiet zone on a dark page (normal 4) = 1 point,9,yes,at once,2577
+1,adaptive test,Sony camera app,11,changed,2,"damaged bytes, share of what can be repaired = 100% + quiet zone on a dark page (normal 4) = 1 point",9,yes,at once,3828
+1,adaptive test,Sony camera app,12,plain,0,,9,yes,at once,3548
+1,adaptive test,Sony camera app,13,changed,2,"corner markers in three different shapes (round, leaf, octagon) + damaged bytes, share of what can be repaired = 100%",9,yes,at once,4792
+1,adaptive test,Sony camera app,14,changed,2,corner marker ring of 16 touching dots + light points as dots = 0.45,9,yes,at once,2927
+1,adaptive test,Sony camera app,15,changed,2,corner marker ring of 16 touching dots + light points as dots = 0.3,9,yes,at once,3587
+1,adaptive test,Sony camera app,16,changed,2,corner markers round + format information: top-left copy destroyed,9,yes,at once,3611
+1,adaptive test,Sony camera app,17,changed,1,dark points as dots = 0.3,9,yes,at once,3698
+1,adaptive test,Sony camera app,18,changed,3,format information: other copy destroyed + dark points as dots = 0.3 + dotted lines solid dark,9,yes,at once,3697
+1,adaptive test,Sony camera app,19,changed,3,small markers solid dark except bottom right + corner markers square with round centre + light points as dots = 0.3,9,yes,at once,5762
+1,adaptive test,Sony camera app,20,changed,4,small markers solid dark except bottom right + corner markers square with round centre + format information: other copy destroyed + size information: one copy destroyed,9,yes,at once,3555
+1,adaptive test,Sony camera app,21,changed,1,small marker dot width (normal 1) = 0.4,9,yes,at once,5720
+1,adaptive test,Sony camera app,22,plain,0,,9,yes,at once,2205
+1,adaptive test,Sony camera app,23,changed,1,quiet zone on a dark page (normal 4) = 0 points,9,no,,8800
+1,adaptive test,Sony camera app,24,changed,1,bottom-right small marker missing,9,no,,8231
+1,adaptive test,Sony camera app,25,changed,3,corner markers octagonal + inverted + code turned 45 degrees,9,yes,at once,2529
+1,adaptive test,Sony camera app,26,changed,2,corner markers round + code turned 45 degrees,9,yes,at once,4754
+1,adaptive test,Sony camera app,27,changed,1,points per side (normal 45) = 97,4,yes,at once,5747
+1,adaptive test,Sony camera app,28,changed,1,quiet zone on a dark page (normal 4) = 0 points,9,no,,9197
+1,adaptive test,Sony camera app,29,changed,1,bottom-right small marker missing,9,yes,takes a while,8265
+1,adaptive test,Sony camera app,30,changed,2,bottom-right small marker missing + corner marker centre a heart,9,yes,takes a while,9794
+1,adaptive test,Sony camera app,31,changed,2,bottom-right small marker missing + corner markers round with square centre,9,no,,9608
+1,adaptive test,Sony camera app,32,plain,0,,9,yes,takes a while,8083
+1,adaptive test,Sony camera app,33,changed,2,bottom-right small marker missing + corner markers diamond-shaped,9,yes,at once,4485
+1,adaptive test,Sony camera app,34,changed,1,contrast = 1.25:1,9,no,,10968
+1,adaptive test,Sony camera app,35,changed,4,"corner markers in three different shapes (round, leaf, octagon) + format information: wrong points in both copies = 3 + size information: one copy destroyed + dotted lines solid dark",9,yes,at once,2602
+1,adaptive test,Sony camera app,36,unreadable on purpose,0,,9,no,,9350
+1,adaptive test,Sony camera app,37,changed,3,bottom-right small marker missing + corner markers leaf-shaped + format information: wrong points in both copies = 3,9,yes,at once,2353
+1,adaptive test,Sony camera app,38,changed,2,corner markers with soft corners + mirror image,9,yes,at once,3599
+1,adaptive test,Sony camera app,39,changed,1,points 0.5 wide on mid grey,9,yes,at once,3508
+1,adaptive test,Sony camera app,40,changed,1,points per side (normal 45) = 125,3,yes,takes a while,7204
+1,adaptive test,Sony camera app,41,changed,1,code tilted back = 55 degrees,9,no,,10093
+1,adaptive test,Sony camera app,42,changed,1,"points 0.8 wide, pushed off centre = 0.25 points",9,yes,at once,2159
+1,adaptive test,Sony camera app,43,plain,0,,9,yes,at once,3452
+1,adaptive test,Sony camera app,44,changed,2,"corner marker ring of 24 separate dots, square + quiet zone on a dark page (normal 4) = 2 points",9,no,,10232
+1,adaptive test,Sony camera app,45,changed,1,small marker dot width (normal 1) = 0.4,9,no,,9859
+1,adaptive test,Sony camera app,46,changed,1,small marker dot width (normal 1) = 0.6,9,yes,at once,3978
+1,adaptive test,Sony camera app,47,changed,3,corner markers with soft corners + always-dark point light + mirror image,9,yes,at once,3107
+1,adaptive test,Sony camera app,48,changed,1,gap in the corner marker ring facing the next marker (1 point),9,no,,10967
+1,adaptive test,Sony camera app,49,changed,1,format information: top-left copy states another mask,9,yes,at once,2480
+1,adaptive test,Sony camera app,50,changed,1,small marker dot width (normal 1) = 0.4,9,no,,8905
+1,adaptive test,Sony camera app,51,changed,1,light hole in the corner marker centre (1 point),9,no,,6331
+1,adaptive test,Sony camera app,52,changed,1,corner marker centre width (normal 3) = 3.8,9,yes,at once,2459
+1,adaptive test,Sony camera app,53,plain,0,,9,yes,at once,3285
+1,adaptive test,Sony camera app,54,changed,1,corner marker centre width (normal 3) = 2.2,9,yes,at once,3873
+1,adaptive test,Sony camera app,55,changed,1,contrast = 3:1,9,yes,at once,3774
+1,adaptive test,Sony camera app,56,changed,1,small marker dot width (normal 1) = 0.4,9,no,,8288
+1,adaptive test,Sony camera app,57,changed,1,strip around the corner markers = a quarter dark,9,no,,10829
+1,adaptive test,Sony camera app,58,changed,1,strip around the corner markers = a tenth dark,9,yes,at once,3952
+1,adaptive test,Sony camera app,59,changed,1,contrast = 2:1,9,no,,9198
+1,adaptive test,Sony camera app,60,changed,1,code tilted back = 45 degrees,9,no,,10093
+1,adaptive test,Sony camera app,61,plain,0,,9,yes,at once,5387
+2,adaptive test,Android quick settings scanner,1,plain,0,,9,yes,at once,2954
+2,adaptive test,Android quick settings scanner,2,changed,2,small markers missing except bottom right + dotted lines random,9,yes,at once,1614
+2,adaptive test,Android quick settings scanner,3,changed,3,small markers missing except bottom right + format information: top-left copy destroyed + dotted lines random,9,yes,at once,789
+2,adaptive test,Android quick settings scanner,4,changed,2,corner markers round + format information: top-left copy destroyed,9,yes,at once,806
+2,adaptive test,Android quick settings scanner,5,changed,2,bottom-right small marker missing + corner markers round,9,yes,at once,2501
+2,adaptive test,Android quick settings scanner,6,changed,2,bottom-right small marker missing + inverted,9,yes,at once,2379
+2,adaptive test,Android quick settings scanner,7,unreadable on purpose,0,,9,no,,12197
+2,adaptive test,Android quick settings scanner,8,changed,2,inverted + dark points as dots = 0.3,9,yes,at once,3928
+2,adaptive test,Android quick settings scanner,9,changed,2,dark points as dots = 0.3 + quiet zone on a dark page (normal 4) = 1 point,9,yes,at once,1000
+2,adaptive test,Android quick settings scanner,10,changed,2,"damaged bytes, share of what can be repaired = 100% + quiet zone on a dark page (normal 4) = 1 point",9,yes,at once,783
+2,adaptive test,Android quick settings scanner,11,changed,2,"corner markers in three different shapes (round, leaf, octagon) + damaged bytes, share of what can be repaired = 100%",9,yes,at once,836
+2,adaptive test,Android quick settings scanner,12,plain,0,,9,yes,at once,812
+2,adaptive test,Android quick settings scanner,13,changed,1,light points as dots = 0.3,9,yes,at once,635
+2,adaptive test,Android quick settings scanner,14,changed,2,corner marker ring of 16 touching dots + light points as dots = 0.3,9,yes,at once,1924
+2,adaptive test,Android quick settings scanner,15,changed,1,small marker dot width (normal 1) = 0.4,9,yes,at once,756
+2,adaptive test,Android quick settings scanner,16,changed,2,inverted + dark points as dots = 0.3,9,yes,at once,2901
+2,adaptive test,Android quick settings scanner,17,changed,1,contrast = 1.25:1,9,no,,7999
+2,adaptive test,Android quick settings scanner,18,changed,2,format information: other copy destroyed + size information: one copy destroyed,9,yes,at once,811
+2,adaptive test,Android quick settings scanner,19,changed,2,small markers solid dark except bottom right + corner markers square with round centre,9,yes,at once,904
+2,adaptive test,Android quick settings scanner,20,changed,1,quiet zone on a dark page (normal 4) = 0 points,9,yes,at once,596
+2,adaptive test,Android quick settings scanner,21,changed,4,small markers solid dark except bottom right + corner marker centre a heart + format information: other copy destroyed + quiet zone on a dark page (normal 4) = 0 points,9,yes,at once,775
+2,adaptive test,Android quick settings scanner,22,plain,0,,9,yes,at once,756
+2,adaptive test,Android quick settings scanner,23,changed,1,strip around the corner markers = all dark,9,yes,at once,1609
+2,adaptive test,Android quick settings scanner,24,changed,2,strip around the corner markers = all dark + dotted lines solid dark,9,yes,at once,784
+2,adaptive test,Android quick settings scanner,25,changed,1,"points 0.8 wide, pushed off centre = 0.35 points",9,no,,14761
+2,adaptive test,Android quick settings scanner,26,changed,1,gap in the corner marker ring facing the next marker (1 point),9,yes,at once,843
+2,adaptive test,Android quick settings scanner,27,changed,1,points per side (normal 45) = 125,3,yes,at once,2427
+2,adaptive test,Android quick settings scanner,28,changed,3,corner markers round + dotted lines solid dark + code turned 45 degrees,9,yes,at once,1031
+2,adaptive test,Android quick settings scanner,29,changed,1,corner marker width (normal 7) = 5.9,9,no,,6914
+2,adaptive test,Android quick settings scanner,30,changed,1,small marker dot width (normal 1) = 0.4,9,yes,at once,840
+2,adaptive test,Android quick settings scanner,31,changed,3,corner markers octagonal + size information: one copy destroyed + code turned 45 degrees,9,yes,at once,779
+2,adaptive test,Android quick settings scanner,32,plain,0,,9,yes,at once,631
+2,adaptive test,Android quick settings scanner,33,changed,1,light hole in the corner marker centre (1 point),9,yes,at once,1440
+2,adaptive test,Android quick settings scanner,34,changed,2,corner marker ring of 16 touching dots + format information: top-left copy states another mask,9,yes,at once,881
+2,adaptive test,Android quick settings scanner,35,changed,2,corner markers with soft corners + format information: top-left copy states another mask,9,yes,at once,1050
+2,adaptive test,Android quick settings scanner,36,unreadable on purpose,0,,9,no,,8820
+2,adaptive test,Android quick settings scanner,37,changed,2,"corner marker centre a star + damaged bytes, share of what can be repaired = 100%",9,yes,at once,652
+2,adaptive test,Android quick settings scanner,38,changed,1,gap in the corner marker ring at a corner (1.3 points),9,yes,at once,1029
+2,adaptive test,Android quick settings scanner,39,changed,1,corner markers diamond-shaped,9,yes,at once,858
+2,adaptive test,Android quick settings scanner,40,changed,1,points 0.5 wide on mid grey,9,yes,at once,844
+2,adaptive test,Android quick settings scanner,41,changed,1,corner markers leaf-shaped,9,yes,at once,657
+2,adaptive test,Android quick settings scanner,42,changed,1,corner markers flower-shaped (6 petals),9,no,,8739
+2,adaptive test,Android quick settings scanner,43,plain,0,,9,yes,at once,734
+2,adaptive test,Android quick settings scanner,44,changed,1,corner markers round with square centre,9,yes,at once,774
+2,adaptive test,Android quick settings scanner,45,changed,1,"corner marker ring of 24 separate dots, square",9,yes,at once,778
+2,adaptive test,Android quick settings scanner,46,changed,1,points per side (normal 45) = 125,3,yes,at once,1883
+2,adaptive test,Android quick settings scanner,47,changed,1,corner markers hexagonal (6.06 wide one way),9,yes,at once,682
+2,adaptive test,Android quick settings scanner,48,changed,2,"corner markers in three different shapes (round, leaf, octagon) + mirror image",9,yes,at once,916
+2,adaptive test,Android quick settings scanner,49,changed,3,bottom-right small marker missing + small markers missing except bottom right + code tilted back = 30 degrees,9,yes,at once,946
+2,adaptive test,Android quick settings scanner,50,changed,2,light hole in the corner marker centre (1 point) + size information: both copies destroyed,9,no,,8552
+2,adaptive test,Android quick settings scanner,51,changed,2,corner marker centre a heart + always-dark point light,9,yes,at once,751
+2,adaptive test,Android quick settings scanner,52,changed,1,contrast = 2:1,9,yes,at once,596
+2,adaptive test,Android quick settings scanner,53,plain,0,,9,yes,at once,751
+2,adaptive test,Android quick settings scanner,54,changed,1,contrast = 1.5:1,9,yes,at once,798
+2,adaptive test,Android quick settings scanner,55,changed,1,corner marker centre width (normal 3) = 4.2,9,yes,at once,760
+2,adaptive test,Android quick settings scanner,56,changed,1,"points 0.8 wide, pushed off centre = 0.25 points",9,yes,at once,831
+2,adaptive test,Android quick settings scanner,57,changed,2,light hole in the corner marker centre (1 point) + size information: both copies state a wrong size,9,no,,7298
+2,adaptive test,Android quick settings scanner,58,changed,2,gap in the corner marker ring facing the next marker (1 point) + format information: wrong points in both copies = 3,9,yes,at once,1000
+2,adaptive test,Android quick settings scanner,59,changed,2,corner markers star-shaped (5 points) + format information: wrong points in both copies = 3,9,yes,at once,2745
+2,adaptive test,Android quick settings scanner,60,changed,1,light hole in the corner marker centre (1 point),9,yes,at once,1410
+2,adaptive test,Android quick settings scanner,61,changed,1,small marker dot width (normal 1) = 2.2,9,yes,at once,791
+2,adaptive test,Android quick settings scanner,62,changed,1,corner marker width (normal 7) = 7.4,9,yes,at once,655
+2,adaptive test,Android quick settings scanner,63,plain,0,,9,yes,at once,684
+2,adaptive test,Android quick settings scanner,64,changed,1,corner marker width (normal 7) = 8.2,9,no,,9345
+2,adaptive test,Android quick settings scanner,65,changed,1,corner marker centre width (normal 3) = 1.8,9,yes,at once,1653
+2,adaptive test,Android quick settings scanner,66,unreadable on purpose,0,,9,no,,7584
+2,adaptive test,Android quick settings scanner,67,changed,1,corner marker width (normal 7) = 6.6,9,yes,at once,630
+2,adaptive test,Android quick settings scanner,68,changed,1,corner marker width (normal 7) = 6.3,9,yes,at once,1907
+2,adaptive test,Android quick settings scanner,69,changed,1,corner marker width (normal 7) = 7.7,9,yes,at once,1038
+2,adaptive test,Android quick settings scanner,70,changed,1,code tilted back = 55 degrees,9,yes,at once,922
+2,adaptive test,Android quick settings scanner,71,changed,1,code shown smaller = 35%,3,yes,at once,963
+2,adaptive test,Android quick settings scanner,72,changed,1,red on green of equal brightness,9,no,,8204
+2,adaptive test,Android quick settings scanner,73,changed,3,bottom-right small marker missing + small markers missing except bottom right + code tilted back = 30 degrees,9,yes,at once,1129
+2,adaptive test,Android quick settings scanner,74,plain,0,,9,yes,at once,847
+2,adaptive test,Android quick settings scanner,75,changed,2,corner markers hexagonal (6.06 wide one way) + size information: both copies destroyed,9,no,,10112
+2,adaptive test,Android quick settings scanner,76,changed,1,size information: both copies destroyed,9,no,,8599
+2,adaptive test,Android quick settings scanner,77,changed,3,corner markers octagonal + always-dark point light + mirror image,9,yes,at once,996
+2,adaptive test,Android quick settings scanner,78,changed,1,corner marker centre width (normal 3) = 1.8,9,no,,8699
+2,adaptive test,Android quick settings scanner,79,changed,1,corner marker centre width (normal 3) = 2.2,9,yes,at once,818
+2,adaptive test,Android quick settings scanner,80,changed,1,small marker dot width (normal 1) = 2.2,9,yes,at once,2086
+2,adaptive test,Android quick settings scanner,81,changed,1,corner marker centre width (normal 3) = 4.2,9,yes,at once,951
+2,adaptive test,Android quick settings scanner,82,changed,1,corner markers square with round centre,9,yes,at once,800
+2,adaptive test,Android quick settings scanner,83,changed,1,corner marker centre width (normal 3) = 1.8,9,yes,at once,3421
+2,adaptive test,Android quick settings scanner,84,plain,0,,9,yes,at once,842
+2,adaptive test,Android quick settings scanner,85,changed,1,code shown smaller = 35%,3,yes,at once,669
+2,adaptive test,Android quick settings scanner,86,changed,3,corner markers round with square centre + size information: both copies state a wrong size + dotted lines random,9,no,,7537
+2,adaptive test,Android quick settings scanner,87,changed,1,size information: both copies state a wrong size,9,no,,7309
+2,adaptive test,Android quick settings scanner,88,changed,1,"points 0.8 wide, pushed off centre = 0.25 points",9,yes,at once,635
+2,adaptive test,Android quick settings scanner,89,changed,1,corner marker centre width (normal 3) = 1.8,9,yes,at once,3436
+2,adaptive test,Android quick settings scanner,90,changed,4,corner markers with soft corners + format information: top-left copy destroyed + light points as dots = 0.8 + dotted lines random,9,yes,at once,1015
+2,adaptive test,Android quick settings scanner,91,changed,1,corner markers hexagonal (6.06 wide one way),9,yes,at once,1276
+2,adaptive test,Android quick settings scanner,92,changed,3,gap in the corner marker ring at a corner (1.3 points) + light points as dots = 0.3 + quiet zone on a dark page (normal 4) = 3 points,9,yes,at once,849
+2,adaptive test,Android quick settings scanner,93,changed,3,corner marker centre a star + quiet zone on a dark page (normal 4) = 3 points + dotted lines random,9,yes,at once,838
+2,adaptive test,Android quick settings scanner,94,plain,0,,9,yes,at once,609
+2,adaptive test,Android quick settings scanner,95,unreadable on purpose,0,,9,no,,10305
+2,adaptive test,Android quick settings scanner,96,changed,2,corner markers round + code turned 45 degrees,9,yes,at once,814
+2,adaptive test,Android quick settings scanner,97,changed,3,corner markers round with square centre + quiet zone on a dark page (normal 4) = 3 points + size information: one copy destroyed,9,yes,at once,807
+2,adaptive test,Android quick settings scanner,98,changed,1,contrast = 1.5:1,9,yes,at once,1565
+2,adaptive test,Android quick settings scanner,99,changed,1,"corner marker ring of 24 separate dots, square",9,yes,at once,833
+2,adaptive test,Android quick settings scanner,100,changed,1,points 0.5 wide on mid grey,9,yes,at once,919
+2,adaptive test,Android quick settings scanner,101,changed,1,code tilted back = 55 degrees,9,yes,at once,923
+2,adaptive test,Android quick settings scanner,102,changed,1,corner marker width (normal 7) = 8.2,9,no,,6529
+2,adaptive test,Android quick settings scanner,103,changed,3,corner markers diamond-shaped + quiet zone on a dark page (normal 4) = 0 points + dotted lines random,9,yes,at once,971
+2,adaptive test,Android quick settings scanner,104,changed,1,corner markers leaf-shaped,9,yes,at once,1621
+2,adaptive test,Android quick settings scanner,105,plain,0,,9,yes,at once,1923
+3,adaptive test,Binary Eye,1,plain,0,,9,yes,at once,4095
+3,adaptive test,Binary Eye,2,changed,1,small markers missing except bottom right,9,yes,at once,953
+3,adaptive test,Binary Eye,3,changed,2,small markers missing except bottom right + dotted lines random,9,yes,at once,857
+3,adaptive test,Binary Eye,4,changed,2,format information: top-left copy destroyed + dotted lines random,9,yes,at once,1065
+3,adaptive test,Binary Eye,5,changed,2,corner markers round + format information: top-left copy destroyed,9,yes,at once,453
+3,adaptive test,Binary Eye,6,changed,2,corner markers round + dark points as dots = 0.3,9,yes,at once,650
+3,adaptive test,Binary Eye,7,unreadable on purpose,0,,9,no,,8987
+3,adaptive test,Binary Eye,8,changed,2,dark points as dots = 0.3 + quiet zone on a dark page (normal 4) = 1 point,9,yes,at once,767
+3,adaptive test,Binary Eye,9,changed,2,"damaged bytes, share of what can be repaired = 100% + quiet zone on a dark page (normal 4) = 1 point",9,yes,at once,547
+3,adaptive test,Binary Eye,10,changed,1,bottom-right small marker missing,9,yes,at once,476
+3,adaptive test,Binary Eye,11,changed,3,"bottom-right small marker missing + damaged bytes, share of what can be repaired = 100% + inverted",9,yes,at once,493
+3,adaptive test,Binary Eye,12,plain,0,,9,yes,at once,490
+3,adaptive test,Binary Eye,13,changed,2,inverted + light points as dots = 0.45,9,yes,at once,504
+3,adaptive test,Binary Eye,14,changed,2,corner marker ring of 16 touching dots + light points as dots = 0.3,9,yes,at once,464
+3,adaptive test,Binary Eye,15,changed,2,"corner markers in three different shapes (round, leaf, octagon) + light points as dots = 0.3",9,yes,at once,468
+3,adaptive test,Binary Eye,16,changed,1,bottom-right small marker missing,9,yes,at once,460
+3,adaptive test,Binary Eye,17,changed,1,small marker dot width (normal 1) = 0.4,9,yes,at once,413
+3,adaptive test,Binary Eye,18,changed,2,small markers solid dark except bottom right + format information: other copy destroyed,9,yes,at once,471
+3,adaptive test,Binary Eye,19,changed,1,contrast = 1.25:1,9,yes,at once,695
+3,adaptive test,Binary Eye,20,changed,1,quiet zone on a dark page (normal 4) = 0 points,9,no,,8710
+3,adaptive test,Binary Eye,21,changed,2,corner markers square with round centre + size information: one copy destroyed,9,yes,at once,554
+3,adaptive test,Binary Eye,22,plain,0,,9,yes,at once,533
+3,adaptive test,Binary Eye,23,changed,2,corner marker centre a heart + dotted lines solid dark,9,yes,at once,528
+3,adaptive test,Binary Eye,24,changed,4,corner markers square with round centre + format information: wrong points in both copies = 3 + size information: one copy destroyed + dotted lines solid dark,9,yes,at once,1265
+3,adaptive test,Binary Eye,25,changed,4,small markers solid dark except bottom right + corner marker ring of 16 touching dots + format information: other copy destroyed + code turned 45 degrees,9,yes,at once,616
+3,adaptive test,Binary Eye,26,changed,1,quiet zone on a dark page (normal 4) = 0 points,9,no,,8550
+3,adaptive test,Binary Eye,27,changed,2,corner markers round + code turned 45 degrees,9,yes,at once,541
+3,adaptive test,Binary Eye,28,changed,1,points per side (normal 45) = 125,3,yes,at once,663
+3,adaptive test,Binary Eye,29,changed,2,"corner marker ring of 24 separate dots, square + format information: wrong points in both copies = 3",9,yes,at once,599
+3,adaptive test,Binary Eye,30,changed,2,corner markers round with square centre + mirror image,9,yes,at once,575
+3,adaptive test,Binary Eye,31,changed,2,corner markers octagonal + mirror image,9,yes,at once,482
+3,adaptive test,Binary Eye,32,plain,0,,9,yes,at once,476
+3,adaptive test,Binary Eye,33,changed,2,corner markers with soft corners + always-dark point light,9,yes,at once,487
+3,adaptive test,Binary Eye,34,changed,2,corner markers hexagonal (6.06 wide one way) + always-dark point light,9,yes,at once,418
+3,adaptive test,Binary Eye,35,changed,1,corner marker centre width (normal 3) = 4.2,9,yes,at once,496
+3,adaptive test,Binary Eye,36,unreadable on purpose,0,,9,no,,7089
+3,adaptive test,Binary Eye,37,changed,1,small marker dot width (normal 1) = 2.2,9,yes,at once,514
+3,adaptive test,Binary Eye,38,changed,2,"corner markers leaf-shaped + damaged bytes, share of what can be repaired = 100%",9,yes,at once,472
+3,adaptive test,Binary Eye,39,changed,2,corner markers diamond-shaped + quiet zone on a dark page (normal 4) = 1 point,9,yes,at once,607
+3,adaptive test,Binary Eye,40,changed,1,points 0.5 wide on mid grey,9,yes,at once,528
+3,adaptive test,Binary Eye,41,changed,1,contrast = 1.25:1,9,yes,at once,575
+3,adaptive test,Binary Eye,42,changed,1,code tilted back = 55 degrees,9,yes,at once,459
+3,adaptive test,Binary Eye,43,plain,0,,9,yes,at once,387
+3,adaptive test,Binary Eye,44,changed,1,"points 0.8 wide, pushed off centre = 0.25 points",9,yes,at once,436
+3,adaptive test,Binary Eye,45,changed,1,gap in the corner marker ring facing the next marker (1 point),9,no,,8515
+3,adaptive test,Binary Eye,46,changed,1,light hole in the corner marker centre (1 point),9,no,,7845
+3,adaptive test,Binary Eye,47,changed,1,corner marker width (normal 7) = 6.6,9,yes,at once,642
+3,adaptive test,Binary Eye,48,changed,1,small marker dot width (normal 1) = 0.4,9,yes,at once,813
+3,adaptive test,Binary Eye,49,changed,1,corner marker centre width (normal 3) = 2.2,9,yes,at once,660
+3,adaptive test,Binary Eye,50,changed,1,points per side (normal 45) = 125,3,yes,at once,482
+3,adaptive test,Binary Eye,51,changed,1,gap in the corner marker ring at a corner (1.3 points),9,no,,5041
+3,adaptive test,Binary Eye,52,changed,1,corner markers flower-shaped (6 petals),9,yes,at once,493
+3,adaptive test,Binary Eye,53,plain,0,,9,yes,at once,477
+3,adaptive test,Binary Eye,54,changed,1,strip around the corner markers = a quarter dark,9,no,,11904
+3,adaptive test,Binary Eye,55,changed,2,inverted + strip around the corner markers = a tenth dark,9,yes,at once,619
+3,adaptive test,Binary Eye,56,changed,1,"points 0.8 wide, pushed off centre = 0.35 points",9,yes,at once,1606
+3,adaptive test,Binary Eye,57,changed,1,format information: top-left copy states another mask,9,yes,at once,6344
+3,adaptive test,Binary Eye,58,changed,1,corner marker centre a star,9,no,,5825
+3,adaptive test,Binary Eye,59,changed,1,strip around the corner markers = a quarter dark,9,no,,9583
+3,adaptive test,Binary Eye,60,changed,1,size information: both copies destroyed,9,no,,5630
+3,adaptive test,Binary Eye,61,plain,0,,9,yes,at once,666
+3,adaptive test,Binary Eye,62,changed,1,corner marker width (normal 7) = 7.4,9,no,,5010
+3,adaptive test,Binary Eye,63,changed,1,corner marker width (normal 7) = 7.2,9,yes,at once,657
+3,adaptive test,Binary Eye,64,changed,1,corner marker width (normal 7) = 6.3,9,yes,at once,6871
+3,adaptive test,Binary Eye,65,unreadable on purpose,0,,9,no,,7073
+3,adaptive test,Binary Eye,66,changed,1,corner marker width (normal 7) = 5.9,9,no,,7076
+3,adaptive test,Binary Eye,67,changed,1,light hole in the corner marker centre (1 point),9,no,,5720
+3,adaptive test,Binary Eye,68,changed,1,corner marker width (normal 7) = 7.4,9,no,,7951
+3,adaptive test,Binary Eye,69,changed,1,code shown smaller = 70%,6,yes,at once,755
+3,adaptive test,Binary Eye,70,changed,3,bottom-right small marker missing + small markers missing except bottom right + code tilted back = 30 degrees,9,yes,at once,1138
+3,adaptive test,Binary Eye,71,changed,1,"corner markers in three different shapes (round, leaf, octagon)",9,yes,at once,551
+3,adaptive test,Binary Eye,72,plain,0,,9,yes,at once,473
+3,adaptive test,Binary Eye,73,changed,3,gap in the corner marker ring facing the next marker (1 point) + format information: top-left copy destroyed + dotted lines random,9,no,,5337
+3,adaptive test,Binary Eye,74,changed,1,size information: both copies state a wrong size,9,no,,4981
+3,adaptive test,Binary Eye,75,changed,1,corner marker centre width (normal 3) = 4.2,9,yes,at once,641
+3,adaptive test,Binary Eye,76,changed,1,small marker dot width (normal 1) = 2.2,9,yes,at once,527
+3,adaptive test,Binary Eye,77,changed,1,corner markers star-shaped (5 points),9,no,,4259
+3,adaptive test,Binary Eye,78,changed,1,corner marker centre width (normal 3) = 1.8,9,yes,at once,909
+3,adaptive test,Binary Eye,79,changed,2,corner marker centre a heart + dark points as dots = 0.3,9,yes,at once,574
+3,adaptive test,Binary Eye,80,changed,1,size information: both copies destroyed,9,no,,4948
+3,adaptive test,Binary Eye,81,changed,1,corner marker centre a star,9,no,,5459
+3,adaptive test,Binary Eye,82,plain,0,,9,yes,at once,1222
+4,adaptive test,QR Scanner (PFA),1,plain,0,,9,yes,at once,2197
+4,adaptive test,QR Scanner (PFA),2,changed,2,small markers missing except bottom right + dotted lines random,9,yes,at once,1348
+4,adaptive test,QR Scanner (PFA),3,changed,3,small markers missing except bottom right + format information: top-left copy destroyed + dotted lines random,9,yes,at once,763
+4,adaptive test,QR Scanner (PFA),4,changed,2,corner markers round + format information: top-left copy destroyed,9,yes,at once,663
+4,adaptive test,QR Scanner (PFA),5,changed,2,"corner markers round + damaged bytes, share of what can be repaired = 100%",9,yes,at once,2647
+4,adaptive test,QR Scanner (PFA),6,changed,2,"damaged bytes, share of what can be repaired = 100% + quiet zone on a dark page (normal 4) = 1 point",9,yes,at once,688
+4,adaptive test,QR Scanner (PFA),7,unreadable on purpose,0,,9,no,,8216
+4,adaptive test,QR Scanner (PFA),8,changed,2,dark points as dots = 0.3 + quiet zone on a dark page (normal 4) = 1 point,9,yes,at once,695
+4,adaptive test,QR Scanner (PFA),9,changed,2,inverted + dark points as dots = 0.3,9,yes,at once,664
+4,adaptive test,QR Scanner (PFA),10,changed,2,bottom-right small marker missing + inverted,9,no,,8783
+4,adaptive test,QR Scanner (PFA),11,changed,2,inverted + light points as dots = 0.45,9,yes,at once,780
+4,adaptive test,QR Scanner (PFA),12,plain,0,,9,yes,at once,704
+4,adaptive test,QR Scanner (PFA),13,changed,2,corner marker ring of 16 touching dots + light points as dots = 0.45,9,yes,at once,665
+4,adaptive test,QR Scanner (PFA),14,changed,2,"corner markers in three different shapes (round, leaf, octagon) + dotted lines solid dark",9,yes,at once,741
+4,adaptive test,QR Scanner (PFA),15,changed,1,light points as dots = 0.3,9,yes,at once,694
+4,adaptive test,QR Scanner (PFA),16,changed,2,"corner markers round + damaged bytes, share of what can be repaired = 100%",9,yes,at once,737
+4,adaptive test,QR Scanner (PFA),17,changed,3,"corner markers in three different shapes (round, leaf, octagon) + light points as dots = 0.3 + size information: one copy destroyed",9,yes,at once,589
+4,adaptive test,QR Scanner (PFA),18,changed,2,corner markers square with round centre + format information: other copy destroyed,9,yes,at once,669
+4,adaptive test,QR Scanner (PFA),19,changed,3,small markers solid dark except bottom right + corner markers square with round centre + format information: other copy destroyed,9,yes,at once,479
+4,adaptive test,QR Scanner (PFA),20,changed,1,small marker dot width (normal 1) = 0.4,9,no,,7846
+4,adaptive test,QR Scanner (PFA),21,changed,1,bottom-right small marker missing,9,no,,7260
+4,adaptive test,QR Scanner (PFA),22,plain,0,,9,yes,at once,892
+4,adaptive test,QR Scanner (PFA),23,changed,1,points per side (normal 45) = 97,4,yes,at once,715
+4,adaptive test,QR Scanner (PFA),24,changed,3,small markers solid dark except bottom right + corner marker ring of 16 touching dots + format information: wrong points in both copies = 3,9,yes,at once,601
+4,adaptive test,QR Scanner (PFA),25,changed,4,corner markers octagonal + inverted + size information: one copy destroyed + code turned 45 degrees,9,yes,at once,744
+4,adaptive test,QR Scanner (PFA),26,changed,2,corner markers round + code turned 45 degrees,9,yes,at once,626
+4,adaptive test,QR Scanner (PFA),27,changed,1,bottom-right small marker missing,9,no,,9418
+4,adaptive test,QR Scanner (PFA),28,changed,1,small marker dot width (normal 1) = 0.6,9,yes,at once,716
+4,adaptive test,QR Scanner (PFA),29,changed,3,corner markers leaf-shaped + format information: wrong points in both copies = 3 + dotted lines solid dark,9,yes,at once,617
+4,adaptive test,QR Scanner (PFA),30,changed,2,corner markers diamond-shaped + format information: top-left copy states another mask,9,yes,at once,668
+4,adaptive test,QR Scanner (PFA),31,changed,1,quiet zone on a dark page (normal 4) = 0 points,9,no,,8666
+4,adaptive test,QR Scanner (PFA),32,plain,0,,9,yes,at once,984
+4,adaptive test,QR Scanner (PFA),33,changed,2,corner markers with soft corners + format information: top-left copy states another mask,9,yes,at once,615
+4,adaptive test,QR Scanner (PFA),34,changed,1,points 0.5 wide on mid grey,9,yes,at once,546
+4,adaptive test,QR Scanner (PFA),35,changed,1,corner marker centre a heart,9,no,,8671
+4,adaptive test,QR Scanner (PFA),36,changed,3,always-dark point light + mirror image + quiet zone on a dark page (normal 4) = 1 point,9,yes,at once,742
+4,adaptive test,QR Scanner (PFA),37,unreadable on purpose,0,,9,no,,5551
+4,adaptive test,QR Scanner (PFA),38,changed,1,quiet zone on a dark page (normal 4) = 0 points,9,no,,8231
+4,adaptive test,QR Scanner (PFA),39,changed,1,"points 0.8 wide, pushed off centre = 0.25 points",9,yes,at once,771
+4,adaptive test,QR Scanner (PFA),40,changed,1,code tilted back = 55 degrees,9,no,,8612
+4,adaptive test,QR Scanner (PFA),41,changed,1,corner markers round with square centre,9,yes,at once,875
+4,adaptive test,QR Scanner (PFA),42,changed,1,gap in the corner marker ring facing the next marker (1 point),9,no,,10119
+4,adaptive test,QR Scanner (PFA),43,plain,0,,9,yes,at once,708
+4,adaptive test,QR Scanner (PFA),44,changed,1,points per side (normal 45) = 125,3,yes,at once,766
+4,adaptive test,QR Scanner (PFA),45,changed,1,light hole in the corner marker centre (1 point),9,no,,5910
+4,adaptive test,QR Scanner (PFA),46,changed,1,"corner marker ring of 24 separate dots, square",9,yes,at once,1735
+4,adaptive test,QR Scanner (PFA),47,changed,1,corner marker centre width (normal 3) = 2.2,9,yes,at once,1012
+4,adaptive test,QR Scanner (PFA),48,changed,1,corner marker centre width (normal 3) = 3.8,9,yes,at once,699
+4,adaptive test,QR Scanner (PFA),49,changed,4,small markers missing except bottom right + always-dark point light + mirror image + strip around the corner markers = a tenth dark,9,yes,at once,2274
+4,adaptive test,QR Scanner (PFA),50,changed,1,contrast = 2:1,9,no,,6314
+4,adaptive test,QR Scanner (PFA),51,changed,1,contrast = 3:1,9,yes,at once,1089
+4,adaptive test,QR Scanner (PFA),52,plain,0,,9,yes,at once,1187
+5,adaptive test,Google Lens,1,plain,0,,9,yes,at once,4786
+5,adaptive test,Google Lens,2,changed,1,dotted lines random,9,yes,at once,1484
+5,adaptive test,Google Lens,3,changed,2,small markers missing except bottom right + dotted lines random,9,yes,at once,1526
+5,adaptive test,Google Lens,4,changed,2,small markers missing except bottom right + format information: top-left copy destroyed,9,yes,at once,1448
+5,adaptive test,Google Lens,5,changed,2,corner markers round + format information: top-left copy destroyed,9,yes,at once,1317
+5,adaptive test,Google Lens,6,changed,2,corner markers round + inverted,9,yes,at once,578
+5,adaptive test,Google Lens,7,unreadable on purpose,0,,9,no,,8908
+5,adaptive test,Google Lens,8,changed,2,bottom-right small marker missing + inverted,9,yes,at once,3590
+5,adaptive test,Google Lens,9,changed,2,bottom-right small marker missing + dark points as dots = 0.3,9,yes,takes a while,7477
+5,adaptive test,Google Lens,10,changed,2,dark points as dots = 0.3 + quiet zone on a dark page (normal 4) = 1 point,9,yes,takes a while,5066
+5,adaptive test,Google Lens,11,changed,2,"damaged bytes, share of what can be repaired = 100% + quiet zone on a dark page (normal 4) = 1 point",9,yes,at once,1652
+5,adaptive test,Google Lens,12,plain,0,,9,yes,at once,816
+5,adaptive test,Google Lens,13,changed,2,"corner markers in three different shapes (round, leaf, octagon) + damaged bytes, share of what can be repaired = 100%",9,yes,at once,1672
+5,adaptive test,Google Lens,14,changed,1,light points as dots = 0.3,9,yes,at once,1445
+5,adaptive test,Google Lens,15,changed,2,corner marker ring of 16 touching dots + light points as dots = 0.3,9,yes,at once,2528
+5,adaptive test,Google Lens,16,changed,2,corner markers round + inverted,9,yes,at once,3215
+5,adaptive test,Google Lens,17,changed,1,small marker dot width (normal 1) = 0.4,9,yes,at once,1432
+5,adaptive test,Google Lens,18,changed,2,small markers solid dark except bottom right + size information: one copy destroyed,9,yes,at once,1483
+5,adaptive test,Google Lens,19,changed,1,contrast = 1.25:1,9,no,,7357
+5,adaptive test,Google Lens,20,changed,2,format information: other copy destroyed + dotted lines solid dark,9,yes,at once,748
+5,adaptive test,Google Lens,21,changed,3,small markers solid dark except bottom right + corner markers square with round centre + format information: other copy destroyed,9,yes,at once,1565
+5,adaptive test,Google Lens,22,plain,0,,9,yes,at once,1440
+5,adaptive test,Google Lens,23,changed,1,quiet zone on a dark page (normal 4) = 0 points,9,yes,at once,1926
+5,adaptive test,Google Lens,24,changed,2,quiet zone on a dark page (normal 4) = 0 points + strip around the corner markers = all dark,9,no,,7549
+5,adaptive test,Google Lens,25,changed,2,corner marker centre a heart + quiet zone on a dark page (normal 4) = 0 points,9,yes,takes a while,4339
+5,adaptive test,Google Lens,26,changed,1,gap in the corner marker ring facing the next marker (1 point),9,no,,7455
+5,adaptive test,Google Lens,27,changed,2,corner marker ring of 16 touching dots + code turned 45 degrees,9,yes,takes a while,6379
+5,adaptive test,Google Lens,28,changed,2,corner markers round + code turned 45 degrees,9,yes,at once,2537
+5,adaptive test,Google Lens,29,changed,1,points per side (normal 45) = 97,4,yes,at once,994
+5,adaptive test,Google Lens,30,changed,1,small marker dot width (normal 1) = 0.4,9,yes,at once,654
+5,adaptive test,Google Lens,31,changed,3,corner markers octagonal + size information: one copy destroyed + dotted lines solid dark,9,yes,at once,1348
+5,adaptive test,Google Lens,32,plain,0,,9,yes,at once,1344
+5,adaptive test,Google Lens,33,changed,2,"corner markers in three different shapes (round, leaf, octagon) + format information: wrong points in both copies = 3",9,yes,at once,1389
+5,adaptive test,Google Lens,34,changed,2,corner markers leaf-shaped + format information: wrong points in both copies = 3,9,yes,at once,1306
+5,adaptive test,Google Lens,35,changed,1,points per side (normal 45) = 125,3,yes,at once,1478
+5,adaptive test,Google Lens,36,unreadable on purpose,0,,9,no,,7626
+5,adaptive test,Google Lens,37,changed,1,points 0.5 wide on mid grey,9,yes,at once,1055
+5,adaptive test,Google Lens,38,changed,2,corner markers diamond-shaped + always-dark point light,9,yes,at once,701
+5,adaptive test,Google Lens,39,changed,2,corner markers with soft corners + always-dark point light,9,yes,at once,704
+5,adaptive test,Google Lens,40,changed,1,corner markers round with square centre,9,yes,at once,1253
+5,adaptive test,Google Lens,41,changed,1,"corner marker ring of 24 separate dots, square",9,yes,at once,1715
+5,adaptive test,Google Lens,42,changed,1,corner markers hexagonal (6.06 wide one way),9,yes,at once,1111
+5,adaptive test,Google Lens,43,plain,0,,9,yes,takes a while,2662
+5,adaptive test,Google Lens,44,changed,1,small marker dot width (normal 1) = 2.2,9,yes,at once,1022
+5,adaptive test,Google Lens,45,changed,1,"points 0.8 wide, pushed off centre = 0.35 points",9,yes,takes a while,4102
+5,adaptive test,Google Lens,46,changed,2,corner marker centre a heart + quiet zone on a dark page (normal 4) = 0 points,9,yes,takes a while,3653
+5,adaptive test,Google Lens,47,changed,1,corner marker centre width (normal 3) = 4.2,9,yes,at once,1209
+5,adaptive test,Google Lens,48,changed,2,corner markers square with round centre + mirror image,9,yes,at once,2190
+5,adaptive test,Google Lens,49,changed,1,contrast = 1.5:1,9,yes,takes a while,2960
+5,adaptive test,Google Lens,50,changed,1,corner markers flower-shaped (6 petals),9,no,,6633
+5,adaptive test,Google Lens,51,changed,1,light hole in the corner marker centre (1 point),9,yes,takes a while,2655
+5,adaptive test,Google Lens,52,changed,1,gap in the corner marker ring at a corner (1.3 points),9,yes,at once,3250
+5,adaptive test,Google Lens,53,plain,0,,9,yes,at once,2398
+5,adaptive test,Google Lens,54,changed,1,corner marker width (normal 7) = 5.9,9,no,,6226
+5,adaptive test,Google Lens,55,changed,1,format information: top-left copy states another mask,9,no,,3968
+5,adaptive test,Google Lens,56,changed,1,corner marker centre a star,9,yes,takes a while,5289
+5,adaptive test,Google Lens,57,changed,1,strip around the corner markers = a quarter dark,9,yes,takes a while,2770
+5,adaptive test,Google Lens,58,changed,1,strip around the corner markers = half dark,9,yes,takes a while,2259
+5,adaptive test,Google Lens,59,changed,3,bottom-right small marker missing + small markers missing except bottom right + code tilted back = 30 degrees,9,yes,takes a while,2055
+5,adaptive test,Google Lens,60,changed,1,"points 0.8 wide, pushed off centre = 0.35 points",9,no,,8025
+5,adaptive test,Google Lens,61,changed,1,"points 0.8 wide, pushed off centre = 0.25 points",9,yes,at once,1225
+5,adaptive test,Google Lens,62,changed,1,size information: both copies destroyed,9,no,,5113
+5,adaptive test,Google Lens,63,plain,0,,9,yes,takes a while,4444
+5,adaptive test,Google Lens,64,changed,1,corner marker centre width (normal 3) = 1.8,9,no,,5353
+5,adaptive test,Google Lens,65,changed,1,corner marker width (normal 7) = 6.6,9,yes,takes a while,2567
+5,adaptive test,Google Lens,66,unreadable on purpose,0,,9,no,,5761
+5,adaptive test,Google Lens,67,plain,0,,9,yes,at once,2143
+6,adaptive test,Sony camera app,1,plain,0,,9,yes,at once,4387
+6,adaptive test,Sony camera app,2,changed,1,small markers missing except bottom right,9,yes,at once,872
+6,adaptive test,Sony camera app,3,changed,2,small markers missing except bottom right + dotted lines random,9,yes,at once,4609
+6,adaptive test,Sony camera app,4,changed,2,format information: top-left copy destroyed + dotted lines random,9,yes,takes a while,3133
+6,adaptive test,Sony camera app,5,changed,2,corner markers round + format information: top-left copy destroyed,9,yes,at once,3845
+6,adaptive test,Sony camera app,6,changed,2,corner markers round + inverted,9,yes,at once,3398
+6,adaptive test,Sony camera app,7,unreadable on purpose,0,,9,no,,9020
+6,adaptive test,Sony camera app,8,changed,2,bottom-right small marker missing + inverted,9,no,,7757
+6,adaptive test,Sony camera app,9,changed,2,inverted + dark points as dots = 0.45,9,yes,at once,2117
+6,adaptive test,Sony camera app,10,changed,1,"damaged bytes, share of what can be repaired = 100%",9,yes,at once,2538
+6,adaptive test,Sony camera app,11,changed,2,"damaged bytes, share of what can be repaired = 100% + quiet zone on a dark page (normal 4) = 1 point",9,yes,at once,3721
+6,adaptive test,Sony camera app,12,plain,0,,9,yes,at once,3900
+6,adaptive test,Sony camera app,13,changed,2,dark points as dots = 0.3 + quiet zone on a dark page (normal 4) = 1 point,9,yes,takes a while,3662
+6,adaptive test,Sony camera app,14,changed,2,"corner markers in three different shapes (round, leaf, octagon) + dark points as dots = 0.3",9,yes,at once,3328
+6,adaptive test,Sony camera app,15,changed,1,light points as dots = 0.3,9,yes,at once,2057
+6,adaptive test,Sony camera app,16,changed,2,format information: top-left copy destroyed + dotted lines random,9,yes,at once,1195
+6,adaptive test,Sony camera app,17,changed,2,corner marker ring of 16 touching dots + light points as dots = 0.3,9,yes,takes a while,4142
+6,adaptive test,Sony camera app,18,changed,3,corner marker ring of 16 touching dots + light points as dots = 0.3 + dotted lines solid dark,9,yes,at once,3711
+6,adaptive test,Sony camera app,19,changed,2,small markers solid dark except bottom right + format information: other copy destroyed,9,yes,at once,3467
+6,adaptive test,Sony camera app,20,changed,3,corner markers square with round centre + dark points as dots = 0.3 + size information: one copy destroyed,9,yes,at once,4076
+6,adaptive test,Sony camera app,21,changed,4,small markers solid dark except bottom right + corner markers square with round centre + inverted + code turned 45 degrees,9,yes,at once,3565
+6,adaptive test,Sony camera app,22,plain,0,,9,yes,at once,3729
+6,adaptive test,Sony camera app,23,changed,1,bottom-right small marker missing,9,no,,8657
+6,adaptive test,Sony camera app,24,changed,4,"corner markers in three different shapes (round, leaf, octagon) + format information: wrong points in both copies = 3 + size information: one copy destroyed + dotted lines solid dark",9,yes,at once,1654
+6,adaptive test,Sony camera app,25,changed,2,corner markers round + code turned 45 degrees,9,yes,at once,3321
+6,adaptive test,Sony camera app,26,changed,1,points per side (normal 45) = 97,4,yes,takes a while,5050
+6,adaptive test,Sony camera app,27,changed,3,corner markers diamond-shaped + format information: wrong points in both copies = 3 + quiet zone on a dark page (normal 4) = 1 point,9,yes,at once,3704
+6,adaptive test,Sony camera app,28,changed,1,bottom-right small marker missing,9,no,,8906
+6,adaptive test,Sony camera app,29,changed,2,corner markers octagonal + format information: top-left copy states another mask,9,yes,at once,1258
+6,adaptive test,Sony camera app,30,changed,1,corner marker centre a heart,9,yes,takes a while,6674
+6,adaptive test,Sony camera app,31,changed,1,quiet zone on a dark page (normal 4) = 0 points,9,no,,7043
+6,adaptive test,Sony camera app,32,plain,0,,9,yes,at once,749
+6,adaptive test,Sony camera app,33,changed,2,corner marker centre a heart + mirror image,9,no,,8300
+6,adaptive test,Sony camera app,34,changed,1,small marker dot width (normal 1) = 0.6,9,no,,8824
+6,adaptive test,Sony camera app,35,changed,2,corner markers leaf-shaped + format information: top-left copy states another mask,9,yes,at once,1140
+6,adaptive test,Sony camera app,36,unreadable on purpose,0,,9,no,,6578
+6,adaptive test,Sony camera app,37,changed,2,corner markers with soft corners + format information: other copy destroyed,9,yes,at once,1139
+6,adaptive test,Sony camera app,38,changed,1,quiet zone on a dark page (normal 4) = 0 points,9,no,,9039
+6,adaptive test,Sony camera app,39,changed,1,corner marker centre a heart,9,no,,8725
+6,adaptive test,Sony camera app,40,changed,2,always-dark point light + mirror image,9,yes,at once,1040
+6,adaptive test,Sony camera app,41,changed,1,points per side (normal 45) = 97,4,yes,takes a while,7898
+6,adaptive test,Sony camera app,42,changed,1,points 0.5 wide on mid grey,9,yes,at once,3757
+6,adaptive test,Sony camera app,43,plain,0,,9,yes,at once,3376
+6,adaptive test,Sony camera app,44,changed,1,"points 0.8 wide, pushed off centre = 0.25 points",9,yes,at once,3942
+6,adaptive test,Sony camera app,45,changed,2,corner markers round with square centre + quiet zone on a dark page (normal 4) = 1 point,9,yes,at once,3300
+6,adaptive test,Sony camera app,46,changed,1,small marker dot width (normal 1) = 0.8,9,yes,at once,3744
+6,adaptive test,Sony camera app,47,changed,1,corner marker centre a heart,9,yes,at once,6723
+6,adaptive test,Sony camera app,48,changed,1,"corner marker ring of 24 separate dots, square",9,no,,10905
+6,adaptive test,Sony camera app,49,changed,3,corner marker centre a heart + always-dark point light + mirror image,9,yes,at once,8974
+6,adaptive test,Sony camera app,50,changed,2,corner marker centre a heart + mirror image,9,no,,10234
+6,adaptive test,Sony camera app,51,changed,1,light hole in the corner marker centre (1 point),9,no,,8006
+6,adaptive test,Sony camera app,52,changed,1,corner marker centre a heart,9,yes,at once,4770
+6,adaptive test,Sony camera app,53,plain,0,,9,yes,at once,3728
+6,adaptive test,Sony camera app,54,changed,2,always-dark point light + mirror image,9,yes,at once,3502
+6,adaptive test,Sony camera app,55,changed,1,gap in the corner marker ring facing the next marker (1 point),9,no,,9703
+6,adaptive test,Sony camera app,56,changed,1,points per side (normal 45) = 125,3,yes,at once,2261
+6,adaptive test,Sony camera app,57,changed,1,corner marker centre width (normal 3) = 3.8,9,yes,takes a while,4022
+6,adaptive test,Sony camera app,58,changed,1,code tilted back = 45 degrees,9,no,,8648
+6,adaptive test,Sony camera app,59,changed,1,corner marker centre width (normal 3) = 2.2,9,yes,at once,986
+6,adaptive test,Sony camera app,60,changed,1,strip around the corner markers = a quarter dark,9,no,,8494
+6,adaptive test,Sony camera app,61,changed,2,"damaged bytes, share of what can be repaired = 100% + strip around the corner markers = a tenth dark",9,yes,at once,846
+6,adaptive test,Sony camera app,62,changed,1,contrast = 2:1,9,no,,8472
+6,adaptive test,Sony camera app,63,plain,0,,9,yes,at once,891
+6,adaptive test,Sony camera app,64,changed,1,contrast = 3:1,9,yes,at once,3981
+6,adaptive test,Sony camera app,65,unreadable on purpose,0,,9,no,,8602
+6,adaptive test,Sony camera app,66,changed,1,gap in the corner marker ring at a corner (1.3 points),9,no,,6398
+6,adaptive test,Sony camera app,67,changed,1,strip around the corner markers = a quarter dark,9,no,,7006
+6,adaptive test,Sony camera app,68,changed,1,corner marker centre a star,9,no,,6406
+6,adaptive test,Sony camera app,69,changed,1,contrast = 2:1,9,no,,5599
+6,adaptive test,Sony camera app,70,plain,0,,9,yes,at once,782
+6,adaptive test,Sony camera app,71,changed,1,corner marker centre width (normal 3) = 3.8,9,yes,at once,3938
+6,adaptive test,Sony camera app,72,changed,1,small marker dot width (normal 1) = 1.6,9,no,,7901
+6,adaptive test,Sony camera app,73,changed,1,corner markers hexagonal (6.06 wide one way),9,no,,8698
+6,adaptive test,Sony camera app,74,changed,1,size information: both copies destroyed,9,no,,8090
+6,adaptive test,Sony camera app,75,changed,1,corner markers flower-shaped (6 petals),9,no,,6648
+6,adaptive test,Sony camera app,76,plain,0,,9,yes,at once,2920
+6,adaptive test,Sony camera app,77,changed,1,small marker dot width (normal 1) = 1.25,9,yes,at once,2024
+6,adaptive test,Sony camera app,78,changed,1,corner marker width (normal 7) = 6.6,9,no,,9997
+6,adaptive test,Sony camera app,79,changed,1,corner marker width (normal 7) = 7.4,9,no,,8718
+6,adaptive test,Sony camera app,80,plain,0,,9,yes,at once,1505
+7,nine codes,Android quick settings scanner,1,plain,0,,,yes,at once,
+7,nine codes,Android quick settings scanner,2,changed,1,"round corner markers, centre 2 wide",,yes,at once,
+7,nine codes,Android quick settings scanner,3,changed,1,corner marker ring of 12 dots,,yes,at once,
+7,nine codes,Android quick settings scanner,4,changed,1,dark points as dots = 0.35,,yes,at once,
+7,nine codes,Android quick settings scanner,5,changed,1,"inverted, with a light page around it",,yes,at once,
+7,nine codes,Android quick settings scanner,6,changed,1,corner markers turned by 15 degrees,,yes,takes a while,
+7,nine codes,Android quick settings scanner,7,changed,1,corner marker centre a star,,yes,at once,
+7,nine codes,Android quick settings scanner,8,changed,1,"round corner markers, centre 4 wide",,yes,at once,
+7,nine codes,Android quick settings scanner,9,changed,1,quiet zone on a dark page (normal 4) = 0 points,,yes,at once,
+8,nine codes,Sony camera app,1,plain,0,,,yes,at once,
+8,nine codes,Sony camera app,2,changed,1,"round corner markers, centre 2 wide",,no,,
+8,nine codes,Sony camera app,3,changed,1,corner marker ring of 12 dots,,no,,
+8,nine codes,Sony camera app,4,changed,1,dark points as dots = 0.35,,yes,at once,
+8,nine codes,Sony camera app,5,changed,1,"inverted, with a light page around it",,yes,at once,
+8,nine codes,Sony camera app,6,changed,1,corner markers turned by 15 degrees,,no,,
+8,nine codes,Sony camera app,7,changed,1,corner marker centre a star,,no,,
+8,nine codes,Sony camera app,8,changed,1,"round corner markers, centre 4 wide",,yes,at once,
+8,nine codes,Sony camera app,9,changed,1,quiet zone on a dark page (normal 4) = 0 points,,no,,
+9,nine codes,Google Lens,1,plain,0,,,yes,takes a while,
+9,nine codes,Google Lens,2,changed,1,"round corner markers, centre 2 wide",,no,,
+9,nine codes,Google Lens,3,changed,1,corner marker ring of 12 dots,,yes,takes a while,
+9,nine codes,Google Lens,4,changed,1,dark points as dots = 0.35,,yes,takes a while,
+9,nine codes,Google Lens,5,changed,1,"inverted, with a light page around it",,yes,at once,
+9,nine codes,Google Lens,6,changed,1,corner markers turned by 15 degrees,,no,,
+9,nine codes,Google Lens,7,changed,1,corner marker centre a star,,yes,at once,
+9,nine codes,Google Lens,8,changed,1,"round corner markers, centre 4 wide",,yes,at once,
+9,nine codes,Google Lens,9,changed,1,quiet zone on a dark page (normal 4) = 0 points,,yes,at once,

@@ -1,0 +1,1369 @@
+case,points_per_side,pixels_per_point,turned_degrees,code,picture,zxing_java,zxing_java_also_inverted,zxing_cpp_local,zxing_cpp_global,zxing_cpp_inversion_off,zxing_js,html5_qrcode,wechat,jsqr,qr_scanner,zbar,quirc,opencv,opencv_aruco
+normal,37,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+normal,37,3,0,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,37,3,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+normal,37,3,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,37,3,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+normal,37,3,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,37,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+normal,37,3,20,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+normal,37,3,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no
+normal,37,3,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,37,3,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no
+normal,37,3,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+normal,37,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+normal,37,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+normal,37,4.8,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+normal,37,4.8,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,37,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+normal,37,4.8,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+normal,37,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+normal,37,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+normal,37,4.8,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+normal,37,4.8,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+normal,37,4.8,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+normal,37,4.8,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+normal,69,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+normal,69,3,0,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,69,3,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+normal,69,3,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,69,3,20,1,as it is,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,no,yes,yes
+normal,69,3,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,69,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+normal,69,3,20,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,69,3,45,1,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,yes,yes,no
+normal,69,3,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,69,3,45,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+normal,69,3,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,69,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+normal,69,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+normal,69,4.8,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+normal,69,4.8,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+normal,69,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+normal,69,4.8,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+normal,69,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+normal,69,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+normal,69,4.8,45,1,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,yes,yes
+normal,69,4.8,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,69,4.8,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+normal,69,4.8,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+normal,97,3,0,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,3,0,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+normal,97,3,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,3,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,no,no,no
+normal,97,3,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+normal,97,3,20,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,3,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,no,no,no
+normal,97,3,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,3,45,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+normal,97,3,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+normal,97,4.8,0,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,4.8,0,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,yes,yes,yes
+normal,97,4.8,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+normal,97,4.8,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+normal,97,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,4.8,45,1,as it is,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+normal,97,4.8,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+normal,97,4.8,45,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,yes,no,yes
+normal,97,4.8,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,37,3,0,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,37,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no
+inverted,37,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,37,3,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+inverted,37,3,20,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,37,3,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+inverted,37,3,20,2,as it is,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,37,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no
+inverted,37,3,45,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,37,3,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no
+inverted,37,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,37,3,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no
+inverted,37,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,37,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+inverted,37,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,37,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+inverted,37,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,37,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+inverted,37,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,37,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+inverted,37,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,37,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+inverted,37,4.8,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,37,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+inverted,69,3,0,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,69,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+inverted,69,3,0,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,69,3,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+inverted,69,3,20,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,69,3,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+inverted,69,3,20,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,69,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+inverted,69,3,45,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,69,3,45,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,yes,yes,no
+inverted,69,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,69,3,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,no,yes,no,no,no
+inverted,69,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,69,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+inverted,69,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,69,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+inverted,69,4.8,20,1,as it is,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,69,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+inverted,69,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,69,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+inverted,69,4.8,45,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,69,4.8,45,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,yes,yes
+inverted,69,4.8,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,69,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+inverted,97,3,0,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,97,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+inverted,97,3,0,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,97,3,0,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,yes,yes,no,no,no
+inverted,97,3,20,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,97,3,20,1,light and dark swapped first,yes,yes,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+inverted,97,3,20,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,97,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+inverted,97,3,45,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,97,3,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes,no,no,no
+inverted,97,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,97,3,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+inverted,97,4.8,0,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,97,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+inverted,97,4.8,0,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,97,4.8,0,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,yes,yes,yes
+inverted,97,4.8,20,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,97,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+inverted,97,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,97,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no
+inverted,97,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+inverted,97,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,yes,yes,no
+inverted,97,4.8,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+inverted,97,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes,no,yes
+"normal, quiet zone 4 on dark",37,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+"normal, quiet zone 4 on dark",37,3,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",37,3,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+"normal, quiet zone 4 on dark",37,3,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",37,3,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"normal, quiet zone 4 on dark",37,3,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",37,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 4 on dark",37,3,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",37,3,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 4 on dark",37,3,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",37,3,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"normal, quiet zone 4 on dark",37,3,45,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",37,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 4 on dark",37,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",37,4.8,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 4 on dark",37,4.8,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",37,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"normal, quiet zone 4 on dark",37,4.8,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",37,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 4 on dark",37,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",37,4.8,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 4 on dark",37,4.8,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",37,4.8,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"normal, quiet zone 4 on dark",37,4.8,45,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no
+"normal, quiet zone 4 on dark",69,3,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,3,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 4 on dark",69,3,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,3,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes,no,yes
+"normal, quiet zone 4 on dark",69,3,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 4 on dark",69,3,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,3,45,1,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,yes,yes
+"normal, quiet zone 4 on dark",69,3,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,3,45,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"normal, quiet zone 4 on dark",69,3,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"normal, quiet zone 4 on dark",69,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,4.8,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 4 on dark",69,4.8,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 4 on dark",69,4.8,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"normal, quiet zone 4 on dark",69,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,4.8,45,1,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,yes,yes
+"normal, quiet zone 4 on dark",69,4.8,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 4 on dark",69,4.8,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"normal, quiet zone 4 on dark",69,4.8,45,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"normal, quiet zone 4 on dark",97,3,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,3,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"normal, quiet zone 4 on dark",97,3,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,3,20,1,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,yes,no
+"normal, quiet zone 4 on dark",97,3,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,3,20,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"normal, quiet zone 4 on dark",97,3,20,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,3,45,1,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"normal, quiet zone 4 on dark",97,3,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,3,45,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"normal, quiet zone 4 on dark",97,3,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"normal, quiet zone 4 on dark",97,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,4.8,0,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,yes,yes
+"normal, quiet zone 4 on dark",97,4.8,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"normal, quiet zone 4 on dark",97,4.8,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no
+"normal, quiet zone 4 on dark",97,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,4.8,45,1,as it is,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,no,yes,no
+"normal, quiet zone 4 on dark",97,4.8,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 4 on dark",97,4.8,45,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,yes
+"normal, quiet zone 4 on dark",97,4.8,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",37,3,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,3,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+"normal, quiet zone 1 on dark",37,3,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,3,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+"normal, quiet zone 1 on dark",37,3,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+"normal, quiet zone 1 on dark",37,3,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,3,45,1,as it is,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,yes,no,no
+"normal, quiet zone 1 on dark",37,3,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,3,45,2,as it is,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+"normal, quiet zone 1 on dark",37,3,45,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 1 on dark",37,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,4.8,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 1 on dark",37,4.8,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"normal, quiet zone 1 on dark",37,4.8,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+"normal, quiet zone 1 on dark",37,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,4.8,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no
+"normal, quiet zone 1 on dark",37,4.8,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",37,4.8,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",37,4.8,45,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",69,3,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,3,0,2,as it is,no,no,yes,yes,yes,no,no,yes,no,yes,yes,yes,no,no
+"normal, quiet zone 1 on dark",69,3,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,3,20,1,as it is,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",69,3,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,3,20,2,as it is,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",69,3,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,3,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",69,3,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,3,45,2,as it is,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+"normal, quiet zone 1 on dark",69,3,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"normal, quiet zone 1 on dark",69,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,4.8,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",69,4.8,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+"normal, quiet zone 1 on dark",69,4.8,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",69,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,4.8,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"normal, quiet zone 1 on dark",69,4.8,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",69,4.8,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no
+"normal, quiet zone 1 on dark",69,4.8,45,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,3,0,1,as it is,no,no,yes,yes,yes,no,no,yes,no,yes,yes,no,no,no
+"normal, quiet zone 1 on dark",97,3,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,3,0,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"normal, quiet zone 1 on dark",97,3,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,3,20,1,as it is,no,no,yes,yes,yes,no,no,yes,no,yes,yes,no,no,no
+"normal, quiet zone 1 on dark",97,3,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,3,20,2,as it is,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,yes,no,no
+"normal, quiet zone 1 on dark",97,3,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,3,45,1,as it is,no,no,yes,yes,yes,no,no,yes,no,yes,yes,no,no,no
+"normal, quiet zone 1 on dark",97,3,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,3,45,2,as it is,no,no,yes,yes,yes,no,no,yes,no,yes,yes,no,no,no
+"normal, quiet zone 1 on dark",97,3,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",97,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,4.8,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",97,4.8,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",97,4.8,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",97,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,4.8,45,1,as it is,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",97,4.8,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, quiet zone 1 on dark",97,4.8,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"normal, quiet zone 1 on dark",97,4.8,45,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,0,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,20,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,0,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,20,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",37,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,0,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,0,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,20,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",69,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,0,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,0,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,20,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"normal, no quiet zone on dark",97,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,3,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no
+"inverted, dark quiet zone 4 on light",37,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,3,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+"inverted, dark quiet zone 4 on light",37,3,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,3,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no
+"inverted, dark quiet zone 4 on light",37,3,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",37,3,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,3,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",37,3,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,3,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 4 on light",37,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",37,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",37,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",37,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",37,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",37,4.8,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",37,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 4 on light",69,3,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no
+"inverted, dark quiet zone 4 on light",69,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,3,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 4 on light",69,3,20,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,3,20,1,light and dark swapped first,no,no,yes,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",69,3,20,2,as it is,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,no,no,yes
+"inverted, dark quiet zone 4 on light",69,3,45,1,as it is,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,3,45,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,yes,yes,no,yes,no
+"inverted, dark quiet zone 4 on light",69,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,3,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"inverted, dark quiet zone 4 on light",69,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",69,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",69,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",69,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 4 on light",69,4.8,45,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,4.8,45,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,yes,yes
+"inverted, dark quiet zone 4 on light",69,4.8,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",69,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 4 on light",97,3,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 4 on light",97,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,3,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no
+"inverted, dark quiet zone 4 on light",97,3,20,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,3,20,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"inverted, dark quiet zone 4 on light",97,3,20,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,3,20,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,no,yes,yes,no,no
+"inverted, dark quiet zone 4 on light",97,3,45,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,3,45,1,light and dark swapped first,yes,yes,yes,yes,yes,no,no,yes,yes,no,yes,no,no,no
+"inverted, dark quiet zone 4 on light",97,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,3,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"inverted, dark quiet zone 4 on light",97,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 4 on light",97,4.8,0,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,4.8,0,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,yes,yes
+"inverted, dark quiet zone 4 on light",97,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 4 on light",97,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 4 on light",97,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 4 on light",97,4.8,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 4 on light",97,4.8,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,yes
+"inverted, dark quiet zone 2 on light",37,3,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 2 on light",37,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,3,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no
+"inverted, dark quiet zone 2 on light",37,3,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,3,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 2 on light",37,3,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+"inverted, dark quiet zone 2 on light",37,3,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,3,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 2 on light",37,3,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,3,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 2 on light",37,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 2 on light",37,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 2 on light",37,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 2 on light",37,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 2 on light",37,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 2 on light",37,4.8,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",37,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 2 on light",69,3,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no
+"inverted, dark quiet zone 2 on light",69,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,3,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 2 on light",69,3,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,3,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+"inverted, dark quiet zone 2 on light",69,3,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 2 on light",69,3,45,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,3,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,yes
+"inverted, dark quiet zone 2 on light",69,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,3,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,yes,no
+"inverted, dark quiet zone 2 on light",69,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 2 on light",69,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 2 on light",69,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 2 on light",69,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 2 on light",69,4.8,45,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,no,yes,yes
+"inverted, dark quiet zone 2 on light",69,4.8,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",69,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 2 on light",97,3,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,3,0,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,yes,yes,no,no,no
+"inverted, dark quiet zone 2 on light",97,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,3,0,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,yes,yes,no,no,no
+"inverted, dark quiet zone 2 on light",97,3,20,1,as it is,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,3,20,1,light and dark swapped first,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 2 on light",97,3,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 2 on light",97,3,45,1,as it is,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,3,45,1,light and dark swapped first,no,no,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 2 on light",97,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,3,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 2 on light",97,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 2 on light",97,4.8,0,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,4.8,0,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,yes
+"inverted, dark quiet zone 2 on light",97,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 2 on light",97,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 2 on light",97,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 2 on light",97,4.8,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 2 on light",97,4.8,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,no,yes,no,no,yes
+"inverted, dark quiet zone 1 on light",37,3,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,3,0,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 1 on light",37,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,3,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+"inverted, dark quiet zone 1 on light",37,3,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,3,20,1,light and dark swapped first,no,no,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 1 on light",37,3,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,3,20,2,light and dark swapped first,no,no,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+"inverted, dark quiet zone 1 on light",37,3,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,3,45,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 1 on light",37,3,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,3,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 1 on light",37,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 1 on light",37,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 1 on light",37,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 1 on light",37,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+"inverted, dark quiet zone 1 on light",37,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+"inverted, dark quiet zone 1 on light",37,4.8,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",37,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+"inverted, dark quiet zone 1 on light",69,3,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+"inverted, dark quiet zone 1 on light",69,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,3,0,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,yes,yes,no,no,no
+"inverted, dark quiet zone 1 on light",69,3,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,3,20,1,light and dark swapped first,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 1 on light",69,3,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,3,20,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 1 on light",69,3,45,1,as it is,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,3,45,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 1 on light",69,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,3,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 1 on light",69,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+"inverted, dark quiet zone 1 on light",69,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+"inverted, dark quiet zone 1 on light",69,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+"inverted, dark quiet zone 1 on light",69,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 1 on light",69,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 1 on light",69,4.8,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",69,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 1 on light",97,3,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,3,0,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"inverted, dark quiet zone 1 on light",97,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,3,0,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"inverted, dark quiet zone 1 on light",97,3,20,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,3,20,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+"inverted, dark quiet zone 1 on light",97,3,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,3,20,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,yes,yes,yes,no,no
+"inverted, dark quiet zone 1 on light",97,3,45,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,3,45,1,light and dark swapped first,no,no,yes,yes,yes,yes,yes,no,no,yes,yes,no,no,no
+"inverted, dark quiet zone 1 on light",97,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,3,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,yes,yes,no,no,no
+"inverted, dark quiet zone 1 on light",97,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 1 on light",97,4.8,0,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 1 on light",97,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 1 on light",97,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 1 on light",97,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,yes
+"inverted, dark quiet zone 1 on light",97,4.8,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"inverted, dark quiet zone 1 on light",97,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,yes
+"inverted, no quiet zone on light",37,3,0,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,3,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,3,20,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,3,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,0,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,20,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",37,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,0,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,20,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,0,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,20,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",69,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,20,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,0,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,0,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,20,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,20,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"inverted, no quiet zone on light",97,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+"round markers, normal",37,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, normal",37,3,0,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",37,3,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, normal",37,3,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",37,3,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",37,3,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",37,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",37,3,20,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",37,3,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",37,3,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",37,3,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",37,3,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",37,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, normal",37,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, normal",37,4.8,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, normal",37,4.8,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, normal",37,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",37,4.8,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, normal",37,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",37,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, normal",37,4.8,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",37,4.8,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, normal",37,4.8,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",37,4.8,45,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, normal",69,3,0,1,as it is,yes,yes,no,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, normal",69,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",69,3,0,2,as it is,yes,yes,no,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, normal",69,3,0,2,light and dark swapped first,no,no,no,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",69,3,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",69,3,20,1,light and dark swapped first,no,no,yes,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",69,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",69,3,20,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",69,3,45,1,as it is,no,no,no,yes,yes,no,no,yes,no,no,no,no,no,no
+"round markers, normal",69,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",69,3,45,2,as it is,no,no,no,yes,yes,no,no,yes,yes,no,no,no,no,no
+"round markers, normal",69,3,45,2,light and dark swapped first,no,no,yes,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",69,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, normal",69,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, normal",69,4.8,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, normal",69,4.8,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",69,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",69,4.8,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",69,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",69,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, normal",69,4.8,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+"round markers, normal",69,4.8,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",69,4.8,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",69,4.8,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,3,0,1,as it is,yes,yes,no,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, normal",97,3,0,1,light and dark swapped first,no,no,no,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,3,0,2,as it is,yes,yes,yes,no,yes,yes,yes,yes,yes,no,yes,no,no,no
+"round markers, normal",97,3,0,2,light and dark swapped first,no,no,yes,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,3,20,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+"round markers, normal",97,3,20,2,light and dark swapped first,no,no,no,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,3,45,1,as it is,no,no,yes,yes,yes,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,3,45,1,light and dark swapped first,no,no,yes,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,3,45,2,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,3,45,2,light and dark swapped first,no,no,no,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, normal",97,4.8,0,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,4.8,0,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"round markers, normal",97,4.8,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",97,4.8,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",97,4.8,20,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,4.8,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, normal",97,4.8,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, normal",97,4.8,45,2,as it is,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no,no
+"round markers, normal",97,4.8,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",37,3,0,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",37,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted",37,3,0,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",37,3,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",37,3,20,1,as it is,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",37,3,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",37,3,20,2,as it is,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",37,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",37,3,45,1,as it is,no,no,yes,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",37,3,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",37,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",37,3,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",37,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",37,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted",37,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",37,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted",37,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",37,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",37,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",37,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",37,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",37,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",37,4.8,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",37,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",69,3,0,1,as it is,no,no,yes,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",69,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted",69,3,0,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",69,3,0,2,light and dark swapped first,yes,yes,yes,no,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted",69,3,20,1,as it is,no,no,no,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",69,3,20,1,light and dark swapped first,yes,yes,no,no,no,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",69,3,20,2,as it is,no,no,no,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",69,3,20,2,light and dark swapped first,yes,yes,no,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",69,3,45,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",69,3,45,1,light and dark swapped first,no,no,no,yes,yes,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",69,3,45,2,as it is,no,no,no,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",69,3,45,2,light and dark swapped first,no,no,no,yes,yes,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",69,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",69,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted",69,4.8,0,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",69,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted",69,4.8,20,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",69,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",69,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted",69,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",69,4.8,45,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",69,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+"round markers, inverted",69,4.8,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",69,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",97,3,0,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted",97,3,0,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,3,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",97,3,20,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,3,20,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,3,20,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",97,3,45,1,as it is,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,3,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,4.8,0,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted",97,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,4.8,0,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"round markers, inverted",97,4.8,20,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",97,4.8,20,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",97,4.8,45,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted",97,4.8,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted",97,4.8,45,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,45,1,as it is,no,yes,yes,no,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,3,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,45,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",37,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,0,1,as it is,no,yes,yes,no,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,0,2,light and dark swapped first,yes,yes,yes,no,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,20,1,as it is,no,yes,no,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,20,1,light and dark swapped first,yes,yes,no,no,no,yes,yes,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,20,2,as it is,no,yes,no,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,45,1,as it is,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,45,1,light and dark swapped first,yes,yes,no,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,45,2,as it is,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,3,45,2,light and dark swapped first,yes,yes,no,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",69,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,0,1,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,0,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,0,2,light and dark swapped first,no,no,yes,yes,yes,no,no,yes,no,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,20,1,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,20,1,light and dark swapped first,yes,yes,no,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,45,1,as it is,no,no,no,no,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,45,1,light and dark swapped first,no,no,no,no,no,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,3,45,2,light and dark swapped first,no,no,no,yes,yes,no,no,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,0,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,0,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,0,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,0,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,20,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,20,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,20,2,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,20,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,45,1,as it is,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,45,1,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,45,2,as it is,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+"round markers, inverted, quiet zone 1 on light",97,4.8,45,2,light and dark swapped first,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+only the 3 corner markers inverted,37,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,37,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,69,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the 3 corner markers inverted,97,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,37,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,69,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only 1 corner marker inverted,97,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,37,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,69,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+only the data inverted,97,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,37,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,69,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+right half inverted,97,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,37,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,69,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+lower right triangle inverted,97,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,37,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,69,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,3,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,0,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,0,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,0,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,0,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,20,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,20,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,20,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,20,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,45,1,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,45,1,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,45,2,as it is,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+inner square (half the width) inverted,97,4.8,45,2,light and dark swapped first,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+small patch (2 % of the area) inverted,37,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no
+small patch (2 % of the area) inverted,37,3,0,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,37,3,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+small patch (2 % of the area) inverted,37,3,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,37,3,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no
+small patch (2 % of the area) inverted,37,3,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,37,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+small patch (2 % of the area) inverted,37,3,20,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+small patch (2 % of the area) inverted,37,3,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+small patch (2 % of the area) inverted,37,3,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,37,3,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+small patch (2 % of the area) inverted,37,3,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,37,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+small patch (2 % of the area) inverted,37,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+small patch (2 % of the area) inverted,37,4.8,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes
+small patch (2 % of the area) inverted,37,4.8,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+small patch (2 % of the area) inverted,37,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+small patch (2 % of the area) inverted,37,4.8,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+small patch (2 % of the area) inverted,37,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+small patch (2 % of the area) inverted,37,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+small patch (2 % of the area) inverted,37,4.8,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no
+small patch (2 % of the area) inverted,37,4.8,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+small patch (2 % of the area) inverted,37,4.8,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes
+small patch (2 % of the area) inverted,37,4.8,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+small patch (2 % of the area) inverted,69,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+small patch (2 % of the area) inverted,69,3,0,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,69,3,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+small patch (2 % of the area) inverted,69,3,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,69,3,20,1,as it is,yes,yes,yes,yes,yes,no,no,yes,yes,yes,no,no,yes,yes
+small patch (2 % of the area) inverted,69,3,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,69,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes,no
+small patch (2 % of the area) inverted,69,3,20,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,69,3,45,1,as it is,no,no,yes,yes,yes,no,no,yes,no,no,no,yes,no,no
+small patch (2 % of the area) inverted,69,3,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,69,3,45,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,69,3,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,69,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,yes
+small patch (2 % of the area) inverted,69,4.8,0,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+small patch (2 % of the area) inverted,69,4.8,0,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes,yes
+small patch (2 % of the area) inverted,69,4.8,0,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+small patch (2 % of the area) inverted,69,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,yes
+small patch (2 % of the area) inverted,69,4.8,20,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+small patch (2 % of the area) inverted,69,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes
+small patch (2 % of the area) inverted,69,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,yes,no,no,no,no,no
+small patch (2 % of the area) inverted,69,4.8,45,1,as it is,no,no,yes,yes,yes,no,no,yes,no,no,no,no,yes,no
+small patch (2 % of the area) inverted,69,4.8,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,69,4.8,45,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes
+small patch (2 % of the area) inverted,69,4.8,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,3,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+small patch (2 % of the area) inverted,97,3,0,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,3,0,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+small patch (2 % of the area) inverted,97,3,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,3,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,no,no,no
+small patch (2 % of the area) inverted,97,3,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,3,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+small patch (2 % of the area) inverted,97,3,20,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,3,45,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,no,no,no
+small patch (2 % of the area) inverted,97,3,45,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,3,45,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,no,no,no
+small patch (2 % of the area) inverted,97,3,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,4.8,0,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes
+small patch (2 % of the area) inverted,97,4.8,0,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,4.8,0,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,yes,no,yes
+small patch (2 % of the area) inverted,97,4.8,0,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,4.8,20,1,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+small patch (2 % of the area) inverted,97,4.8,20,1,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,4.8,20,2,as it is,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no
+small patch (2 % of the area) inverted,97,4.8,20,2,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,4.8,45,1,as it is,yes,yes,yes,yes,yes,no,no,yes,yes,yes,yes,no,no,no
+small patch (2 % of the area) inverted,97,4.8,45,1,light and dark swapped first,no,yes,yes,yes,no,no,no,yes,no,no,no,no,no,no
+small patch (2 % of the area) inverted,97,4.8,45,2,as it is,no,no,yes,yes,yes,no,no,yes,no,no,yes,yes,no,yes
+small patch (2 % of the area) inverted,97,4.8,45,2,light and dark swapped first,no,no,yes,yes,no,no,no,yes,no,no,no,no,no,no

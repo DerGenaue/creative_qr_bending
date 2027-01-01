@@ -1,0 +1,1207 @@
+picture,kind,part,change,artwork,version,points_per_side,condition,chrome_on_phone,zxing_cpp,zxing_java,wechat,jsqr,zbar
+1,plain code,,,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+2,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, near",no,yes,yes,yes,yes,no
+3,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, near",no,yes,yes,yes,yes,no
+4,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, near",no,yes,yes,yes,yes,no
+5,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, near",no,yes,yes,yes,yes,no
+6,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, near",no,yes,yes,yes,yes,no
+7,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, near",no,yes,yes,yes,yes,no
+8,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, near",no,yes,yes,yes,yes,no
+9,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, near",no,yes,yes,yes,yes,no
+10,artwork,,,night-shift,as in the gallery,97,"simulated photo, near",no,no,yes,yes,no,no
+11,artwork,,,night-shift,as in the gallery,97,"simulated photo, near",no,yes,yes,no,yes,no
+12,artwork,,,night-shift,as in the gallery,97,"simulated photo, near",no,yes,no,yes,no,no
+13,artwork,,,night-shift,as in the gallery,97,"simulated photo, near",no,no,no,yes,no,no
+14,artwork,,,raked-sand,as in the gallery,73,"simulated photo, near",no,yes,yes,no,no,no
+15,artwork,,,raked-sand,as in the gallery,73,"simulated photo, near",no,yes,no,no,yes,no
+16,artwork,,,raked-sand,as in the gallery,73,"simulated photo, near",no,yes,no,no,yes,no
+17,artwork,,,raked-sand,as in the gallery,73,"simulated photo, near",no,yes,yes,no,yes,no
+18,artwork,,,sheep,earlier version,69,"simulated photo, near",yes,yes,yes,yes,yes,no
+19,artwork,,,sheep,earlier version,69,"simulated photo, near",no,yes,yes,yes,no,no
+20,artwork,,,sheep,earlier version,69,"simulated photo, near",yes,yes,no,yes,yes,no
+21,artwork,,,sheep,earlier version,69,"simulated photo, near",yes,yes,yes,no,no,no
+22,artwork,,,plain code,,53,"simulated photo, near",yes,yes,yes,yes,yes,yes
+23,artwork,,,plain code,,53,"simulated photo, near",yes,yes,yes,yes,yes,yes
+24,artwork,,,plain code,,53,"simulated photo, near",yes,yes,yes,yes,yes,yes
+25,artwork,,,plain code,,53,"simulated photo, near",yes,yes,yes,yes,yes,yes
+26,plain code,,,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+27,plain code,,,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+28,plain code,,,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+29,plain code,,,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+30,plain code,,,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+31,plain code,,,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+32,plain code,,,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+33,plain code,,,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+34,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, further away",no,yes,yes,no,yes,no
+35,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, further away",no,yes,no,no,no,no
+36,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, further away",no,yes,yes,no,yes,no
+37,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, further away",no,yes,yes,no,yes,no
+38,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, further away",no,yes,yes,yes,yes,no
+39,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, further away",no,no,yes,no,no,no
+40,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, further away",no,yes,yes,yes,yes,no
+41,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, further away",no,yes,yes,yes,yes,no
+42,artwork,,,night-shift,as in the gallery,97,"simulated photo, further away",no,no,no,no,no,no
+43,artwork,,,night-shift,as in the gallery,97,"simulated photo, further away",no,yes,no,no,no,no
+44,artwork,,,night-shift,as in the gallery,97,"simulated photo, further away",no,yes,no,no,no,no
+45,artwork,,,night-shift,as in the gallery,97,"simulated photo, further away",no,yes,yes,no,yes,no
+46,artwork,,,raked-sand,as in the gallery,73,"simulated photo, further away",no,no,no,no,no,no
+47,artwork,,,raked-sand,as in the gallery,73,"simulated photo, further away",no,no,no,no,no,no
+48,artwork,,,raked-sand,as in the gallery,73,"simulated photo, further away",no,no,no,yes,yes,no
+49,artwork,,,raked-sand,as in the gallery,73,"simulated photo, further away",no,yes,no,no,no,no
+50,artwork,,,sheep,earlier version,69,"simulated photo, further away",no,no,no,no,no,no
+51,artwork,,,sheep,earlier version,69,"simulated photo, further away",no,no,no,no,no,no
+52,artwork,,,sheep,earlier version,69,"simulated photo, further away",yes,yes,no,no,no,no
+53,artwork,,,sheep,earlier version,69,"simulated photo, further away",yes,no,no,no,no,no
+54,artwork,,,plain code,,53,"simulated photo, further away",yes,yes,yes,yes,yes,yes
+55,artwork,,,plain code,,53,"simulated photo, further away",yes,yes,yes,yes,yes,yes
+56,artwork,,,plain code,,53,"simulated photo, further away",yes,yes,yes,yes,yes,yes
+57,artwork,,,plain code,,53,"simulated photo, further away",yes,yes,yes,yes,yes,yes
+58,plain code,,,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+59,plain code,,,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+60,plain code,,,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+61,plain code,,,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+62,plain code,,,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+63,plain code,,,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,yes,yes,yes,no
+64,plain code,,,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+65,plain code,,,,,45,"simulated photo, 4 pixels per point, blurred",yes,yes,no,yes,no,no
+66,plain code,,,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+67,plain code,,,,,45,"simulated photo, 4 pixels per point, blurred",yes,yes,no,yes,yes,no
+68,plain code,,,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+69,plain code,,,,,45,"simulated photo, 4 pixels per point, blurred",yes,yes,yes,yes,yes,no
+70,plain code,,,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+71,plain code,,,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+72,plain code,,,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+73,plain code,,,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+74,plain code,,,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,yes
+75,plain code,,,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+76,plain code,,,,,57,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+77,plain code,,,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+78,plain code,,,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+79,plain code,,,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,no,yes
+80,plain code,,,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+81,plain code,,,,,57,"simulated photo, 2 pixels per point",no,yes,yes,yes,yes,no
+82,plain code,,,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+83,plain code,,,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+84,plain code,,,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+85,artwork,,,moonlit-pass,as in the gallery,69,"clean file, 900 pixels wide",no,yes,yes,yes,yes,no
+86,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"clean file, 900 pixels wide",no,yes,yes,yes,yes,no
+87,artwork,,,night-shift,as in the gallery,97,"clean file, 900 pixels wide",no,yes,yes,yes,yes,no
+88,artwork,,,raked-sand,as in the gallery,73,"clean file, 900 pixels wide",no,yes,yes,no,yes,no
+89,artwork,,,sheep,earlier version,69,"clean file, 900 pixels wide",yes,yes,yes,yes,yes,no
+90,artwork,,,plain code,,53,"clean file, 900 pixels wide",yes,yes,yes,yes,yes,yes
+91,artwork,,,moonlit-pass,as in the gallery,69,"clean file, 600 pixels wide",no,yes,yes,yes,yes,no
+92,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"clean file, 600 pixels wide",no,yes,yes,yes,yes,no
+93,artwork,,,night-shift,as in the gallery,97,"clean file, 600 pixels wide",no,yes,yes,yes,yes,no
+94,artwork,,,raked-sand,as in the gallery,73,"clean file, 600 pixels wide",no,yes,yes,yes,yes,no
+95,artwork,,,sheep,earlier version,69,"clean file, 600 pixels wide",yes,yes,yes,yes,yes,no
+96,artwork,,,plain code,,53,"clean file, 600 pixels wide",yes,yes,yes,yes,yes,yes
+97,artwork,,,moonlit-pass,as in the gallery,69,"clean file, 440 pixels wide",no,yes,yes,yes,yes,no
+98,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"clean file, 440 pixels wide",no,yes,yes,yes,yes,no
+99,artwork,,,night-shift,as in the gallery,97,"clean file, 440 pixels wide",no,yes,yes,yes,yes,no
+100,artwork,,,raked-sand,as in the gallery,73,"clean file, 440 pixels wide",no,yes,yes,yes,yes,no
+101,artwork,,,sheep,earlier version,69,"clean file, 440 pixels wide",yes,yes,yes,yes,yes,no
+102,artwork,,,plain code,,53,"clean file, 440 pixels wide",yes,yes,yes,yes,yes,yes
+103,artwork,,,moonlit-pass,as in the gallery,69,"clean file, 320 pixels wide",no,yes,yes,yes,yes,no
+104,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"clean file, 320 pixels wide",no,yes,yes,yes,yes,no
+105,artwork,,,night-shift,as in the gallery,97,"clean file, 320 pixels wide",no,yes,yes,no,yes,no
+106,artwork,,,raked-sand,as in the gallery,73,"clean file, 320 pixels wide",no,no,no,no,yes,no
+107,artwork,,,sheep,earlier version,69,"clean file, 320 pixels wide",yes,yes,yes,yes,yes,no
+108,artwork,,,plain code,,53,"clean file, 320 pixels wide",yes,yes,yes,yes,yes,yes
+109,artwork,,,moonlit-pass,as in the gallery,69,"clean file, 240 pixels wide",no,no,yes,yes,yes,no
+110,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"clean file, 240 pixels wide",no,yes,yes,yes,yes,no
+111,artwork,,,night-shift,as in the gallery,97,"clean file, 240 pixels wide",no,no,no,yes,yes,no
+112,artwork,,,raked-sand,as in the gallery,73,"clean file, 240 pixels wide",no,no,no,no,no,no
+113,artwork,,,sheep,earlier version,69,"clean file, 240 pixels wide",no,yes,no,yes,no,no
+114,artwork,,,plain code,,53,"clean file, 240 pixels wide",yes,yes,yes,yes,yes,yes
+115,artwork,,,moonlit-pass,as in the gallery,69,"clean file, 170 pixels wide",no,no,no,yes,no,no
+116,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"clean file, 170 pixels wide",no,no,no,yes,no,no
+117,artwork,,,night-shift,as in the gallery,97,"clean file, 170 pixels wide",no,no,no,no,no,no
+118,artwork,,,raked-sand,as in the gallery,73,"clean file, 170 pixels wide",no,no,no,no,no,no
+119,artwork,,,sheep,earlier version,69,"clean file, 170 pixels wide",no,no,no,no,no,no
+120,artwork,,,plain code,,53,"clean file, 170 pixels wide",yes,yes,yes,yes,yes,yes
+121,changed code,Inverted,white on black,,,45,clean drawing,yes,yes,no,yes,yes,no
+122,changed code,Inverted,"white on black, light page around it",,,45,clean drawing,yes,yes,no,yes,yes,no
+123,changed code,Small markers,all missing,,,45,clean drawing,yes,yes,no,yes,no,yes
+124,changed code,Dotted lines,random,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+125,changed code,Quiet zone,"quiet zone 0, dark outside",,,45,clean drawing,no,no,no,yes,no,no
+126,changed code,Corner markers,circle,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+127,changed code,Inverted,white on black,,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,yes,no
+128,changed code,Inverted,"white on black, light page around it",,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,yes,no
+129,changed code,Small markers,all missing,,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,no
+130,changed code,Dotted lines,random,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+131,changed code,Quiet zone,"quiet zone 0, dark outside",,,57,"simulated photo, 6 pixels per point",no,no,no,yes,no,no
+132,changed code,Corner markers,circle,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+133,changed code,Inverted,white on black,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,yes,no
+134,changed code,Inverted,"white on black, light page around it",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,yes,no
+135,changed code,Small markers,all missing,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,yes
+136,changed code,Dotted lines,random,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+137,changed code,Quiet zone,"quiet zone 0, dark outside",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,no
+138,changed code,Corner markers,circle,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+139,changed code,Inverted,white on black,,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,yes,no
+140,changed code,Inverted,"white on black, light page around it",,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,yes,no
+141,changed code,Small markers,all missing,,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+142,changed code,Dotted lines,random,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+143,changed code,Quiet zone,"quiet zone 0, dark outside",,,45,"simulated photo, 6 pixels per point",no,no,no,yes,no,no
+144,changed code,Corner markers,circle,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+145,changed code,Inverted,white on black,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,yes,no
+146,changed code,Inverted,"white on black, light page around it",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,yes,no
+147,changed code,Small markers,all missing,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,yes
+148,changed code,Dotted lines,random,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+149,changed code,Quiet zone,"quiet zone 0, dark outside",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,no
+150,changed code,Corner markers,circle,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+151,changed code,Inverted,white on black,,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,yes,no
+152,changed code,Inverted,white on black,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+153,changed code,Inverted,"white on black, light page around it",,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,yes,no
+154,changed code,Inverted,"white on black, light page around it",,,57,"simulated photo, 4 pixels per point, blurred",yes,yes,no,yes,no,no
+155,changed code,Small markers,all missing,,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+156,changed code,Small markers,all missing,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,yes,yes,no,no
+157,changed code,Dotted lines,random,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+158,changed code,Dotted lines,random,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+159,changed code,Quiet zone,"quiet zone 0, dark outside",,,57,"simulated photo, 4 pixels per point",no,no,no,yes,no,no
+160,changed code,Quiet zone,"quiet zone 0, dark outside",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+161,changed code,Corner markers,circle,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,no
+162,changed code,Corner markers,circle,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+163,changed code,Inverted,white on black,,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,yes,no
+164,changed code,Inverted,white on black,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+165,changed code,Inverted,"white on black, light page around it",,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,yes,no
+166,changed code,Inverted,"white on black, light page around it",,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+167,changed code,Small markers,all missing,,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+168,changed code,Small markers,all missing,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+169,changed code,Dotted lines,random,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+170,changed code,Dotted lines,random,,,45,"simulated photo, 4 pixels per point, blurred",yes,yes,no,yes,no,no
+171,changed code,Quiet zone,"quiet zone 0, dark outside",,,45,"simulated photo, 4 pixels per point",no,no,no,yes,no,no
+172,changed code,Quiet zone,"quiet zone 0, dark outside",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+173,changed code,Corner markers,circle,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+174,changed code,Corner markers,circle,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+175,changed code,Inverted,white on black,,,57,"simulated photo, 3 pixels per point",no,yes,no,yes,no,no
+176,changed code,Inverted,"white on black, light page around it",,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,yes,no
+177,changed code,Small markers,all missing,,,57,"simulated photo, 3 pixels per point",no,yes,no,yes,no,yes
+178,changed code,Dotted lines,random,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+179,changed code,Quiet zone,"quiet zone 0, dark outside",,,57,"simulated photo, 3 pixels per point",no,no,no,yes,no,no
+180,changed code,Corner markers,circle,,,57,"simulated photo, 3 pixels per point",yes,no,yes,yes,yes,yes
+181,changed code,Inverted,white on black,,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,no
+182,changed code,Inverted,white on black,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+183,changed code,Inverted,"white on black, light page around it",,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,yes,no
+184,changed code,Inverted,"white on black, light page around it",,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,no
+185,changed code,Small markers,all missing,,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,yes
+186,changed code,Small markers,all missing,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,yes
+187,changed code,Dotted lines,random,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+188,changed code,Dotted lines,random,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+189,changed code,Quiet zone,"quiet zone 0, dark outside",,,45,"simulated photo, 3 pixels per point",no,no,no,yes,no,no
+190,changed code,Quiet zone,"quiet zone 0, dark outside",,,57,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+191,changed code,Corner markers,circle,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+192,changed code,Corner markers,circle,,,57,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,yes
+193,changed code,Inverted,white on black,,,45,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+194,changed code,Inverted,"white on black, light page around it",,,45,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,yes,no
+195,changed code,Small markers,all missing,,,45,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+196,changed code,Dotted lines,random,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+197,changed code,Quiet zone,"quiet zone 0, dark outside",,,45,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+198,changed code,Corner markers,circle,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,no
+199,changed code,Inverted,white on black,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+200,changed code,Inverted,"white on black, light page around it",,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+201,changed code,Small markers,all missing,,,57,"simulated photo, 2 pixels per point",no,yes,no,no,no,no
+202,changed code,Dotted lines,random,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+203,changed code,Quiet zone,"quiet zone 0, dark outside",,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+204,changed code,Corner markers,circle,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+205,changed code,Inverted,white on black,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+206,changed code,Inverted,"white on black, light page around it",,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+207,changed code,Small markers,all missing,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+208,changed code,Dotted lines,random,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+209,changed code,Quiet zone,"quiet zone 0, dark outside",,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+210,changed code,Corner markers,circle,,,45,"simulated photo, 2 pixels per point",no,no,no,yes,yes,no
+211,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, slightly blurred",no,yes,no,no,no,no
+212,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, slightly blurred",no,no,no,no,no,no
+213,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, slightly blurred",no,yes,no,yes,yes,no
+214,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, blurred",no,no,no,no,no,no
+215,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, blurred",no,no,no,no,no,no
+216,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, blurred",yes,no,no,no,no,no
+217,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, light glow",no,yes,yes,yes,yes,no
+218,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, light glow",no,yes,yes,yes,yes,no
+219,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, light glow",no,yes,yes,yes,yes,no
+220,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, strong glow",no,yes,yes,yes,yes,no
+221,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, strong glow",no,yes,yes,yes,yes,no
+222,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, strong glow",no,yes,yes,yes,yes,no
+223,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, tilted",no,no,yes,yes,yes,no
+224,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, tilted",no,no,no,yes,yes,no
+225,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, tilted",no,yes,yes,yes,yes,no
+226,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, slightly blurred",no,yes,yes,yes,yes,no
+227,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, slightly blurred",no,yes,no,yes,no,no
+228,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, slightly blurred",no,yes,yes,yes,yes,no
+229,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, blurred",no,no,no,no,no,no
+230,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, blurred",no,no,no,no,no,no
+231,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, blurred",no,yes,no,no,no,no
+232,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, light glow",no,yes,yes,yes,yes,no
+233,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, light glow",no,yes,yes,yes,yes,no
+234,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, light glow",no,yes,yes,yes,yes,no
+235,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, strong glow",no,yes,yes,yes,yes,no
+236,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, strong glow",no,yes,no,yes,yes,no
+237,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, strong glow",no,yes,yes,yes,yes,no
+238,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, tilted",no,yes,no,yes,no,no
+239,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, tilted",no,yes,no,no,no,no
+240,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, tilted",no,yes,yes,yes,yes,no
+241,artwork,,,night-shift,as in the gallery,97,"simulated photo, slightly blurred",no,yes,no,no,no,no
+242,artwork,,,night-shift,as in the gallery,97,"simulated photo, slightly blurred",no,no,no,no,no,no
+243,artwork,,,night-shift,as in the gallery,97,"simulated photo, slightly blurred",no,yes,no,no,no,no
+244,artwork,,,night-shift,as in the gallery,97,"simulated photo, blurred",no,no,no,no,no,no
+245,artwork,,,night-shift,as in the gallery,97,"simulated photo, blurred",no,no,no,no,no,no
+246,artwork,,,night-shift,as in the gallery,97,"simulated photo, blurred",no,no,no,no,no,no
+247,artwork,,,night-shift,as in the gallery,97,"simulated photo, light glow",no,yes,yes,yes,no,no
+248,artwork,,,night-shift,as in the gallery,97,"simulated photo, light glow",no,no,no,yes,no,no
+249,artwork,,,night-shift,as in the gallery,97,"simulated photo, light glow",no,yes,no,yes,no,no
+250,artwork,,,night-shift,as in the gallery,97,"simulated photo, strong glow",no,yes,no,no,no,no
+251,artwork,,,night-shift,as in the gallery,97,"simulated photo, strong glow",no,yes,no,yes,yes,no
+252,artwork,,,night-shift,as in the gallery,97,"simulated photo, strong glow",no,yes,no,yes,no,no
+253,artwork,,,night-shift,as in the gallery,97,"simulated photo, tilted",no,no,no,no,no,no
+254,artwork,,,night-shift,as in the gallery,97,"simulated photo, tilted",no,yes,no,no,yes,no
+255,artwork,,,night-shift,as in the gallery,97,"simulated photo, tilted",no,no,no,yes,no,no
+256,artwork,,,raked-sand,as in the gallery,73,"simulated photo, slightly blurred",no,no,no,yes,yes,no
+257,artwork,,,raked-sand,as in the gallery,73,"simulated photo, slightly blurred",no,yes,no,no,yes,no
+258,artwork,,,raked-sand,as in the gallery,73,"simulated photo, slightly blurred",no,yes,no,no,yes,no
+259,artwork,,,raked-sand,as in the gallery,73,"simulated photo, blurred",no,no,no,no,no,no
+260,artwork,,,raked-sand,as in the gallery,73,"simulated photo, blurred",no,no,no,no,no,no
+261,artwork,,,raked-sand,as in the gallery,73,"simulated photo, blurred",no,no,no,no,no,no
+262,artwork,,,raked-sand,as in the gallery,73,"simulated photo, light glow",no,no,no,no,no,no
+263,artwork,,,raked-sand,as in the gallery,73,"simulated photo, light glow",no,yes,no,yes,yes,no
+264,artwork,,,raked-sand,as in the gallery,73,"simulated photo, light glow",no,yes,no,no,yes,no
+265,artwork,,,raked-sand,as in the gallery,73,"simulated photo, strong glow",no,no,no,no,no,no
+266,artwork,,,raked-sand,as in the gallery,73,"simulated photo, strong glow",no,no,no,yes,yes,no
+267,artwork,,,raked-sand,as in the gallery,73,"simulated photo, strong glow",no,yes,no,no,yes,no
+268,artwork,,,raked-sand,as in the gallery,73,"simulated photo, tilted",no,no,yes,no,no,no
+269,artwork,,,raked-sand,as in the gallery,73,"simulated photo, tilted",no,no,no,no,no,no
+270,artwork,,,raked-sand,as in the gallery,73,"simulated photo, tilted",no,yes,yes,no,no,no
+271,artwork,,,sheep,earlier version,69,"simulated photo, slightly blurred",yes,no,no,no,no,no
+272,artwork,,,sheep,earlier version,69,"simulated photo, slightly blurred",no,no,no,no,no,no
+273,artwork,,,sheep,earlier version,69,"simulated photo, slightly blurred",yes,yes,no,no,no,no
+274,artwork,,,sheep,earlier version,69,"simulated photo, blurred",no,no,no,no,no,no
+275,artwork,,,sheep,earlier version,69,"simulated photo, blurred",no,no,no,no,no,no
+276,artwork,,,sheep,earlier version,69,"simulated photo, blurred",no,no,no,no,no,no
+277,artwork,,,sheep,earlier version,69,"simulated photo, light glow",yes,yes,no,yes,no,no
+278,artwork,,,sheep,earlier version,69,"simulated photo, light glow",no,yes,yes,no,yes,no
+279,artwork,,,sheep,earlier version,69,"simulated photo, light glow",yes,yes,no,no,yes,no
+280,artwork,,,sheep,earlier version,69,"simulated photo, strong glow",yes,yes,no,yes,yes,no
+281,artwork,,,sheep,earlier version,69,"simulated photo, strong glow",no,yes,yes,no,no,no
+282,artwork,,,sheep,earlier version,69,"simulated photo, strong glow",yes,yes,yes,yes,yes,no
+283,artwork,,,sheep,earlier version,69,"simulated photo, tilted",yes,no,no,no,yes,no
+284,artwork,,,sheep,earlier version,69,"simulated photo, tilted",no,no,no,no,no,no
+285,artwork,,,sheep,earlier version,69,"simulated photo, tilted",yes,yes,yes,yes,yes,no
+286,artwork,,,plain code,,53,"simulated photo, slightly blurred",yes,yes,yes,yes,yes,yes
+287,artwork,,,plain code,,53,"simulated photo, slightly blurred",yes,yes,yes,yes,yes,yes
+288,artwork,,,plain code,,53,"simulated photo, slightly blurred",yes,yes,yes,yes,yes,yes
+289,artwork,,,plain code,,53,"simulated photo, blurred",yes,yes,yes,yes,yes,yes
+290,artwork,,,plain code,,53,"simulated photo, blurred",yes,yes,yes,yes,yes,yes
+291,artwork,,,plain code,,53,"simulated photo, blurred",yes,yes,yes,yes,yes,yes
+292,artwork,,,plain code,,53,"simulated photo, light glow",yes,yes,yes,yes,yes,yes
+293,artwork,,,plain code,,53,"simulated photo, light glow",yes,yes,yes,yes,yes,yes
+294,artwork,,,plain code,,53,"simulated photo, light glow",yes,yes,yes,yes,yes,yes
+295,artwork,,,plain code,,53,"simulated photo, strong glow",yes,yes,yes,yes,yes,yes
+296,artwork,,,plain code,,53,"simulated photo, strong glow",yes,yes,yes,yes,yes,yes
+297,artwork,,,plain code,,53,"simulated photo, strong glow",yes,yes,yes,yes,yes,yes
+298,artwork,,,plain code,,53,"simulated photo, tilted",yes,yes,yes,yes,yes,no
+299,artwork,,,plain code,,53,"simulated photo, tilted",yes,yes,no,yes,no,no
+300,artwork,,,plain code,,53,"simulated photo, tilted",yes,yes,yes,yes,yes,yes
+301,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, far away",no,no,no,yes,no,no
+302,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, far away",no,no,no,no,no,no
+303,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, far away",no,no,no,no,no,no
+304,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, far away",no,yes,no,no,no,no
+305,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, far away",no,no,no,yes,yes,no
+306,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, far away",no,no,no,no,no,no
+307,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, far away",no,no,no,no,no,no
+308,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, far away",no,yes,no,yes,yes,no
+309,artwork,,,night-shift,as in the gallery,97,"simulated photo, far away",no,no,no,no,no,no
+310,artwork,,,night-shift,as in the gallery,97,"simulated photo, far away",no,no,no,no,no,no
+311,artwork,,,night-shift,as in the gallery,97,"simulated photo, far away",no,no,no,no,no,no
+312,artwork,,,night-shift,as in the gallery,97,"simulated photo, far away",no,no,no,no,no,no
+313,artwork,,,raked-sand,as in the gallery,73,"simulated photo, far away",no,no,no,no,no,no
+314,artwork,,,raked-sand,as in the gallery,73,"simulated photo, far away",no,no,no,no,no,no
+315,artwork,,,raked-sand,as in the gallery,73,"simulated photo, far away",no,no,no,no,no,no
+316,artwork,,,raked-sand,as in the gallery,73,"simulated photo, far away",no,no,no,no,no,no
+317,artwork,,,sheep,earlier version,69,"simulated photo, far away",no,no,no,no,no,no
+318,artwork,,,sheep,earlier version,69,"simulated photo, far away",no,no,no,no,no,no
+319,artwork,,,sheep,earlier version,69,"simulated photo, far away",no,no,no,no,no,no
+320,artwork,,,sheep,earlier version,69,"simulated photo, far away",no,no,no,no,no,no
+321,artwork,,,plain code,,53,"simulated photo, far away",yes,yes,yes,yes,yes,yes
+322,artwork,,,plain code,,53,"simulated photo, far away",yes,yes,yes,yes,no,yes
+323,artwork,,,plain code,,53,"simulated photo, far away",yes,yes,yes,yes,yes,yes
+324,artwork,,,plain code,,53,"simulated photo, far away",yes,yes,yes,yes,yes,yes
+325,changed code,Inverted,white on dark grey (#4D4D4D),,,45,clean drawing,yes,yes,no,yes,yes,no
+326,changed code,Inverted,white on mid grey (#767676),,,45,clean drawing,yes,yes,no,yes,yes,no
+327,changed code,Small markers,random points,,,45,clean drawing,yes,yes,no,yes,no,yes
+328,changed code,Dotted lines,all dark,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+329,changed code,Quiet zone,"quiet zone 1, dark outside",,,45,clean drawing,yes,yes,yes,yes,yes,yes
+330,changed code,Strip around the corner markers,a quarter dark,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+331,changed code,Format information,copy 1 destroyed,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+332,changed code,Size information,both destroyed,,,45,clean drawing,no,no,no,no,no,no
+333,changed code,Points,"round, 0.5 wide",,,45,clean drawing,yes,yes,yes,yes,yes,yes
+334,changed code,Points,"round, 0.35 wide",,,45,clean drawing,no,yes,yes,yes,yes,no
+335,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,45,clean drawing,yes,no,no,no,yes,no
+336,changed code,Points,mid grey between points 0.5 wide,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+337,changed code,Contrast,2:1,,,45,clean drawing,yes,yes,no,yes,no,yes
+338,changed code,Contrast,1.5:1,,,45,clean drawing,yes,yes,no,yes,no,no
+339,changed code,Damaged bytes,80% of what can be repaired,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+340,changed code,Damaged bytes,100% of what can be repaired,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+341,changed code,Corner markers,leaf,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+342,changed code,Corner markers,diamond,,,45,clean drawing,yes,yes,yes,yes,yes,no
+343,changed code,Corner markers,"star, 5 points",,,45,clean drawing,no,no,no,no,no,no
+344,changed code,Corner markers,"round ring, square centre",,,45,clean drawing,yes,yes,yes,yes,no,yes
+345,changed code,Inverted,white on dark grey (#4D4D4D),,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,no
+346,changed code,Inverted,white on mid grey (#767676),,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,no
+347,changed code,Small markers,random points,,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,no
+348,changed code,Dotted lines,all dark,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+349,changed code,Quiet zone,"quiet zone 1, dark outside",,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+350,changed code,Strip around the corner markers,a quarter dark,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+351,changed code,Format information,copy 1 destroyed,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+352,changed code,Size information,both destroyed,,,57,"simulated photo, 6 pixels per point",no,no,no,no,no,no
+353,changed code,Points,"round, 0.5 wide",,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+354,changed code,Points,"round, 0.35 wide",,,57,"simulated photo, 6 pixels per point",no,yes,yes,yes,yes,yes
+355,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,57,"simulated photo, 6 pixels per point",yes,no,yes,no,yes,no
+356,changed code,Points,mid grey between points 0.5 wide,,,57,"simulated photo, 6 pixels per point",no,yes,yes,yes,yes,yes
+357,changed code,Contrast,2:1,,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+358,changed code,Contrast,1.5:1,,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+359,changed code,Damaged bytes,80% of what can be repaired,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+360,changed code,Damaged bytes,100% of what can be repaired,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+361,changed code,Corner markers,leaf,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+362,changed code,Corner markers,diamond,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,no
+363,changed code,Corner markers,"star, 5 points",,,57,"simulated photo, 6 pixels per point",no,no,no,no,no,no
+364,changed code,Corner markers,"round ring, square centre",,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+365,changed code,Inverted,white on dark grey (#4D4D4D),,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,no
+366,changed code,Inverted,white on mid grey (#767676),,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,no
+367,changed code,Small markers,random points,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,yes,no,yes,no,no
+368,changed code,Dotted lines,all dark,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+369,changed code,Quiet zone,"quiet zone 1, dark outside",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+370,changed code,Strip around the corner markers,a quarter dark,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,no,yes,no,no
+371,changed code,Format information,copy 1 destroyed,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+372,changed code,Size information,both destroyed,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,no,no,no
+373,changed code,Points,"round, 0.5 wide",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+374,changed code,Points,"round, 0.35 wide",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,no,no,yes
+375,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,no,no,no,no
+376,changed code,Points,mid grey between points 0.5 wide,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+377,changed code,Contrast,2:1,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,yes
+378,changed code,Contrast,1.5:1,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,yes
+379,changed code,Damaged bytes,80% of what can be repaired,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+380,changed code,Damaged bytes,100% of what can be repaired,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+381,changed code,Corner markers,leaf,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+382,changed code,Corner markers,diamond,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,yes,no,yes,no
+383,changed code,Corner markers,"star, 5 points",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,no,no,no
+384,changed code,Corner markers,"round ring, square centre",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+385,changed code,Inverted,white on dark grey (#4D4D4D),,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,yes,no
+386,changed code,Inverted,white on mid grey (#767676),,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,no
+387,changed code,Small markers,random points,,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,no
+388,changed code,Dotted lines,all dark,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+389,changed code,Quiet zone,"quiet zone 1, dark outside",,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+390,changed code,Strip around the corner markers,a quarter dark,,,45,"simulated photo, 6 pixels per point",no,no,no,yes,no,yes
+391,changed code,Format information,copy 1 destroyed,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+392,changed code,Size information,both destroyed,,,45,"simulated photo, 6 pixels per point",no,no,no,no,no,no
+393,changed code,Points,"round, 0.5 wide",,,45,"simulated photo, 6 pixels per point",no,yes,yes,yes,yes,yes
+394,changed code,Points,"round, 0.35 wide",,,45,"simulated photo, 6 pixels per point",no,yes,yes,yes,yes,no
+395,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,45,"simulated photo, 6 pixels per point",no,no,yes,yes,no,no
+396,changed code,Points,mid grey between points 0.5 wide,,,45,"simulated photo, 6 pixels per point",no,yes,yes,yes,yes,yes
+397,changed code,Contrast,2:1,,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+398,changed code,Contrast,1.5:1,,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+399,changed code,Damaged bytes,80% of what can be repaired,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+400,changed code,Damaged bytes,100% of what can be repaired,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+401,changed code,Corner markers,leaf,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+402,changed code,Corner markers,diamond,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,no
+403,changed code,Corner markers,"star, 5 points",,,45,"simulated photo, 6 pixels per point",no,no,no,no,no,no
+404,changed code,Corner markers,"round ring, square centre",,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,yes,yes
+405,changed code,Inverted,white on dark grey (#4D4D4D),,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,yes,no
+406,changed code,Inverted,white on mid grey (#767676),,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,no
+407,changed code,Small markers,random points,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,no
+408,changed code,Dotted lines,all dark,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+409,changed code,Quiet zone,"quiet zone 1, dark outside",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+410,changed code,Strip around the corner markers,a quarter dark,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,yes
+411,changed code,Format information,copy 1 destroyed,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+412,changed code,Size information,both destroyed,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,no,no,no
+413,changed code,Points,"round, 0.5 wide",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+414,changed code,Points,"round, 0.35 wide",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,no
+415,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,no,no,no,no
+416,changed code,Points,mid grey between points 0.5 wide,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+417,changed code,Contrast,2:1,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,yes
+418,changed code,Contrast,1.5:1,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,yes
+419,changed code,Damaged bytes,80% of what can be repaired,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+420,changed code,Damaged bytes,100% of what can be repaired,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+421,changed code,Corner markers,leaf,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+422,changed code,Corner markers,diamond,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,no,no,yes,no
+423,changed code,Corner markers,"star, 5 points",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,no,no,no
+424,changed code,Corner markers,"round ring, square centre",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+425,changed code,Inverted,white on dark grey (#4D4D4D),,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,no
+426,changed code,Inverted,white on dark grey (#4D4D4D),,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+427,changed code,Inverted,white on mid grey (#767676),,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,no
+428,changed code,Inverted,white on mid grey (#767676),,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+429,changed code,Small markers,random points,,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,no
+430,changed code,Small markers,random points,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+431,changed code,Dotted lines,all dark,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+432,changed code,Dotted lines,all dark,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+433,changed code,Quiet zone,"quiet zone 1, dark outside",,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+434,changed code,Quiet zone,"quiet zone 1, dark outside",,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+435,changed code,Strip around the corner markers,a quarter dark,,,57,"simulated photo, 4 pixels per point",no,no,no,yes,no,yes
+436,changed code,Strip around the corner markers,a quarter dark,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+437,changed code,Format information,copy 1 destroyed,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+438,changed code,Format information,copy 1 destroyed,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+439,changed code,Size information,both destroyed,,,57,"simulated photo, 4 pixels per point",no,no,no,no,no,no
+440,changed code,Size information,both destroyed,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+441,changed code,Points,"round, 0.5 wide",,,57,"simulated photo, 4 pixels per point",no,yes,yes,yes,yes,yes
+442,changed code,Points,"round, 0.5 wide",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+443,changed code,Points,"round, 0.35 wide",,,57,"simulated photo, 4 pixels per point",no,no,no,no,no,yes
+444,changed code,Points,"round, 0.35 wide",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+445,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,57,"simulated photo, 4 pixels per point",no,no,no,yes,no,no
+446,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+447,changed code,Points,mid grey between points 0.5 wide,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,no
+448,changed code,Points,mid grey between points 0.5 wide,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+449,changed code,Contrast,2:1,,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+450,changed code,Contrast,2:1,,,57,"simulated photo, 4 pixels per point, blurred",yes,yes,no,no,no,no
+451,changed code,Contrast,1.5:1,,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+452,changed code,Contrast,1.5:1,,,57,"simulated photo, 4 pixels per point, blurred",yes,yes,no,no,no,no
+453,changed code,Damaged bytes,80% of what can be repaired,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+454,changed code,Damaged bytes,80% of what can be repaired,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+455,changed code,Damaged bytes,100% of what can be repaired,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,no
+456,changed code,Damaged bytes,100% of what can be repaired,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+457,changed code,Corner markers,leaf,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+458,changed code,Corner markers,leaf,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+459,changed code,Corner markers,diamond,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,no
+460,changed code,Corner markers,diamond,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+461,changed code,Corner markers,"star, 5 points",,,57,"simulated photo, 4 pixels per point",no,no,no,no,no,no
+462,changed code,Corner markers,"star, 5 points",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+463,changed code,Corner markers,"round ring, square centre",,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+464,changed code,Corner markers,"round ring, square centre",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+465,changed code,Inverted,white on dark grey (#4D4D4D),,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,yes,no
+466,changed code,Inverted,white on dark grey (#4D4D4D),,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+467,changed code,Inverted,white on mid grey (#767676),,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,no
+468,changed code,Inverted,white on mid grey (#767676),,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+469,changed code,Small markers,random points,,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,no
+470,changed code,Small markers,random points,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+471,changed code,Dotted lines,all dark,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+472,changed code,Dotted lines,all dark,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+473,changed code,Quiet zone,"quiet zone 1, dark outside",,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+474,changed code,Quiet zone,"quiet zone 1, dark outside",,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+475,changed code,Strip around the corner markers,a quarter dark,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,no,yes
+476,changed code,Strip around the corner markers,a quarter dark,,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+477,changed code,Format information,copy 1 destroyed,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+478,changed code,Format information,copy 1 destroyed,,,45,"simulated photo, 4 pixels per point, blurred",yes,yes,no,yes,no,no
+479,changed code,Size information,both destroyed,,,45,"simulated photo, 4 pixels per point",no,no,no,no,no,no
+480,changed code,Size information,both destroyed,,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+481,changed code,Points,"round, 0.5 wide",,,45,"simulated photo, 4 pixels per point",no,yes,yes,yes,yes,yes
+482,changed code,Points,"round, 0.5 wide",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+483,changed code,Points,"round, 0.35 wide",,,45,"simulated photo, 4 pixels per point",no,no,no,no,no,no
+484,changed code,Points,"round, 0.35 wide",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+485,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,45,"simulated photo, 4 pixels per point",yes,no,no,yes,no,no
+486,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+487,changed code,Points,mid grey between points 0.5 wide,,,45,"simulated photo, 4 pixels per point",no,yes,yes,yes,yes,yes
+488,changed code,Points,mid grey between points 0.5 wide,,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+489,changed code,Contrast,2:1,,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+490,changed code,Contrast,2:1,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+491,changed code,Contrast,1.5:1,,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+492,changed code,Contrast,1.5:1,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+493,changed code,Damaged bytes,80% of what can be repaired,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+494,changed code,Damaged bytes,80% of what can be repaired,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+495,changed code,Damaged bytes,100% of what can be repaired,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,no
+496,changed code,Damaged bytes,100% of what can be repaired,,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+497,changed code,Corner markers,leaf,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+498,changed code,Corner markers,leaf,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+499,changed code,Corner markers,diamond,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,no
+500,changed code,Corner markers,diamond,,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+501,changed code,Corner markers,"star, 5 points",,,45,"simulated photo, 4 pixels per point",no,no,no,no,no,no
+502,changed code,Corner markers,"star, 5 points",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+503,changed code,Corner markers,"round ring, square centre",,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+504,changed code,Corner markers,"round ring, square centre",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+505,changed code,Inverted,white on dark grey (#4D4D4D),,,57,"simulated photo, 3 pixels per point",no,yes,no,yes,no,no
+506,changed code,Inverted,white on mid grey (#767676),,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,no
+507,changed code,Small markers,random points,,,57,"simulated photo, 3 pixels per point",no,yes,no,yes,no,no
+508,changed code,Dotted lines,all dark,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+509,changed code,Quiet zone,"quiet zone 1, dark outside",,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,yes,yes
+510,changed code,Strip around the corner markers,a quarter dark,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+511,changed code,Format information,copy 1 destroyed,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+512,changed code,Size information,both destroyed,,,57,"simulated photo, 3 pixels per point",no,no,no,no,no,no
+513,changed code,Points,"round, 0.5 wide",,,57,"simulated photo, 3 pixels per point",no,yes,no,yes,no,yes
+514,changed code,Points,"round, 0.35 wide",,,57,"simulated photo, 3 pixels per point",no,no,no,no,no,no
+515,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,57,"simulated photo, 3 pixels per point",no,no,no,yes,no,no
+516,changed code,Points,mid grey between points 0.5 wide,,,57,"simulated photo, 3 pixels per point",no,yes,yes,yes,yes,no
+517,changed code,Contrast,2:1,,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,yes
+518,changed code,Contrast,1.5:1,,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,yes
+519,changed code,Damaged bytes,80% of what can be repaired,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+520,changed code,Damaged bytes,100% of what can be repaired,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,no
+521,changed code,Corner markers,leaf,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+522,changed code,Corner markers,diamond,,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,no
+523,changed code,Corner markers,"star, 5 points",,,57,"simulated photo, 3 pixels per point",no,no,no,no,no,no
+524,changed code,Corner markers,"round ring, square centre",,,57,"simulated photo, 3 pixels per point",yes,no,yes,yes,yes,yes
+525,changed code,Inverted,white on dark grey (#4D4D4D),,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,no
+526,changed code,Inverted,white on dark grey (#4D4D4D),,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+527,changed code,Inverted,white on mid grey (#767676),,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,no
+528,changed code,Inverted,white on mid grey (#767676),,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+529,changed code,Small markers,random points,,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,no
+530,changed code,Small markers,random points,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+531,changed code,Dotted lines,all dark,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+532,changed code,Dotted lines,all dark,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+533,changed code,Quiet zone,"quiet zone 1, dark outside",,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+534,changed code,Quiet zone,"quiet zone 1, dark outside",,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,yes,yes
+535,changed code,Strip around the corner markers,a quarter dark,,,45,"simulated photo, 3 pixels per point",no,no,no,yes,no,yes
+536,changed code,Strip around the corner markers,a quarter dark,,,57,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,no
+537,changed code,Format information,copy 1 destroyed,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+538,changed code,Format information,copy 1 destroyed,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+539,changed code,Size information,both destroyed,,,45,"simulated photo, 3 pixels per point",no,no,no,no,no,no
+540,changed code,Size information,both destroyed,,,57,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+541,changed code,Points,"round, 0.5 wide",,,45,"simulated photo, 3 pixels per point",no,yes,no,yes,no,yes
+542,changed code,Points,"round, 0.5 wide",,,57,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+543,changed code,Points,"round, 0.35 wide",,,45,"simulated photo, 3 pixels per point",no,no,no,no,no,no
+544,changed code,Points,"round, 0.35 wide",,,57,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+545,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,45,"simulated photo, 3 pixels per point",no,no,no,yes,no,no
+546,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,57,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+547,changed code,Points,mid grey between points 0.5 wide,,,45,"simulated photo, 3 pixels per point",no,yes,yes,yes,yes,no
+548,changed code,Points,mid grey between points 0.5 wide,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+549,changed code,Contrast,2:1,,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,yes
+550,changed code,Contrast,2:1,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,yes
+551,changed code,Contrast,1.5:1,,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,yes
+552,changed code,Contrast,1.5:1,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+553,changed code,Damaged bytes,80% of what can be repaired,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+554,changed code,Damaged bytes,80% of what can be repaired,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,no
+555,changed code,Damaged bytes,100% of what can be repaired,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,no
+556,changed code,Damaged bytes,100% of what can be repaired,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+557,changed code,Corner markers,leaf,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+558,changed code,Corner markers,leaf,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+559,changed code,Corner markers,diamond,,,45,"simulated photo, 3 pixels per point",yes,no,yes,yes,yes,no
+560,changed code,Corner markers,diamond,,,57,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,no
+561,changed code,Corner markers,"star, 5 points",,,45,"simulated photo, 3 pixels per point",no,no,no,no,no,no
+562,changed code,Corner markers,"star, 5 points",,,57,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+563,changed code,Corner markers,"round ring, square centre",,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+564,changed code,Corner markers,"round ring, square centre",,,57,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,yes
+565,changed code,Inverted,white on dark grey (#4D4D4D),,,45,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,no
+566,changed code,Inverted,white on mid grey (#767676),,,45,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+567,changed code,Small markers,random points,,,45,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,no
+568,changed code,Dotted lines,all dark,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+569,changed code,Quiet zone,"quiet zone 1, dark outside",,,45,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,yes,yes
+570,changed code,Strip around the corner markers,a quarter dark,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,no,yes
+571,changed code,Format information,copy 1 destroyed,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+572,changed code,Size information,both destroyed,,,45,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+573,changed code,Points,"round, 0.5 wide",,,45,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+574,changed code,Points,"round, 0.35 wide",,,45,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+575,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,45,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+576,changed code,Points,mid grey between points 0.5 wide,,,45,"simulated photo, 2.5 pixels per point",no,yes,yes,yes,yes,no
+577,changed code,Contrast,2:1,,,45,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,no
+578,changed code,Contrast,1.5:1,,,45,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,no
+579,changed code,Damaged bytes,80% of what can be repaired,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,no
+580,changed code,Damaged bytes,100% of what can be repaired,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,no
+581,changed code,Corner markers,leaf,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+582,changed code,Corner markers,diamond,,,45,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+583,changed code,Corner markers,"star, 5 points",,,45,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+584,changed code,Corner markers,"round ring, square centre",,,45,"simulated photo, 2.5 pixels per point",yes,no,yes,yes,yes,yes
+585,changed code,Inverted,white on dark grey (#4D4D4D),,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+586,changed code,Inverted,white on mid grey (#767676),,,57,"simulated photo, 2 pixels per point",no,yes,no,no,no,no
+587,changed code,Small markers,random points,,,57,"simulated photo, 2 pixels per point",no,yes,no,no,no,no
+588,changed code,Dotted lines,all dark,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+589,changed code,Quiet zone,"quiet zone 1, dark outside",,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+590,changed code,Strip around the corner markers,a quarter dark,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+591,changed code,Format information,copy 1 destroyed,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+592,changed code,Size information,both destroyed,,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+593,changed code,Points,"round, 0.5 wide",,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+594,changed code,Points,"round, 0.35 wide",,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+595,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+596,changed code,Points,mid grey between points 0.5 wide,,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+597,changed code,Contrast,2:1,,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+598,changed code,Contrast,1.5:1,,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+599,changed code,Damaged bytes,80% of what can be repaired,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+600,changed code,Damaged bytes,100% of what can be repaired,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+601,changed code,Corner markers,leaf,,,57,"simulated photo, 2 pixels per point",no,yes,no,no,no,no
+602,changed code,Corner markers,diamond,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+603,changed code,Corner markers,"star, 5 points",,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+604,changed code,Corner markers,"round ring, square centre",,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+605,changed code,Inverted,white on dark grey (#4D4D4D),,,45,"simulated photo, 2 pixels per point",no,yes,no,no,no,no
+606,changed code,Inverted,white on mid grey (#767676),,,45,"simulated photo, 2 pixels per point",no,yes,no,no,no,no
+607,changed code,Small markers,random points,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+608,changed code,Dotted lines,all dark,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+609,changed code,Quiet zone,"quiet zone 1, dark outside",,,45,"simulated photo, 2 pixels per point",yes,yes,no,yes,no,no
+610,changed code,Strip around the corner markers,a quarter dark,,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+611,changed code,Format information,copy 1 destroyed,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+612,changed code,Size information,both destroyed,,,45,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+613,changed code,Points,"round, 0.5 wide",,,45,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+614,changed code,Points,"round, 0.35 wide",,,45,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+615,changed code,Points,"0.8 wide, pushed 0.3 off centre",,,45,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+616,changed code,Points,mid grey between points 0.5 wide,,,45,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+617,changed code,Contrast,2:1,,,45,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+618,changed code,Contrast,1.5:1,,,45,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+619,changed code,Damaged bytes,80% of what can be repaired,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+620,changed code,Damaged bytes,100% of what can be repaired,,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+621,changed code,Corner markers,leaf,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+622,changed code,Corner markers,diamond,,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+623,changed code,Corner markers,"star, 5 points",,,45,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+624,changed code,Corner markers,"round ring, square centre",,,45,"simulated photo, 2 pixels per point",yes,no,no,yes,no,no
+625,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, very blurred",no,no,no,no,no,no
+626,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, very blurred",no,no,no,no,no,no
+627,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, very blurred",no,no,no,no,no,no
+628,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, glow and overexposed",no,yes,no,yes,no,no
+629,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, glow and overexposed",no,yes,no,no,no,no
+630,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, glow and overexposed",no,yes,no,no,no,no
+631,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, tilted a lot",no,no,no,no,no,no
+632,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, tilted a lot",no,no,no,no,no,no
+633,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, tilted a lot",no,no,yes,yes,no,no
+634,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, grainy",no,yes,no,yes,no,no
+635,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, grainy",no,no,no,yes,no,no
+636,artwork,,,moonlit-pass,as in the gallery,69,"simulated photo, grainy",no,no,no,yes,no,no
+637,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, very blurred",no,no,no,no,no,no
+638,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, very blurred",no,no,no,no,no,no
+639,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, very blurred",no,no,no,no,no,no
+640,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, glow and overexposed",no,no,no,yes,no,no
+641,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, glow and overexposed",no,no,no,yes,no,no
+642,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, glow and overexposed",no,no,no,no,no,no
+643,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, tilted a lot",no,no,no,no,no,no
+644,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, tilted a lot",no,yes,no,no,no,no
+645,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, tilted a lot",no,yes,no,yes,yes,no
+646,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, grainy",no,yes,yes,yes,yes,no
+647,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, grainy",no,yes,yes,yes,yes,no
+648,artwork,,,newspaper,"same design as in the gallery, other text lines",77,"simulated photo, grainy",no,yes,yes,yes,yes,no
+649,artwork,,,night-shift,as in the gallery,97,"simulated photo, very blurred",no,no,no,no,no,no
+650,artwork,,,night-shift,as in the gallery,97,"simulated photo, very blurred",no,no,no,no,no,no
+651,artwork,,,night-shift,as in the gallery,97,"simulated photo, very blurred",no,no,no,no,no,no
+652,artwork,,,night-shift,as in the gallery,97,"simulated photo, glow and overexposed",no,no,no,no,no,no
+653,artwork,,,night-shift,as in the gallery,97,"simulated photo, glow and overexposed",no,no,no,no,no,no
+654,artwork,,,night-shift,as in the gallery,97,"simulated photo, glow and overexposed",no,no,no,no,no,no
+655,artwork,,,night-shift,as in the gallery,97,"simulated photo, tilted a lot",no,yes,no,no,no,no
+656,artwork,,,night-shift,as in the gallery,97,"simulated photo, tilted a lot",no,no,no,no,no,no
+657,artwork,,,night-shift,as in the gallery,97,"simulated photo, tilted a lot",no,no,no,no,no,no
+658,artwork,,,night-shift,as in the gallery,97,"simulated photo, grainy",no,no,no,yes,no,no
+659,artwork,,,night-shift,as in the gallery,97,"simulated photo, grainy",no,no,no,no,no,no
+660,artwork,,,night-shift,as in the gallery,97,"simulated photo, grainy",no,no,no,no,no,no
+661,artwork,,,raked-sand,as in the gallery,73,"simulated photo, very blurred",no,no,no,no,no,no
+662,artwork,,,raked-sand,as in the gallery,73,"simulated photo, very blurred",no,no,no,no,no,no
+663,artwork,,,raked-sand,as in the gallery,73,"simulated photo, very blurred",no,no,no,no,no,no
+664,artwork,,,raked-sand,as in the gallery,73,"simulated photo, glow and overexposed",no,yes,no,yes,no,no
+665,artwork,,,raked-sand,as in the gallery,73,"simulated photo, glow and overexposed",no,no,no,no,yes,no
+666,artwork,,,raked-sand,as in the gallery,73,"simulated photo, glow and overexposed",no,no,no,no,yes,no
+667,artwork,,,raked-sand,as in the gallery,73,"simulated photo, tilted a lot",no,no,no,no,no,no
+668,artwork,,,raked-sand,as in the gallery,73,"simulated photo, tilted a lot",no,no,no,no,no,no
+669,artwork,,,raked-sand,as in the gallery,73,"simulated photo, tilted a lot",no,no,no,no,no,no
+670,artwork,,,raked-sand,as in the gallery,73,"simulated photo, grainy",no,no,no,yes,yes,no
+671,artwork,,,raked-sand,as in the gallery,73,"simulated photo, grainy",no,no,no,yes,yes,no
+672,artwork,,,raked-sand,as in the gallery,73,"simulated photo, grainy",no,yes,no,no,yes,no
+673,artwork,,,sheep,earlier version,69,"simulated photo, very blurred",no,no,no,no,no,no
+674,artwork,,,sheep,earlier version,69,"simulated photo, very blurred",no,no,no,no,no,no
+675,artwork,,,sheep,earlier version,69,"simulated photo, very blurred",no,no,no,no,no,no
+676,artwork,,,sheep,earlier version,69,"simulated photo, glow and overexposed",yes,no,no,no,no,no
+677,artwork,,,sheep,earlier version,69,"simulated photo, glow and overexposed",no,no,no,no,no,no
+678,artwork,,,sheep,earlier version,69,"simulated photo, glow and overexposed",yes,yes,no,no,no,no
+679,artwork,,,sheep,earlier version,69,"simulated photo, tilted a lot",no,no,no,no,no,no
+680,artwork,,,sheep,earlier version,69,"simulated photo, tilted a lot",no,no,no,no,no,no
+681,artwork,,,sheep,earlier version,69,"simulated photo, tilted a lot",yes,no,yes,no,no,no
+682,artwork,,,sheep,earlier version,69,"simulated photo, grainy",yes,yes,no,no,no,no
+683,artwork,,,sheep,earlier version,69,"simulated photo, grainy",yes,no,no,no,no,no
+684,artwork,,,sheep,earlier version,69,"simulated photo, grainy",yes,no,no,no,no,no
+685,artwork,,,plain code,,53,"simulated photo, very blurred",no,yes,no,yes,yes,yes
+686,artwork,,,plain code,,53,"simulated photo, very blurred",yes,yes,yes,yes,no,yes
+687,artwork,,,plain code,,53,"simulated photo, very blurred",yes,yes,no,yes,yes,yes
+688,artwork,,,plain code,,53,"simulated photo, glow and overexposed",yes,yes,yes,yes,yes,yes
+689,artwork,,,plain code,,53,"simulated photo, glow and overexposed",yes,yes,yes,yes,yes,yes
+690,artwork,,,plain code,,53,"simulated photo, glow and overexposed",yes,yes,yes,yes,yes,yes
+691,artwork,,,plain code,,53,"simulated photo, tilted a lot",yes,yes,no,yes,no,no
+692,artwork,,,plain code,,53,"simulated photo, tilted a lot",yes,yes,no,no,no,no
+693,artwork,,,plain code,,53,"simulated photo, tilted a lot",yes,yes,yes,yes,yes,no
+694,artwork,,,plain code,,53,"simulated photo, grainy",yes,yes,yes,yes,yes,yes
+695,artwork,,,plain code,,53,"simulated photo, grainy",yes,yes,yes,yes,yes,yes
+696,artwork,,,plain code,,53,"simulated photo, grainy",yes,yes,yes,yes,yes,yes
+697,changed code,Small markers,only the bottom right one missing,,,45,clean drawing,yes,yes,no,yes,no,yes
+698,changed code,Small markers,all but bottom right missing,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+699,changed code,Small markers,round,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+700,changed code,Small markers,solid 5x5,,,45,clean drawing,yes,yes,no,yes,no,yes
+701,changed code,Small markers,only the dot,,,45,clean drawing,yes,yes,no,yes,no,yes
+702,changed code,Dotted lines,all light,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+703,changed code,Quiet zone,"quiet zone 2, dark outside",,,45,clean drawing,yes,yes,yes,yes,yes,yes
+704,changed code,Strip around the corner markers,half dark,,,45,clean drawing,no,no,no,yes,no,no
+705,changed code,Strip around the corner markers,all dark,,,45,clean drawing,no,no,no,yes,no,no
+706,changed code,Format information,3 wrong in both copies,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+707,changed code,Format information,copy 2 destroyed,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+708,changed code,Size information,copy 1 destroyed,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+709,changed code,Size information,copy 2 destroyed,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+710,changed code,Points,"round, 0.7 wide",,,45,clean drawing,yes,yes,yes,yes,yes,yes
+711,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,45,clean drawing,yes,yes,yes,yes,yes,yes
+712,changed code,Contrast,3:1,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+713,changed code,Contrast,1.25:1,,,45,clean drawing,yes,yes,no,yes,no,yes
+714,changed code,Damaged bytes,50% of what can be repaired,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+715,changed code,Damaged bytes,115% of what can be repaired,,,45,clean drawing,no,no,no,no,no,no
+716,changed code,Corner markers,squircle,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+717,changed code,Corner markers,"flower, 8 petals",,,45,clean drawing,yes,yes,yes,yes,no,no
+718,changed code,Corner markers,"square ring, round centre",,,45,clean drawing,yes,yes,yes,yes,no,yes
+719,changed code,Corner markers,"round, gap 1 facing the next marker",,,45,clean drawing,no,no,no,yes,no,no
+720,changed code,Corner markers,ring of 16 dots,,,45,clean drawing,yes,yes,yes,yes,yes,no
+721,changed code,Corner markers,"square, heart in centre",,,45,clean drawing,yes,yes,no,yes,no,no
+722,changed code,Corner markers,"square, star in centre",,,45,clean drawing,yes,no,no,yes,no,no
+723,changed code,Small markers,only the bottom right one missing,,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,no
+724,changed code,Small markers,all but bottom right missing,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+725,changed code,Small markers,round,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+726,changed code,Small markers,solid 5x5,,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+727,changed code,Small markers,only the dot,,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,no
+728,changed code,Dotted lines,all light,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+729,changed code,Quiet zone,"quiet zone 2, dark outside",,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+730,changed code,Strip around the corner markers,half dark,,,57,"simulated photo, 6 pixels per point",no,no,no,yes,no,no
+731,changed code,Strip around the corner markers,all dark,,,57,"simulated photo, 6 pixels per point",no,no,no,yes,no,no
+732,changed code,Format information,3 wrong in both copies,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+733,changed code,Format information,copy 2 destroyed,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+734,changed code,Size information,copy 1 destroyed,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+735,changed code,Size information,copy 2 destroyed,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+736,changed code,Points,"round, 0.7 wide",,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+737,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+738,changed code,Contrast,3:1,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+739,changed code,Contrast,1.25:1,,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+740,changed code,Damaged bytes,50% of what can be repaired,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+741,changed code,Damaged bytes,115% of what can be repaired,,,57,"simulated photo, 6 pixels per point",no,no,no,no,no,no
+742,changed code,Corner markers,squircle,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+743,changed code,Corner markers,"flower, 8 petals",,,57,"simulated photo, 6 pixels per point",yes,no,yes,yes,yes,no
+744,changed code,Corner markers,"square ring, round centre",,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+745,changed code,Corner markers,"round, gap 1 facing the next marker",,,57,"simulated photo, 6 pixels per point",no,no,no,yes,no,yes
+746,changed code,Corner markers,ring of 16 dots,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,no,yes
+747,changed code,Corner markers,"square, heart in centre",,,57,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+748,changed code,Corner markers,"square, star in centre",,,57,"simulated photo, 6 pixels per point",yes,no,no,yes,no,no
+749,changed code,Small markers,only the bottom right one missing,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,no
+750,changed code,Small markers,all but bottom right missing,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+751,changed code,Small markers,round,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+752,changed code,Small markers,solid 5x5,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,no
+753,changed code,Small markers,only the dot,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,yes
+754,changed code,Dotted lines,all light,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+755,changed code,Quiet zone,"quiet zone 2, dark outside",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+756,changed code,Strip around the corner markers,half dark,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,no
+757,changed code,Strip around the corner markers,all dark,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,no
+758,changed code,Format information,3 wrong in both copies,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+759,changed code,Format information,copy 2 destroyed,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+760,changed code,Size information,copy 1 destroyed,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+761,changed code,Size information,copy 2 destroyed,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+762,changed code,Points,"round, 0.7 wide",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+763,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+764,changed code,Contrast,3:1,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+765,changed code,Contrast,1.25:1,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,yes
+766,changed code,Damaged bytes,50% of what can be repaired,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+767,changed code,Damaged bytes,115% of what can be repaired,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,no,no,no
+768,changed code,Corner markers,squircle,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+769,changed code,Corner markers,"flower, 8 petals",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,yes,no,yes,no
+770,changed code,Corner markers,"square ring, round centre",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+771,changed code,Corner markers,"round, gap 1 facing the next marker",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,yes,no,yes,no,no
+772,changed code,Corner markers,ring of 16 dots,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,yes,yes,yes,no
+773,changed code,Corner markers,"square, heart in centre",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,yes,yes
+774,changed code,Corner markers,"square, star in centre",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,no
+775,changed code,Small markers,only the bottom right one missing,,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+776,changed code,Small markers,all but bottom right missing,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+777,changed code,Small markers,round,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+778,changed code,Small markers,solid 5x5,,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,no
+779,changed code,Small markers,only the dot,,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+780,changed code,Dotted lines,all light,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+781,changed code,Quiet zone,"quiet zone 2, dark outside",,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+782,changed code,Strip around the corner markers,half dark,,,45,"simulated photo, 6 pixels per point",yes,no,no,yes,no,yes
+783,changed code,Strip around the corner markers,all dark,,,45,"simulated photo, 6 pixels per point",no,no,no,yes,no,no
+784,changed code,Format information,3 wrong in both copies,,,45,"simulated photo, 6 pixels per point",yes,no,yes,yes,yes,yes
+785,changed code,Format information,copy 2 destroyed,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+786,changed code,Size information,copy 1 destroyed,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+787,changed code,Size information,copy 2 destroyed,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+788,changed code,Points,"round, 0.7 wide",,,45,"simulated photo, 6 pixels per point",no,yes,yes,yes,yes,yes
+789,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,45,"simulated photo, 6 pixels per point",no,yes,yes,yes,yes,yes
+790,changed code,Contrast,3:1,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+791,changed code,Contrast,1.25:1,,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+792,changed code,Damaged bytes,50% of what can be repaired,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+793,changed code,Damaged bytes,115% of what can be repaired,,,45,"simulated photo, 6 pixels per point",no,no,no,no,no,no
+794,changed code,Corner markers,squircle,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+795,changed code,Corner markers,"flower, 8 petals",,,45,"simulated photo, 6 pixels per point",yes,no,yes,yes,yes,no
+796,changed code,Corner markers,"square ring, round centre",,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+797,changed code,Corner markers,"round, gap 1 facing the next marker",,,45,"simulated photo, 6 pixels per point",no,no,no,yes,no,yes
+798,changed code,Corner markers,ring of 16 dots,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+799,changed code,Corner markers,"square, heart in centre",,,45,"simulated photo, 6 pixels per point",yes,yes,no,yes,no,yes
+800,changed code,Corner markers,"square, star in centre",,,45,"simulated photo, 6 pixels per point",yes,no,no,yes,no,no
+801,changed code,Small markers,only the bottom right one missing,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,yes
+802,changed code,Small markers,all but bottom right missing,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+803,changed code,Small markers,round,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+804,changed code,Small markers,solid 5x5,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,no
+805,changed code,Small markers,only the dot,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,yes
+806,changed code,Dotted lines,all light,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+807,changed code,Quiet zone,"quiet zone 2, dark outside",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+808,changed code,Strip around the corner markers,half dark,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,no,no,no,yes
+809,changed code,Strip around the corner markers,all dark,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,no
+810,changed code,Format information,3 wrong in both copies,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,yes,yes,yes,yes
+811,changed code,Format information,copy 2 destroyed,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+812,changed code,Size information,copy 1 destroyed,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+813,changed code,Size information,copy 2 destroyed,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+814,changed code,Points,"round, 0.7 wide",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+815,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+816,changed code,Contrast,3:1,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+817,changed code,Contrast,1.25:1,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,no,yes
+818,changed code,Damaged bytes,50% of what can be repaired,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+819,changed code,Damaged bytes,115% of what can be repaired,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,no,no,no
+820,changed code,Corner markers,squircle,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+821,changed code,Corner markers,"flower, 8 petals",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,yes,no,yes,no
+822,changed code,Corner markers,"square ring, round centre",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,yes
+823,changed code,Corner markers,"round, gap 1 facing the next marker",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,yes,no,yes,no,no
+824,changed code,Corner markers,ring of 16 dots,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+825,changed code,Corner markers,"square, heart in centre",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,no,yes,yes,no
+826,changed code,Corner markers,"square, star in centre",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,no,yes,no,no
+827,changed code,Small markers,only the bottom right one missing,,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+828,changed code,Small markers,only the bottom right one missing,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,yes,no,no,no
+829,changed code,Small markers,all but bottom right missing,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+830,changed code,Small markers,all but bottom right missing,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+831,changed code,Small markers,round,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+832,changed code,Small markers,round,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,yes,yes,no,no
+833,changed code,Small markers,solid 5x5,,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+834,changed code,Small markers,solid 5x5,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,yes,no,no,no
+835,changed code,Small markers,only the dot,,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+836,changed code,Small markers,only the dot,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,yes,yes,no,no
+837,changed code,Dotted lines,all light,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+838,changed code,Dotted lines,all light,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+839,changed code,Quiet zone,"quiet zone 2, dark outside",,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+840,changed code,Quiet zone,"quiet zone 2, dark outside",,,57,"simulated photo, 4 pixels per point, blurred",yes,yes,no,yes,no,no
+841,changed code,Strip around the corner markers,half dark,,,57,"simulated photo, 4 pixels per point",no,no,no,yes,no,yes
+842,changed code,Strip around the corner markers,half dark,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+843,changed code,Strip around the corner markers,all dark,,,57,"simulated photo, 4 pixels per point",no,no,no,yes,no,no
+844,changed code,Strip around the corner markers,all dark,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+845,changed code,Format information,3 wrong in both copies,,,57,"simulated photo, 4 pixels per point",yes,no,yes,yes,yes,yes
+846,changed code,Format information,3 wrong in both copies,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+847,changed code,Format information,copy 2 destroyed,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+848,changed code,Format information,copy 2 destroyed,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+849,changed code,Size information,copy 1 destroyed,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+850,changed code,Size information,copy 1 destroyed,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+851,changed code,Size information,copy 2 destroyed,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+852,changed code,Size information,copy 2 destroyed,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+853,changed code,Points,"round, 0.7 wide",,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+854,changed code,Points,"round, 0.7 wide",,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,yes
+855,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+856,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+857,changed code,Contrast,3:1,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,no,yes
+858,changed code,Contrast,3:1,,,57,"simulated photo, 4 pixels per point, blurred",yes,yes,no,no,no,no
+859,changed code,Contrast,1.25:1,,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+860,changed code,Contrast,1.25:1,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+861,changed code,Damaged bytes,50% of what can be repaired,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+862,changed code,Damaged bytes,50% of what can be repaired,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,yes,no,no,no
+863,changed code,Damaged bytes,115% of what can be repaired,,,57,"simulated photo, 4 pixels per point",no,no,no,no,no,no
+864,changed code,Damaged bytes,115% of what can be repaired,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+865,changed code,Corner markers,squircle,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+866,changed code,Corner markers,squircle,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+867,changed code,Corner markers,"flower, 8 petals",,,57,"simulated photo, 4 pixels per point",yes,no,yes,yes,yes,no
+868,changed code,Corner markers,"flower, 8 petals",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+869,changed code,Corner markers,"square ring, round centre",,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+870,changed code,Corner markers,"square ring, round centre",,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+871,changed code,Corner markers,"round, gap 1 facing the next marker",,,57,"simulated photo, 4 pixels per point",no,no,no,yes,no,yes
+872,changed code,Corner markers,"round, gap 1 facing the next marker",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+873,changed code,Corner markers,ring of 16 dots,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+874,changed code,Corner markers,ring of 16 dots,,,57,"simulated photo, 4 pixels per point, blurred",yes,yes,no,yes,no,no
+875,changed code,Corner markers,"square, heart in centre",,,57,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+876,changed code,Corner markers,"square, heart in centre",,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+877,changed code,Corner markers,"square, star in centre",,,57,"simulated photo, 4 pixels per point",yes,no,no,yes,no,no
+878,changed code,Corner markers,"square, star in centre",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+879,changed code,Small markers,only the bottom right one missing,,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+880,changed code,Small markers,only the bottom right one missing,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+881,changed code,Small markers,all but bottom right missing,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+882,changed code,Small markers,all but bottom right missing,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+883,changed code,Small markers,round,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+884,changed code,Small markers,round,,,45,"simulated photo, 4 pixels per point, blurred",yes,yes,no,yes,no,no
+885,changed code,Small markers,solid 5x5,,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,no
+886,changed code,Small markers,solid 5x5,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,yes,yes,no,no
+887,changed code,Small markers,only the dot,,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,no
+888,changed code,Small markers,only the dot,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+889,changed code,Dotted lines,all light,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+890,changed code,Dotted lines,all light,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+891,changed code,Quiet zone,"quiet zone 2, dark outside",,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+892,changed code,Quiet zone,"quiet zone 2, dark outside",,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+893,changed code,Strip around the corner markers,half dark,,,45,"simulated photo, 4 pixels per point",yes,no,no,yes,no,no
+894,changed code,Strip around the corner markers,half dark,,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+895,changed code,Strip around the corner markers,all dark,,,45,"simulated photo, 4 pixels per point",no,no,no,yes,no,no
+896,changed code,Strip around the corner markers,all dark,,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+897,changed code,Format information,3 wrong in both copies,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+898,changed code,Format information,3 wrong in both copies,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+899,changed code,Format information,copy 2 destroyed,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+900,changed code,Format information,copy 2 destroyed,,,45,"simulated photo, 4 pixels per point, blurred",yes,yes,no,yes,no,no
+901,changed code,Size information,copy 1 destroyed,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+902,changed code,Size information,copy 1 destroyed,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+903,changed code,Size information,copy 2 destroyed,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+904,changed code,Size information,copy 2 destroyed,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+905,changed code,Points,"round, 0.7 wide",,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+906,changed code,Points,"round, 0.7 wide",,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+907,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+908,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+909,changed code,Contrast,3:1,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+910,changed code,Contrast,3:1,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+911,changed code,Contrast,1.25:1,,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+912,changed code,Contrast,1.25:1,,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+913,changed code,Damaged bytes,50% of what can be repaired,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+914,changed code,Damaged bytes,50% of what can be repaired,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+915,changed code,Damaged bytes,115% of what can be repaired,,,45,"simulated photo, 4 pixels per point",no,no,no,no,no,no
+916,changed code,Damaged bytes,115% of what can be repaired,,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+917,changed code,Corner markers,squircle,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+918,changed code,Corner markers,squircle,,,45,"simulated photo, 4 pixels per point, blurred",yes,yes,no,yes,no,no
+919,changed code,Corner markers,"flower, 8 petals",,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,no
+920,changed code,Corner markers,"flower, 8 petals",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+921,changed code,Corner markers,"square ring, round centre",,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+922,changed code,Corner markers,"square ring, round centre",,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+923,changed code,Corner markers,"round, gap 1 facing the next marker",,,45,"simulated photo, 4 pixels per point",no,no,no,yes,no,yes
+924,changed code,Corner markers,"round, gap 1 facing the next marker",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+925,changed code,Corner markers,ring of 16 dots,,,45,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+926,changed code,Corner markers,ring of 16 dots,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+927,changed code,Corner markers,"square, heart in centre",,,45,"simulated photo, 4 pixels per point",yes,yes,no,yes,no,yes
+928,changed code,Corner markers,"square, heart in centre",,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+929,changed code,Corner markers,"square, star in centre",,,45,"simulated photo, 4 pixels per point",yes,no,no,yes,no,no
+930,changed code,Corner markers,"square, star in centre",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+931,changed code,Small markers,only the bottom right one missing,,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,yes
+932,changed code,Small markers,all but bottom right missing,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+933,changed code,Small markers,round,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+934,changed code,Small markers,solid 5x5,,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,yes
+935,changed code,Small markers,only the dot,,,57,"simulated photo, 3 pixels per point",no,yes,no,yes,yes,yes
+936,changed code,Dotted lines,all light,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+937,changed code,Quiet zone,"quiet zone 2, dark outside",,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,yes,yes
+938,changed code,Strip around the corner markers,half dark,,,57,"simulated photo, 3 pixels per point",no,yes,no,yes,no,no
+939,changed code,Strip around the corner markers,all dark,,,57,"simulated photo, 3 pixels per point",no,no,no,yes,no,no
+940,changed code,Format information,3 wrong in both copies,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+941,changed code,Format information,copy 2 destroyed,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+942,changed code,Size information,copy 1 destroyed,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+943,changed code,Size information,copy 2 destroyed,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+944,changed code,Points,"round, 0.7 wide",,,57,"simulated photo, 3 pixels per point",no,yes,no,yes,no,yes
+945,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+946,changed code,Contrast,3:1,,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,yes
+947,changed code,Contrast,1.25:1,,,57,"simulated photo, 3 pixels per point",no,yes,no,yes,no,yes
+948,changed code,Damaged bytes,50% of what can be repaired,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+949,changed code,Damaged bytes,115% of what can be repaired,,,57,"simulated photo, 3 pixels per point",no,no,no,no,no,no
+950,changed code,Corner markers,squircle,,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+951,changed code,Corner markers,"flower, 8 petals",,,57,"simulated photo, 3 pixels per point",yes,no,no,yes,yes,no
+952,changed code,Corner markers,"square ring, round centre",,,57,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+953,changed code,Corner markers,"round, gap 1 facing the next marker",,,57,"simulated photo, 3 pixels per point",no,no,no,yes,no,no
+954,changed code,Corner markers,ring of 16 dots,,,57,"simulated photo, 3 pixels per point",yes,no,no,yes,yes,no
+955,changed code,Corner markers,"square, heart in centre",,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,no
+956,changed code,Corner markers,"square, star in centre",,,57,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,no
+957,changed code,Small markers,only the bottom right one missing,,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,yes
+958,changed code,Small markers,only the bottom right one missing,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+959,changed code,Small markers,all but bottom right missing,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+960,changed code,Small markers,all but bottom right missing,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,yes
+961,changed code,Small markers,round,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+962,changed code,Small markers,round,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+963,changed code,Small markers,solid 5x5,,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,no
+964,changed code,Small markers,solid 5x5,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+965,changed code,Small markers,only the dot,,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,yes
+966,changed code,Small markers,only the dot,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,yes
+967,changed code,Dotted lines,all light,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+968,changed code,Dotted lines,all light,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+969,changed code,Quiet zone,"quiet zone 2, dark outside",,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+970,changed code,Quiet zone,"quiet zone 2, dark outside",,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,yes,yes
+971,changed code,Strip around the corner markers,half dark,,,45,"simulated photo, 3 pixels per point",no,no,no,yes,no,yes
+972,changed code,Strip around the corner markers,half dark,,,57,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+973,changed code,Strip around the corner markers,all dark,,,45,"simulated photo, 3 pixels per point",no,no,no,no,no,no
+974,changed code,Strip around the corner markers,all dark,,,57,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+975,changed code,Format information,3 wrong in both copies,,,45,"simulated photo, 3 pixels per point",yes,no,yes,yes,yes,yes
+976,changed code,Format information,3 wrong in both copies,,,57,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,yes
+977,changed code,Format information,copy 2 destroyed,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+978,changed code,Format information,copy 2 destroyed,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+979,changed code,Size information,copy 1 destroyed,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+980,changed code,Size information,copy 1 destroyed,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+981,changed code,Size information,copy 2 destroyed,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+982,changed code,Size information,copy 2 destroyed,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+983,changed code,Points,"round, 0.7 wide",,,45,"simulated photo, 3 pixels per point",no,yes,yes,yes,yes,yes
+984,changed code,Points,"round, 0.7 wide",,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,yes
+985,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+986,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,57,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,yes
+987,changed code,Contrast,3:1,,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,yes
+988,changed code,Contrast,3:1,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,yes,yes
+989,changed code,Contrast,1.25:1,,,45,"simulated photo, 3 pixels per point",no,yes,no,yes,no,yes
+990,changed code,Contrast,1.25:1,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+991,changed code,Damaged bytes,50% of what can be repaired,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+992,changed code,Damaged bytes,50% of what can be repaired,,,57,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,yes
+993,changed code,Damaged bytes,115% of what can be repaired,,,45,"simulated photo, 3 pixels per point",no,no,no,no,no,no
+994,changed code,Damaged bytes,115% of what can be repaired,,,57,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+995,changed code,Corner markers,squircle,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+996,changed code,Corner markers,squircle,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+997,changed code,Corner markers,"flower, 8 petals",,,45,"simulated photo, 3 pixels per point",yes,no,no,yes,yes,no
+998,changed code,Corner markers,"flower, 8 petals",,,57,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,no
+999,changed code,Corner markers,"square ring, round centre",,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,no,yes
+1000,changed code,Corner markers,"square ring, round centre",,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,yes
+1001,changed code,Corner markers,"round, gap 1 facing the next marker",,,45,"simulated photo, 3 pixels per point",no,no,no,yes,no,no
+1002,changed code,Corner markers,"round, gap 1 facing the next marker",,,57,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,yes
+1003,changed code,Corner markers,ring of 16 dots,,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,yes,yes
+1004,changed code,Corner markers,ring of 16 dots,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,yes,yes
+1005,changed code,Corner markers,"square, heart in centre",,,45,"simulated photo, 3 pixels per point",yes,yes,yes,yes,no,no
+1006,changed code,Corner markers,"square, heart in centre",,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,no
+1007,changed code,Corner markers,"square, star in centre",,,45,"simulated photo, 3 pixels per point",yes,yes,no,yes,no,no
+1008,changed code,Corner markers,"square, star in centre",,,57,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,no
+1009,changed code,Small markers,only the bottom right one missing,,,45,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+1010,changed code,Small markers,all but bottom right missing,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+1011,changed code,Small markers,round,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+1012,changed code,Small markers,solid 5x5,,,45,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,yes
+1013,changed code,Small markers,only the dot,,,45,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+1014,changed code,Dotted lines,all light,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+1015,changed code,Quiet zone,"quiet zone 2, dark outside",,,45,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,yes,yes
+1016,changed code,Strip around the corner markers,half dark,,,45,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+1017,changed code,Strip around the corner markers,all dark,,,45,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+1018,changed code,Format information,3 wrong in both copies,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,no
+1019,changed code,Format information,copy 2 destroyed,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+1020,changed code,Size information,copy 1 destroyed,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,no
+1021,changed code,Size information,copy 2 destroyed,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+1022,changed code,Points,"round, 0.7 wide",,,45,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,yes
+1023,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,45,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+1024,changed code,Contrast,3:1,,,45,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,no
+1025,changed code,Contrast,1.25:1,,,45,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+1026,changed code,Damaged bytes,50% of what can be repaired,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,no
+1027,changed code,Damaged bytes,115% of what can be repaired,,,45,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+1028,changed code,Corner markers,squircle,,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,yes
+1029,changed code,Corner markers,"flower, 8 petals",,,45,"simulated photo, 2.5 pixels per point",yes,no,no,yes,yes,no
+1030,changed code,Corner markers,"square ring, round centre",,,45,"simulated photo, 2.5 pixels per point",yes,yes,yes,yes,yes,no
+1031,changed code,Corner markers,"round, gap 1 facing the next marker",,,45,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+1032,changed code,Corner markers,ring of 16 dots,,,45,"simulated photo, 2.5 pixels per point",yes,no,no,yes,yes,yes
+1033,changed code,Corner markers,"square, heart in centre",,,45,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,yes,no
+1034,changed code,Corner markers,"square, star in centre",,,45,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+1035,changed code,Small markers,only the bottom right one missing,,,57,"simulated photo, 2 pixels per point",no,yes,no,no,no,no
+1036,changed code,Small markers,all but bottom right missing,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1037,changed code,Small markers,round,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1038,changed code,Small markers,solid 5x5,,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+1039,changed code,Small markers,only the dot,,,57,"simulated photo, 2 pixels per point",no,yes,no,no,no,no
+1040,changed code,Dotted lines,all light,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1041,changed code,Quiet zone,"quiet zone 2, dark outside",,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1042,changed code,Strip around the corner markers,half dark,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1043,changed code,Strip around the corner markers,all dark,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1044,changed code,Format information,3 wrong in both copies,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1045,changed code,Format information,copy 2 destroyed,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1046,changed code,Size information,copy 1 destroyed,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1047,changed code,Size information,copy 2 destroyed,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1048,changed code,Points,"round, 0.7 wide",,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+1049,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1050,changed code,Contrast,3:1,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1051,changed code,Contrast,1.25:1,,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+1052,changed code,Damaged bytes,50% of what can be repaired,,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1053,changed code,Damaged bytes,115% of what can be repaired,,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+1054,changed code,Corner markers,squircle,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1055,changed code,Corner markers,"flower, 8 petals",,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1056,changed code,Corner markers,"square ring, round centre",,,57,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1057,changed code,Corner markers,"round, gap 1 facing the next marker",,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1058,changed code,Corner markers,ring of 16 dots,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1059,changed code,Corner markers,"square, heart in centre",,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1060,changed code,Corner markers,"square, star in centre",,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1061,changed code,Small markers,only the bottom right one missing,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1062,changed code,Small markers,all but bottom right missing,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+1063,changed code,Small markers,round,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+1064,changed code,Small markers,solid 5x5,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1065,changed code,Small markers,only the dot,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1066,changed code,Dotted lines,all light,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+1067,changed code,Quiet zone,"quiet zone 2, dark outside",,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1068,changed code,Strip around the corner markers,half dark,,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1069,changed code,Strip around the corner markers,all dark,,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1070,changed code,Format information,3 wrong in both copies,,,45,"simulated photo, 2 pixels per point",no,no,no,yes,yes,no
+1071,changed code,Format information,copy 2 destroyed,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+1072,changed code,Size information,copy 1 destroyed,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+1073,changed code,Size information,copy 2 destroyed,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+1074,changed code,Points,"round, 0.7 wide",,,45,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+1075,changed code,Points,"0.8 wide, pushed 0.15 off centre",,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1076,changed code,Contrast,3:1,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1077,changed code,Contrast,1.25:1,,,45,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+1078,changed code,Damaged bytes,50% of what can be repaired,,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+1079,changed code,Damaged bytes,115% of what can be repaired,,,45,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+1080,changed code,Corner markers,squircle,,,45,"simulated photo, 2 pixels per point",yes,yes,no,yes,yes,no
+1081,changed code,Corner markers,"flower, 8 petals",,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1082,changed code,Corner markers,"square ring, round centre",,,45,"simulated photo, 2 pixels per point",yes,yes,no,yes,yes,no
+1083,changed code,Corner markers,"round, gap 1 facing the next marker",,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1084,changed code,Corner markers,ring of 16 dots,,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1085,changed code,Corner markers,"square, heart in centre",,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1086,changed code,Corner markers,"square, star in centre",,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1087,changed code,Corner markers,octagon,,,45,clean drawing,yes,yes,yes,yes,yes,yes
+1088,changed code,Corner markers,"hexagon, regular",,,45,clean drawing,no,yes,no,yes,no,no
+1089,changed code,Corner markers,square turned by 15 degrees,,,45,clean drawing,no,yes,no,no,no,no
+1090,changed code,Corner markers,"round, gap 1 at 45 degrees",,,45,clean drawing,yes,no,no,yes,no,yes
+1091,changed code,Corner markers,ring of 12 dots,,,45,clean drawing,yes,no,no,yes,no,no
+1092,changed code,Corner markers,"square, light hole 1 in centre",,,45,clean drawing,no,no,no,no,no,yes
+1093,changed code,Corner markers,"round, centre 2 wide",,,45,clean drawing,no,yes,no,yes,no,no
+1094,changed code,Corner markers,"round, centre 4 wide",,,45,clean drawing,no,yes,no,yes,no,yes
+1095,changed code,Corner markers,octagon,,,57,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+1096,changed code,Corner markers,"hexagon, regular",,,57,"simulated photo, 6 pixels per point",no,no,no,yes,no,no
+1097,changed code,Corner markers,square turned by 15 degrees,,,57,"simulated photo, 6 pixels per point",no,no,no,no,no,no
+1098,changed code,Corner markers,"round, gap 1 at 45 degrees",,,57,"simulated photo, 6 pixels per point",yes,no,no,yes,yes,yes
+1099,changed code,Corner markers,ring of 12 dots,,,57,"simulated photo, 6 pixels per point",yes,no,no,yes,no,no
+1100,changed code,Corner markers,"square, light hole 1 in centre",,,57,"simulated photo, 6 pixels per point",no,no,no,no,no,yes
+1101,changed code,Corner markers,"round, centre 2 wide",,,57,"simulated photo, 6 pixels per point",no,no,no,yes,no,no
+1102,changed code,Corner markers,"round, centre 4 wide",,,57,"simulated photo, 6 pixels per point",no,yes,no,yes,yes,yes
+1103,changed code,Corner markers,octagon,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+1104,changed code,Corner markers,"hexagon, regular",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,no
+1105,changed code,Corner markers,square turned by 15 degrees,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,no
+1106,changed code,Corner markers,"round, gap 1 at 45 degrees",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+1107,changed code,Corner markers,ring of 12 dots,,,57,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,no,yes,no,no
+1108,changed code,Corner markers,"square, light hole 1 in centre",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,no,no,no
+1109,changed code,Corner markers,"round, centre 2 wide",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,yes,no
+1110,changed code,Corner markers,"round, centre 4 wide",,,57,"simulated photo, 4 pixels per point, turned 25 degrees",no,yes,no,yes,yes,no
+1111,changed code,Corner markers,octagon,,,45,"simulated photo, 6 pixels per point",yes,yes,yes,yes,yes,yes
+1112,changed code,Corner markers,"hexagon, regular",,,45,"simulated photo, 6 pixels per point",no,no,no,yes,no,no
+1113,changed code,Corner markers,square turned by 15 degrees,,,45,"simulated photo, 6 pixels per point",no,no,no,yes,no,no
+1114,changed code,Corner markers,"round, gap 1 at 45 degrees",,,45,"simulated photo, 6 pixels per point",yes,no,no,yes,yes,yes
+1115,changed code,Corner markers,ring of 12 dots,,,45,"simulated photo, 6 pixels per point",yes,no,no,yes,no,no
+1116,changed code,Corner markers,"square, light hole 1 in centre",,,45,"simulated photo, 6 pixels per point",no,no,no,no,no,yes
+1117,changed code,Corner markers,"round, centre 2 wide",,,45,"simulated photo, 6 pixels per point",no,no,no,yes,no,no
+1118,changed code,Corner markers,"round, centre 4 wide",,,45,"simulated photo, 6 pixels per point",no,yes,no,yes,yes,yes
+1119,changed code,Corner markers,octagon,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,yes,yes,yes,no
+1120,changed code,Corner markers,"hexagon, regular",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,no
+1121,changed code,Corner markers,square turned by 15 degrees,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,no,no
+1122,changed code,Corner markers,"round, gap 1 at 45 degrees",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,yes,yes,yes,yes,no
+1123,changed code,Corner markers,ring of 12 dots,,,45,"simulated photo, 4 pixels per point, turned 25 degrees",yes,no,no,yes,no,no
+1124,changed code,Corner markers,"square, light hole 1 in centre",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,no,no,no
+1125,changed code,Corner markers,"round, centre 2 wide",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,no,no,yes,yes,no
+1126,changed code,Corner markers,"round, centre 4 wide",,,45,"simulated photo, 4 pixels per point, turned 25 degrees",no,yes,no,yes,yes,no
+1127,changed code,Corner markers,octagon,,,57,"simulated photo, 4 pixels per point",yes,yes,yes,yes,yes,yes
+1128,changed code,Corner markers,octagon,,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+1129,changed code,Corner markers,"hexagon, regular",,,57,"simulated photo, 4 pixels per point",no,yes,no,yes,no,no
+1130,changed code,Corner markers,"hexagon, regular",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+1131,changed code,Corner markers,square turned by 15 degrees,,,57,"simulated photo, 4 pixels per point",no,no,no,no,no,no
+1132,changed code,Corner markers,square turned by 15 degrees,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+1133,changed code,Corner markers,"round, gap 1 at 45 degrees",,,57,"simulated photo, 4 pixels per point",yes,no,no,yes,no,yes
+1134,changed code,Corner markers,"round, gap 1 at 45 degrees",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+1135,changed code,Corner markers,ring of 12 dots,,,57,"simulated photo, 4 pixels per point",yes,no,no,yes,no,no
+1136,changed code,Corner markers,ring of 12 dots,,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+1137,changed code,Corner markers,"square, light hole 1 in centre",,,57,"simulated photo, 4 pixels per point",yes,no,no,no,no,yes
+1138,changed code,Corner markers,"square, light hole 1 in centre",,,57,"simulated photo, 4 pixels per point, blurred",no,yes,no,no,no,no
+1139,changed code,Corner markers,"round, centre 2 wide",,,57,"simulated photo, 4 pixels per point",no,no,no,yes,no,no
+1140,changed code,Corner markers,"round, centre 2 wide",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,no,no,no
+1141,changed code,Corner markers,"round, centre 4 wide",,,57,"simulated photo, 4 pixels per point",no,yes,no,yes,no,yes
+1142,changed code,Corner markers,"round, centre 4 wide",,,57,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+1143,changed code,Corner markers,octagon,,,45,"simulated photo, 4 pixels per point",yes,no,yes,yes,yes,yes
+1144,changed code,Corner markers,octagon,,,45,"simulated photo, 4 pixels per point, blurred",no,yes,no,yes,no,no
+1145,changed code,Corner markers,"hexagon, regular",,,45,"simulated photo, 4 pixels per point",yes,no,no,yes,no,no
+1146,changed code,Corner markers,"hexagon, regular",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+1147,changed code,Corner markers,square turned by 15 degrees,,,45,"simulated photo, 4 pixels per point",no,no,no,yes,no,no
+1148,changed code,Corner markers,square turned by 15 degrees,,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+1149,changed code,Corner markers,"round, gap 1 at 45 degrees",,,45,"simulated photo, 4 pixels per point",yes,no,no,yes,yes,yes
+1150,changed code,Corner markers,"round, gap 1 at 45 degrees",,,45,"simulated photo, 4 pixels per point, blurred",yes,no,no,yes,no,no
+1151,changed code,Corner markers,ring of 12 dots,,,45,"simulated photo, 4 pixels per point",yes,no,no,yes,no,no
+1152,changed code,Corner markers,ring of 12 dots,,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+1153,changed code,Corner markers,"square, light hole 1 in centre",,,45,"simulated photo, 4 pixels per point",yes,no,no,no,no,yes
+1154,changed code,Corner markers,"square, light hole 1 in centre",,,45,"simulated photo, 4 pixels per point, blurred",yes,yes,no,yes,no,no
+1155,changed code,Corner markers,"round, centre 2 wide",,,45,"simulated photo, 4 pixels per point",no,yes,no,yes,no,no
+1156,changed code,Corner markers,"round, centre 2 wide",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+1157,changed code,Corner markers,"round, centre 4 wide",,,45,"simulated photo, 4 pixels per point",no,yes,no,yes,no,yes
+1158,changed code,Corner markers,"round, centre 4 wide",,,45,"simulated photo, 4 pixels per point, blurred",no,no,no,yes,no,no
+1159,changed code,Corner markers,octagon,,,57,"simulated photo, 3 pixels per point",yes,no,yes,yes,yes,yes
+1160,changed code,Corner markers,"hexagon, regular",,,57,"simulated photo, 3 pixels per point",yes,no,no,yes,no,no
+1161,changed code,Corner markers,square turned by 15 degrees,,,57,"simulated photo, 3 pixels per point",no,no,no,yes,no,no
+1162,changed code,Corner markers,"round, gap 1 at 45 degrees",,,57,"simulated photo, 3 pixels per point",yes,no,no,yes,yes,yes
+1163,changed code,Corner markers,ring of 12 dots,,,57,"simulated photo, 3 pixels per point",yes,no,no,yes,no,no
+1164,changed code,Corner markers,"square, light hole 1 in centre",,,57,"simulated photo, 3 pixels per point",no,no,no,no,no,yes
+1165,changed code,Corner markers,"round, centre 2 wide",,,57,"simulated photo, 3 pixels per point",no,no,no,yes,yes,no
+1166,changed code,Corner markers,"round, centre 4 wide",,,57,"simulated photo, 3 pixels per point",no,yes,no,yes,yes,yes
+1167,changed code,Corner markers,octagon,,,45,"simulated photo, 3 pixels per point",yes,no,yes,yes,yes,yes
+1168,changed code,Corner markers,octagon,,,57,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,no
+1169,changed code,Corner markers,"hexagon, regular",,,45,"simulated photo, 3 pixels per point",no,no,no,yes,no,no
+1170,changed code,Corner markers,"hexagon, regular",,,57,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,no
+1171,changed code,Corner markers,square turned by 15 degrees,,,45,"simulated photo, 3 pixels per point",no,yes,no,yes,no,no
+1172,changed code,Corner markers,square turned by 15 degrees,,,57,"simulated photo, 2.5 pixels per point",no,no,no,no,no,no
+1173,changed code,Corner markers,"round, gap 1 at 45 degrees",,,45,"simulated photo, 3 pixels per point",yes,no,no,yes,no,yes
+1174,changed code,Corner markers,"round, gap 1 at 45 degrees",,,57,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,yes
+1175,changed code,Corner markers,ring of 12 dots,,,45,"simulated photo, 3 pixels per point",yes,no,no,yes,no,yes
+1176,changed code,Corner markers,ring of 12 dots,,,57,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,no
+1177,changed code,Corner markers,"square, light hole 1 in centre",,,45,"simulated photo, 3 pixels per point",yes,no,no,no,no,yes
+1178,changed code,Corner markers,"square, light hole 1 in centre",,,57,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,yes
+1179,changed code,Corner markers,"round, centre 2 wide",,,45,"simulated photo, 3 pixels per point",no,no,no,yes,no,no
+1180,changed code,Corner markers,"round, centre 2 wide",,,57,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+1181,changed code,Corner markers,"round, centre 4 wide",,,45,"simulated photo, 3 pixels per point",no,yes,no,yes,no,yes
+1182,changed code,Corner markers,"round, centre 4 wide",,,57,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,no
+1183,changed code,Corner markers,octagon,,,45,"simulated photo, 2.5 pixels per point",yes,no,yes,yes,yes,yes
+1184,changed code,Corner markers,"hexagon, regular",,,45,"simulated photo, 2.5 pixels per point",yes,yes,no,yes,no,no
+1185,changed code,Corner markers,square turned by 15 degrees,,,45,"simulated photo, 2.5 pixels per point",no,yes,no,yes,no,no
+1186,changed code,Corner markers,"round, gap 1 at 45 degrees",,,45,"simulated photo, 2.5 pixels per point",yes,no,no,yes,yes,yes
+1187,changed code,Corner markers,ring of 12 dots,,,45,"simulated photo, 2.5 pixels per point",yes,no,no,yes,no,no
+1188,changed code,Corner markers,"square, light hole 1 in centre",,,45,"simulated photo, 2.5 pixels per point",yes,no,no,no,no,yes
+1189,changed code,Corner markers,"round, centre 2 wide",,,45,"simulated photo, 2.5 pixels per point",no,no,no,yes,yes,no
+1190,changed code,Corner markers,"round, centre 4 wide",,,45,"simulated photo, 2.5 pixels per point",no,no,no,yes,no,yes
+1191,changed code,Corner markers,octagon,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1192,changed code,Corner markers,"hexagon, regular",,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1193,changed code,Corner markers,square turned by 15 degrees,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1194,changed code,Corner markers,"round, gap 1 at 45 degrees",,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1195,changed code,Corner markers,ring of 12 dots,,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1196,changed code,Corner markers,"square, light hole 1 in centre",,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1197,changed code,Corner markers,"round, centre 2 wide",,,57,"simulated photo, 2 pixels per point",no,no,no,no,no,no
+1198,changed code,Corner markers,"round, centre 4 wide",,,57,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1199,changed code,Corner markers,octagon,,,45,"simulated photo, 2 pixels per point",no,no,no,yes,yes,no
+1200,changed code,Corner markers,"hexagon, regular",,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,no,no
+1201,changed code,Corner markers,square turned by 15 degrees,,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1202,changed code,Corner markers,"round, gap 1 at 45 degrees",,,45,"simulated photo, 2 pixels per point",no,no,no,yes,yes,no
+1203,changed code,Corner markers,ring of 12 dots,,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1204,changed code,Corner markers,"square, light hole 1 in centre",,,45,"simulated photo, 2 pixels per point",no,yes,no,yes,yes,no
+1205,changed code,Corner markers,"round, centre 2 wide",,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no
+1206,changed code,Corner markers,"round, centre 4 wide",,,45,"simulated photo, 2 pixels per point",no,no,no,yes,no,no

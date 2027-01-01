@@ -1,0 +1,261 @@
+artwork,version,condition,pixels_wide,photo,zxing_cpp,zxing_java,zxing_js,html5_qrcode,gozxing,rxing,wechat,jsqr,qr_scanner,zbar,paulmillr_qr,opencv,opencv_aruco,quirc,rqrr
+liquid,as in the gallery,clean file,350,,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes,no,no,no,no
+liquid,as in the gallery,clean file,500,,yes,no,yes,yes,no,yes,yes,no,no,yes,yes,yes,yes,no,no
+liquid,as in the gallery,clean file,700,,yes,no,yes,yes,no,yes,yes,no,no,yes,yes,yes,no,no,no
+liquid,as in the gallery,clean file,1000,,yes,no,yes,yes,no,yes,yes,no,no,yes,yes,yes,no,no,no
+liquid,as in the gallery,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes,yes,no,no,no
+liquid,as in the gallery,simulated photo,,1,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,yes,yes,no,no,no
+liquid,as in the gallery,simulated photo,,2,yes,yes,yes,yes,no,yes,yes,yes,yes,yes,yes,no,no,no,no
+liquid,as in the gallery,simulated photo,,3,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes,no,no,no,no
+liquid,as in the gallery,simulated photo,,4,yes,yes,yes,yes,yes,yes,yes,no,yes,yes,yes,yes,no,no,no
+liquid,as in the gallery,simulated photo,,5,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+liquid,as in the gallery,simulated photo,,6,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes,no,no,no,no
+liquid,as in the gallery,simulated photo,,7,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes,no,no,no,no
+liquid,as in the gallery,simulated photo,,8,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes,yes,no,no,no
+ripple,as in the gallery,clean file,350,,yes,yes,no,no,no,yes,no,no,no,yes,no,no,no,no,no
+ripple,as in the gallery,clean file,500,,yes,no,no,no,no,yes,yes,no,yes,yes,no,no,no,no,no
+ripple,as in the gallery,clean file,700,,yes,no,no,no,no,yes,no,no,no,yes,no,no,no,no,no
+ripple,as in the gallery,clean file,1000,,yes,no,no,no,no,yes,yes,no,no,yes,no,no,no,no,no
+ripple,as in the gallery,clean file,1400,,yes,no,no,no,no,yes,no,no,no,yes,no,no,no,no,no
+ripple,as in the gallery,simulated photo,,1,no,no,no,no,no,no,yes,no,no,yes,no,no,no,no,no
+ripple,as in the gallery,simulated photo,,2,no,no,no,no,no,no,yes,no,no,yes,no,no,no,no,no
+ripple,as in the gallery,simulated photo,,3,no,yes,yes,yes,yes,yes,yes,no,no,yes,no,no,no,no,no
+ripple,as in the gallery,simulated photo,,4,no,no,no,no,no,no,yes,no,no,yes,no,no,no,no,no
+ripple,as in the gallery,simulated photo,,5,yes,yes,yes,yes,yes,yes,yes,no,no,yes,no,no,no,no,no
+ripple,as in the gallery,simulated photo,,6,no,no,no,no,no,no,yes,no,no,yes,no,no,no,no,no
+ripple,as in the gallery,simulated photo,,7,yes,no,no,no,no,no,yes,no,no,yes,no,no,no,no,no
+ripple,as in the gallery,simulated photo,,8,yes,yes,no,no,yes,yes,yes,no,no,yes,no,no,no,no,no
+magnet-static,as in the gallery,clean file,350,,yes,no,yes,yes,no,no,yes,yes,yes,no,yes,no,no,no,no
+magnet-static,as in the gallery,clean file,500,,yes,yes,no,no,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+magnet-static,as in the gallery,clean file,700,,yes,no,no,no,no,yes,yes,yes,yes,yes,no,no,no,no,no
+magnet-static,as in the gallery,clean file,1000,,yes,no,no,no,no,yes,yes,yes,yes,yes,yes,no,no,no,no
+magnet-static,as in the gallery,clean file,1400,,yes,no,no,no,no,yes,yes,yes,yes,yes,no,no,no,no,no
+magnet-static,as in the gallery,simulated photo,,1,yes,no,no,no,no,no,yes,no,yes,yes,no,no,no,no,no
+magnet-static,as in the gallery,simulated photo,,2,yes,yes,yes,yes,no,yes,yes,yes,yes,no,yes,no,no,no,no
+magnet-static,as in the gallery,simulated photo,,3,yes,no,no,no,no,no,yes,yes,no,yes,yes,no,no,no,no
+magnet-static,as in the gallery,simulated photo,,4,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+magnet-static,as in the gallery,simulated photo,,5,yes,yes,yes,yes,no,yes,yes,yes,yes,yes,yes,no,no,no,no
+magnet-static,as in the gallery,simulated photo,,6,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+magnet-static,as in the gallery,simulated photo,,7,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+magnet-static,as in the gallery,simulated photo,,8,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+nothing-but-the-bolt,as in the gallery,clean file,350,,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,clean file,700,,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,simulated photo,,1,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,simulated photo,,2,no,no,no,no,no,yes,yes,yes,yes,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,simulated photo,,3,no,no,no,no,no,yes,yes,yes,yes,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,simulated photo,,4,yes,no,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,simulated photo,,5,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,simulated photo,,6,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,simulated photo,,7,yes,yes,no,no,yes,yes,yes,yes,no,no,no,no,no,no,no
+nothing-but-the-bolt,as in the gallery,simulated photo,,8,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no
+night-shift,earlier version,clean file,350,,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+night-shift,earlier version,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+night-shift,earlier version,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+night-shift,earlier version,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+night-shift,earlier version,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+night-shift,earlier version,simulated photo,,1,yes,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+night-shift,earlier version,simulated photo,,2,yes,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+night-shift,earlier version,simulated photo,,3,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+night-shift,earlier version,simulated photo,,4,yes,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+night-shift,earlier version,simulated photo,,5,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+night-shift,earlier version,simulated photo,,6,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+night-shift,earlier version,simulated photo,,7,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+night-shift,earlier version,simulated photo,,8,yes,no,no,no,no,no,yes,no,yes,no,no,no,no,no,no
+circuit,as in the gallery,clean file,350,,yes,yes,yes,yes,yes,yes,yes,no,no,yes,no,no,no,no,no
+circuit,as in the gallery,clean file,500,,yes,yes,yes,yes,yes,yes,yes,no,yes,yes,no,no,no,no,no
+circuit,as in the gallery,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+circuit,as in the gallery,clean file,1000,,yes,yes,no,no,yes,yes,yes,no,yes,yes,no,no,no,no,no
+circuit,as in the gallery,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,no,no,yes,no,no,no,no,no
+circuit,as in the gallery,simulated photo,,1,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+circuit,as in the gallery,simulated photo,,2,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+circuit,as in the gallery,simulated photo,,3,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+circuit,as in the gallery,simulated photo,,4,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+circuit,as in the gallery,simulated photo,,5,yes,yes,yes,yes,yes,yes,yes,no,yes,yes,no,no,no,no,no
+circuit,as in the gallery,simulated photo,,6,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+circuit,as in the gallery,simulated photo,,7,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no,no,no
+circuit,as in the gallery,simulated photo,,8,yes,yes,yes,yes,yes,yes,yes,no,no,yes,no,no,no,no,no
+europe-at-night,as in the gallery,clean file,350,,yes,no,no,no,no,no,yes,no,no,yes,no,no,no,no,no
+europe-at-night,as in the gallery,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+europe-at-night,as in the gallery,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+europe-at-night,as in the gallery,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+europe-at-night,as in the gallery,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+europe-at-night,as in the gallery,simulated photo,,1,no,no,no,no,no,no,yes,no,no,yes,no,no,no,no,no
+europe-at-night,as in the gallery,simulated photo,,2,no,no,no,no,no,no,yes,no,yes,no,no,no,no,no,no
+europe-at-night,as in the gallery,simulated photo,,3,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+europe-at-night,as in the gallery,simulated photo,,4,yes,no,no,no,no,no,yes,no,yes,no,no,no,no,no,no
+europe-at-night,as in the gallery,simulated photo,,5,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+europe-at-night,as in the gallery,simulated photo,,6,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+europe-at-night,as in the gallery,simulated photo,,7,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+europe-at-night,as in the gallery,simulated photo,,8,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,clean file,350,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,clean file,1400,,yes,no,no,no,no,no,yes,yes,yes,no,yes,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,simulated photo,,1,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,simulated photo,,2,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,simulated photo,,3,no,no,no,no,no,no,no,no,no,yes,no,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,simulated photo,,4,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,simulated photo,,5,yes,yes,yes,yes,yes,yes,yes,no,yes,yes,no,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,simulated photo,,6,no,no,no,no,no,no,yes,no,no,yes,no,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,simulated photo,,7,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+magnet-animated,still picture of the animation in the gallery,simulated photo,,8,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no,no
+newspaper,earlier version 1,clean file,350,,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+newspaper,earlier version 1,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+newspaper,earlier version 1,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+newspaper,earlier version 1,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,yes,no
+newspaper,earlier version 1,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,yes,no
+newspaper,earlier version 1,simulated photo,,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+newspaper,earlier version 1,simulated photo,,2,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+newspaper,earlier version 1,simulated photo,,3,no,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+newspaper,earlier version 1,simulated photo,,4,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+newspaper,earlier version 1,simulated photo,,5,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no
+newspaper,earlier version 1,simulated photo,,6,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+newspaper,earlier version 1,simulated photo,,7,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+newspaper,earlier version 1,simulated photo,,8,no,yes,yes,yes,yes,no,no,yes,no,no,no,no,no,no,no
+ocean-dusk,as in the gallery,clean file,350,,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+ocean-dusk,as in the gallery,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+ocean-dusk,as in the gallery,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+ocean-dusk,as in the gallery,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+ocean-dusk,as in the gallery,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+ocean-dusk,as in the gallery,simulated photo,,1,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+ocean-dusk,as in the gallery,simulated photo,,2,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+ocean-dusk,as in the gallery,simulated photo,,3,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+ocean-dusk,as in the gallery,simulated photo,,4,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+ocean-dusk,as in the gallery,simulated photo,,5,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+ocean-dusk,as in the gallery,simulated photo,,6,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+ocean-dusk,as in the gallery,simulated photo,,7,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+ocean-dusk,as in the gallery,simulated photo,,8,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,earlier version,clean file,350,,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+moonlit-pass,earlier version,clean file,500,,yes,no,yes,yes,yes,no,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,earlier version,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,earlier version,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,earlier version,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,earlier version,simulated photo,,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+moonlit-pass,earlier version,simulated photo,,2,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+moonlit-pass,earlier version,simulated photo,,3,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+moonlit-pass,earlier version,simulated photo,,4,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+moonlit-pass,earlier version,simulated photo,,5,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+moonlit-pass,earlier version,simulated photo,,6,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+moonlit-pass,earlier version,simulated photo,,7,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+moonlit-pass,earlier version,simulated photo,,8,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+raked-sand,earlier version 2,clean file,350,,yes,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no
+raked-sand,earlier version 2,clean file,500,,yes,yes,yes,yes,yes,yes,no,yes,yes,no,no,no,no,no,no
+raked-sand,earlier version 2,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+raked-sand,earlier version 2,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+raked-sand,earlier version 2,clean file,1400,,yes,yes,no,no,yes,yes,yes,yes,yes,no,no,no,no,no,no
+raked-sand,earlier version 2,simulated photo,,1,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+raked-sand,earlier version 2,simulated photo,,2,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+raked-sand,earlier version 2,simulated photo,,3,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+raked-sand,earlier version 2,simulated photo,,4,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+raked-sand,earlier version 2,simulated photo,,5,yes,no,no,no,no,yes,no,yes,yes,no,no,no,no,no,no
+raked-sand,earlier version 2,simulated photo,,6,no,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no
+raked-sand,earlier version 2,simulated photo,,7,no,no,no,no,no,yes,no,no,no,no,no,no,no,no,no
+raked-sand,earlier version 2,simulated photo,,8,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+first-snow,as in the gallery,clean file,350,,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no
+first-snow,as in the gallery,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+first-snow,as in the gallery,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+first-snow,as in the gallery,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+first-snow,as in the gallery,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+first-snow,as in the gallery,simulated photo,,1,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no
+first-snow,as in the gallery,simulated photo,,2,yes,no,no,no,no,yes,yes,yes,no,no,no,no,no,no,no
+first-snow,as in the gallery,simulated photo,,3,yes,no,no,no,no,yes,no,no,no,no,no,no,no,no,no
+first-snow,as in the gallery,simulated photo,,4,yes,no,no,no,no,yes,yes,yes,no,no,no,no,no,no,no
+first-snow,as in the gallery,simulated photo,,5,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+first-snow,as in the gallery,simulated photo,,6,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no
+first-snow,as in the gallery,simulated photo,,7,yes,no,no,no,no,yes,yes,no,no,no,no,no,no,no,no
+first-snow,as in the gallery,simulated photo,,8,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+windscreen-wiper,earlier version,clean file,350,,yes,no,no,no,no,no,yes,no,no,yes,no,no,no,no,no
+windscreen-wiper,earlier version,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+windscreen-wiper,earlier version,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+windscreen-wiper,earlier version,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+windscreen-wiper,earlier version,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+windscreen-wiper,earlier version,simulated photo,,1,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+windscreen-wiper,earlier version,simulated photo,,2,yes,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+windscreen-wiper,earlier version,simulated photo,,3,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+windscreen-wiper,earlier version,simulated photo,,4,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+windscreen-wiper,earlier version,simulated photo,,5,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+windscreen-wiper,earlier version,simulated photo,,6,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+windscreen-wiper,earlier version,simulated photo,,7,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+windscreen-wiper,earlier version,simulated photo,,8,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,clean file,350,,yes,no,no,no,no,no,yes,no,no,yes,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,simulated photo,,1,no,no,no,no,no,no,yes,no,yes,no,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,simulated photo,,2,no,no,no,no,no,no,yes,yes,yes,no,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,simulated photo,,3,yes,no,no,no,no,no,yes,no,yes,no,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,simulated photo,,4,yes,no,no,no,no,no,yes,no,yes,no,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,simulated photo,,5,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,simulated photo,,6,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,simulated photo,,7,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+windscreen-wiper,still picture of the animation in the gallery,simulated photo,,8,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no
+newspaper,"same design as in the gallery, other text lines",clean file,350,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+newspaper,"same design as in the gallery, other text lines",clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,yes,no,no
+newspaper,"same design as in the gallery, other text lines",clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes,yes,no
+newspaper,"same design as in the gallery, other text lines",clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes,yes,no
+newspaper,"same design as in the gallery, other text lines",clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,yes,yes,yes,no
+newspaper,"same design as in the gallery, other text lines",simulated photo,,1,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+newspaper,"same design as in the gallery, other text lines",simulated photo,,2,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+newspaper,"same design as in the gallery, other text lines",simulated photo,,3,yes,no,no,no,no,yes,yes,yes,yes,no,no,no,no,no,no
+newspaper,"same design as in the gallery, other text lines",simulated photo,,4,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+newspaper,"same design as in the gallery, other text lines",simulated photo,,5,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+newspaper,"same design as in the gallery, other text lines",simulated photo,,6,no,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+newspaper,"same design as in the gallery, other text lines",simulated photo,,7,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no,no
+newspaper,"same design as in the gallery, other text lines",simulated photo,,8,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,clean file,350,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,simulated photo,,1,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,simulated photo,,2,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,simulated photo,,3,no,yes,yes,yes,yes,yes,yes,no,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,simulated photo,,4,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,simulated photo,,5,no,yes,yes,yes,yes,yes,no,yes,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,simulated photo,,6,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,simulated photo,,7,yes,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+moonlit-pass,as in the gallery,simulated photo,,8,no,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+raked-sand,as in the gallery,clean file,350,,yes,no,no,no,no,no,no,yes,no,no,no,no,no,no,no
+raked-sand,as in the gallery,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+raked-sand,as in the gallery,clean file,700,,yes,yes,yes,yes,yes,yes,no,no,yes,no,no,no,no,no,no
+raked-sand,as in the gallery,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+raked-sand,as in the gallery,clean file,1400,,yes,yes,no,no,yes,yes,no,yes,yes,no,no,no,no,no,no
+raked-sand,as in the gallery,simulated photo,,1,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+raked-sand,as in the gallery,simulated photo,,2,yes,no,no,no,no,yes,yes,yes,no,no,no,no,no,no,no
+raked-sand,as in the gallery,simulated photo,,3,yes,no,no,no,no,no,no,yes,no,no,no,no,no,no,no
+raked-sand,as in the gallery,simulated photo,,4,no,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+raked-sand,as in the gallery,simulated photo,,5,yes,yes,yes,yes,yes,yes,no,yes,yes,no,no,no,no,no,no
+raked-sand,as in the gallery,simulated photo,,6,no,yes,yes,yes,yes,yes,no,yes,yes,no,no,no,no,no,no
+raked-sand,as in the gallery,simulated photo,,7,yes,no,no,no,no,no,no,no,no,no,no,no,no,no,no
+raked-sand,as in the gallery,simulated photo,,8,yes,yes,yes,yes,yes,yes,no,yes,yes,no,no,no,no,no,no
+night-shift,as in the gallery,clean file,350,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+night-shift,as in the gallery,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+night-shift,as in the gallery,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no,no
+night-shift,as in the gallery,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+night-shift,as in the gallery,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+night-shift,as in the gallery,simulated photo,,1,no,no,no,no,no,no,yes,yes,yes,no,no,no,no,no,no
+night-shift,as in the gallery,simulated photo,,2,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+night-shift,as in the gallery,simulated photo,,3,yes,no,no,no,no,no,yes,no,yes,no,no,no,no,no,no
+night-shift,as in the gallery,simulated photo,,4,yes,no,no,no,no,no,yes,yes,yes,no,no,no,no,no,no
+night-shift,as in the gallery,simulated photo,,5,yes,no,no,no,no,yes,yes,no,yes,no,no,no,no,no,no
+night-shift,as in the gallery,simulated photo,,6,yes,no,no,no,no,no,yes,no,no,no,no,no,no,no,no
+night-shift,as in the gallery,simulated photo,,7,yes,no,no,no,no,no,yes,yes,no,no,no,no,no,no,no
+night-shift,as in the gallery,simulated photo,,8,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no,no,no
+sheep,earlier version,clean file,350,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no,no
+sheep,earlier version,clean file,500,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+sheep,earlier version,clean file,700,,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,no,no,no
+sheep,earlier version,clean file,1000,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no,no
+sheep,earlier version,clean file,1400,,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no,no
+sheep,earlier version,simulated photo,,1,no,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+sheep,earlier version,simulated photo,,2,yes,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+sheep,earlier version,simulated photo,,3,yes,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+sheep,earlier version,simulated photo,,4,yes,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+sheep,earlier version,simulated photo,,5,yes,yes,yes,yes,yes,yes,yes,yes,yes,no,yes,no,no,no,no
+sheep,earlier version,simulated photo,,6,yes,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+sheep,earlier version,simulated photo,,7,yes,no,no,no,no,no,no,no,yes,no,no,no,no,no,no
+sheep,earlier version,simulated photo,,8,yes,yes,yes,yes,yes,yes,yes,no,yes,no,yes,no,no,no,no

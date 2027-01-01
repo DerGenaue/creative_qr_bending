@@ -11,3 +11,4 @@ dist/
 node_modules/
 /package.json
 /package-lock.json
+/apple_test/iphone.html

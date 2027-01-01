@@ -30,3 +30,32 @@ care about the dotted lines or the small markers other than the bottom-right one
    identical `data/apple_mac.csv`.
 5. Controls: plain codes read in all clean views, unreadable ones never. The misses of plain codes are all
    in the simulated photos, so results are given relative to the plain code.
+6. `docs/apple.md` has its tables generated from the CSVs (`apple_test/summary.py`), as `data/` does.
+7. Figures: the first version drew the wrong case in two panels (a name matched two parts). Fixed; only
+   the figure was affected.
+8. Built `apple_test/iphone.html` (`python apple_test/page.py`): 26 codes, chosen where the two Mac
+   decoders disagree or the result is surprising. **Not run yet.**
+
+## Conclusions so far (Mac only)
+
+- **Two decoders.** Vision revisions 3 and 4 behave identically; 1, 2 and Core Image almost so.
+- **Dotted lines don't matter.**
+- **Small markers** can be removed or painted over, the bottom-right one too on flat pictures. A marker
+  drawn in the wrong place is worse than none.
+- **All three corner markers are needed**, each with ring and centre. Shape is fairly free.
+- **The newer decoder reads 7 of our 16 artworks in no view at all** (gallery and newspaper example). The older
+  one reads each of the 16 in at least 4 of 13 views. We don't know why yet.
+
+## Open
+
+- Which decoder does the iPhone Camera app behave like? Run `iphone.html`.
+- Why does the newer decoder reject those artworks? Changing one feature at a time on one of them
+  (dot size, grey ground) could tell. Our guess from the plain codes is small dark dots and grey.
+- Curved surfaces, print, logos in the middle.
+
+## Opinion (Claude Sonnet 5.6)
+
+The Mac results are repeatable and good for comparing changes with each other. I would not call them
+"what an iPhone does" before the phone check. The artwork result is the most important one: if the
+Camera app behaves like the newer decoder, several gallery pictures would not scan on an iPhone, and
+that should be said in the main README. I would merge this once the phone results are in.

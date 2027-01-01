@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>QR scanner test</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<style>
+:root {
+  color-scheme: only light;
+  --ink: #101418;
+  --soft: #56606c;
+  --line: #d5dae0;
+  --pale: #f3f5f7;
+  --key: #ffd84a;
+  --free: #0a6b3d;
+  --freebg: #dff3e7;
+  --no: #a3231c;
+  --nobg: #fbe5e2;
+  --lim: #7a4c00;
+  --limbg: #fdeecb;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font:
+    17px/1.5 Manrope,
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+  overflow-x: clip;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-size: 24px;
+  line-height: 1.2;
+}
+h3 {
+  font-size: 17px;
+  margin-top: 26px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--ink);
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  min-height: 46px;
+  padding: 9px 18px;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+button.main {
+  background: var(--ink);
+  color: #fff;
+}
+button.quiet {
+  border-color: var(--line);
+  font-weight: 500;
+}
+:focus-visible {
+  outline: 3px solid #2d6cdf;
+  outline-offset: 2px;
+}
+input[type="text"] {
+  width: 100%;
+  min-height: 46px;
+  padding: 8px 12px;
+  border: 1.5px solid #8a949f;
+  border-radius: 8px;
+  background: #fff;
+}
+label span {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+label small,
+.soft {
+  color: var(--soft);
+}
+small {
+  font-size: 14.5px;
+}
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: clamp(22px, 4vw, 48px) max(20px, 4vw);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+kbd {
+  font: 600 13px/1 inherit;
+  border: 1.5px solid currentColor;
+  border-radius: 5px;
+  padding: 2px 6px;
+  margin-left: 8px;
+  opacity: 0.75;
+}
+/* start */
+#start .cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 72px);
+  margin-top: 30px;
+  align-items: start;
+}
+#start ol {
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: n;
+  display: grid;
+  gap: 16px;
+}
+#start li {
+  counter-increment: n;
+  padding-left: 46px;
+  position: relative;
+}
+#start li::before {
+  content: counter(n);
+  position: absolute;
+  left: 0;
+  top: -1px;
+  width: 31px;
+  height: 31px;
+  border-radius: 50%;
+  background: var(--key);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+form {
+  display: grid;
+  gap: 15px;
+  background: var(--pale);
+  padding: 24px;
+  border-radius: 14px;
+}
+.tick {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+}
+.tick input {
+  width: 22px;
+  height: 22px;
+  margin: 2px 0 0;
+  flex: none;
+}
+.tick span {
+  font-weight: 500;
+  margin: 0;
+}
+.note {
+  background: var(--key);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-top: 22px;
+}
+/* run */
+#run {
+  display: grid;
+  grid-template-columns: auto minmax(300px, 1fr);
+  min-height: 100vh;
+  align-items: start;
+}
+#left {
+  background: #fff;
+  padding: 14px;
+  position: sticky;
+  top: 0;
+}
+#stage {
+  background: #fff;
+  position: relative;
+  display: grid;
+  place-items: center;
+  forced-color-adjust: none;
+}
+#code {
+  position: relative;
+  line-height: 0;
+  background: #fff;
+}
+#code canvas {
+  display: block;
+  image-rendering: pixelated;
+  forced-color-adjust: none;
+}
+#blank {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: #fff;
+  padding: 20px;
+}
+#right {
+  padding: 22px clamp(16px, 3vw, 40px) 40px;
+  border-left: 1px solid var(--line);
+  min-height: 100vh;
+}
+#ask {
+  max-width: 560px;
+}
+#ask h2 {
+  font-size: 21px;
+}
+#id {
+  display: inline-block;
+  background: var(--key);
+  font:
+    700 clamp(27px, 3.6vw, 38px)/1.15 ui-monospace,
+    Menlo,
+    Consolas,
+    monospace;
+  padding: 9px 16px;
+  border-radius: 9px;
+  margin: 9px 0 6px;
+  overflow-wrap: anywhere;
+}
+#id i {
+  font-style: normal;
+  opacity: 0.6;
+  font-weight: 500;
+}
+#bar {
+  height: 7px;
+  background: var(--pale);
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 13px 0 7px;
+}
+#bar b {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--ink);
+}
+#hint {
+  min-height: 52px;
+}
+#hint.now {
+  font-weight: 700;
+}
+.big {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin: 10px 0 12px;
+}
+.big button {
+  min-height: 84px;
+  font-size: 19px;
+  line-height: 1.2;
+  padding: 6px 4px;
+  border-width: 3px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.big kbd {
+  margin: 0;
+}
+.big button.push {
+  background: var(--key);
+}
+#sizes {
+  background: var(--pale);
+  border-radius: 12px;
+  padding: 13px 16px;
+  margin-bottom: 12px;
+}
+#help {
+  background: var(--nobg);
+  border-radius: 12px;
+  padding: 20px 22px;
+  max-width: 560px;
+}
+#help ul {
+  margin: 12px 0;
+  padding-left: 22px;
+}
+#help li {
+  margin: 5px 0;
+}
+#live {
+  margin-top: 26px;
+  max-width: 640px;
+  border-top: 2px solid var(--ink);
+  padding-top: 16px;
+}
+.meter {
+  height: 12px;
+  background: var(--pale);
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 8px 0;
+}
+.meter b {
+  display: block;
+  height: 100%;
+  background: var(--ink);
+  transition: width 0.4s;
+}
+.stop {
+  background: var(--freebg);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 12px 0;
+}
+.item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2px 14px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: center;
+}
+.item.pic {
+  grid-template-columns: 58px minmax(0, 1fr) auto;
+}
+.item.pic svg {
+  width: 58px;
+  height: 58px;
+  grid-row: 1/3;
+  border: 1px solid var(--line);
+}
+.item b {
+  font-weight: 600;
+}
+.item p {
+  grid-column: 1/-1;
+  font-size: 15px;
+  color: var(--soft);
+}
+.item.pic p {
+  grid-column: 2/-1;
+}
+.pill {
+  font-weight: 700;
+  font-size: 15px;
+  padding: 3px 11px;
+  border-radius: 20px;
+  background: var(--pale);
+  color: var(--soft);
+  white-space: nowrap;
+}
+.free {
+  background: var(--freebg);
+  color: var(--free);
+}
+.needed {
+  background: var(--nobg);
+  color: var(--no);
+}
+.limit,
+.partly,
+.unreliable {
+  background: var(--limbg);
+  color: var(--lim);
+}
+#save {
+  font-size: 14.5px;
+  color: var(--soft);
+  margin-top: 18px;
+}
+#save.bad,
+#save2.bad {
+  color: var(--no);
+  font-weight: 700;
+}
+#sum .cols {
+  columns: 2;
+  column-gap: 48px;
+  margin-top: 22px;
+}
+#sum h3 {
+  margin-top: 0;
+  break-after: avoid;
+}
+#sum section {
+  padding-bottom: 26px;
+}
+#sum h3,
+#sum h3 + * {
+  break-after: avoid;
+}
+#sum .item {
+  break-inside: avoid;
+}
+details {
+  padding: 9px 0;
+}
+summary {
+  cursor: pointer;
+  color: var(--soft);
+  font-weight: 600;
+  min-height: 32px;
+}
+textarea {
+  width: 100%;
+  height: 170px;
+  font:
+    13px/1.4 ui-monospace,
+    Menlo,
+    Consolas,
+    monospace;
+  margin-top: 12px;
+}
+.facts {
+  display: grid;
+  gap: 9px;
+  margin: 20px 0;
+  padding-left: 20px;
+}
+@media (max-width: 860px) {
+  #start .cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #sum .cols {
+    columns: 1;
+  }
+  #run {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #left {
+    position: static;
+    padding: 6px 0;
+  }
+  #right {
+    border: 0;
+    padding: 4px 16px 40px;
+    min-height: 0;
+  }
+  #ask,
+  #live,
+  #help {
+    max-width: none;
+  }
+}
+@media (max-width: 860px) and (min-width: 561px) {
+  #ask {
+    margin: 0 auto;
+    max-width: 560px;
+  }
+}
+@media (max-width: 560px) {
+  kbd,
+  .keys {
+    display: none;
+  }
+  .big button {
+    min-height: 70px;
+    font-size: 17px;
+  }
+  #ask h2 {
+    font-size: 18px;
+  }
+  #id {
+    margin: 4px 0;
+    padding: 6px 12px;
+  }
+  #bar {
+    margin: 8px 0 4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+.compare {
+  overflow-x: auto;
+  margin-top: 14px;
+}
+.compare table {
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.compare th,
+.compare td {
+  text-align: left;
+  padding: 8px 14px 8px 10px;
+  border-bottom: 1px solid #d9dce1;
+  vertical-align: top;
+}
+.compare thead th {
+  min-width: 120px;
+  border-bottom: 2px solid #111;
+}
+.compare tbody th {
+  font-weight: 600;
+  min-width: 190px;
+  max-width: 280px;
+}
+.compare .free {
+  color: var(--yes, #0a6b3a);
+  font-weight: 600;
+}
+.compare .needed {
+  color: var(--no);
+  font-weight: 600;
+}
+.compare .open {
+  color: #5b6270;
+}
+#all-raw {
+  width: 100%;
+  height: 180px;
+  margin-top: 10px;
+}
+#past {
+  margin-top: 34px;
+}
+</style>
+</head>
+<body>
+
+<main id="start" class="page">
+  <h1>What can your QR scanner read?</h1>
+  <p style="max-width:62ch;margin-top:14px">This page shows one test code after another. Some look odd on purpose. You point a phone at this screen and say whether it reads them. From that, the page works out how the scanner behaves.</p>
+  <div id="resume" class="note" hidden></div>
+  <div class="cols">
+    <div>
+      <h2>How it goes</h2>
+      <ol>
+        <li>Keep this page open here. Take the <b>other phone</b>, the one you want to test, and open its camera or scanner app.</li>
+        <li>Point it at the code. If it reads the code, a link such as <b>k47.example.com</b> appears. <b>Do not open the link.</b> It leads nowhere.</li>
+        <li>Press <b>Reads at once</b>, <b>Takes a while</b> or <b>Does not read</b> here. The next code comes by itself.</li>
+        <li>Some apps zoom in by themselves. That is fine.</li>
+        <li>Want to test several apps? Do one after the other. At the end you see them side by side.</li>
+      </ol>
+      <p style="margin-top:22px">Many codes will not be read. That is normal, and just as useful.</p>
+      <p style="margin-top:12px">About five minutes answer most of the main questions. With ten you get many details as well. You can stop whenever you like.</p>
+      <p class="soft" style="margin-top:12px">Turn the brightness of this screen up, and switch off any night or reading mode.</p>
+    </div>
+    <form id="form">
+      <h2>The phone you are testing</h2>
+      <label><span>Phone model</span><input type="text" id="f-model" autocomplete="off" maxlength="80" placeholder="e.g. iPhone 15"></label>
+      <label><span>System version <small>(if you know it)</small></span><input type="text" id="f-os" autocomplete="off" maxlength="60" placeholder="e.g. iOS 18.2"></label>
+      <label><span>App used for scanning</span><input type="text" id="f-app" autocomplete="off" maxlength="60" placeholder="e.g. iPhone camera app" list="apps"><datalist id="apps"><option>iPhone camera app</option><option>iPhone Control Centre scanner</option><option>Samsung camera app</option><option>Pixel camera app</option><option>Sony camera app</option><option>Android quick settings scanner</option><option>QR Scanner (PFA)</option><option>Binary Eye</option><option>Google Lens</option><option>WhatsApp</option><option>Instagram</option><option>WeChat</option></datalist></label>
+      <label><span>Note <small>(optional, no names please)</small></span><input type="text" id="f-note" autocomplete="off" maxlength="200" placeholder="e.g. cracked lens, dark room"></label>
+      <label class="tick"><input type="checkbox" id="f-wait"><span>Wait for my click before each new code. Tick this if the app closes its camera after a scan. Not sure? Leave it empty.</span></label>
+      <label><span>Suggest "Does not read" after</span><select id="f-limit" style="min-height:46px;padding:0 10px;border-radius:8px;background:#fff"><option value="5">5 seconds</option><option value="8" selected>8 seconds</option><option value="12">12 seconds</option><option value="20">20 seconds</option></select></label>
+      <button class="main" type="submit" style="min-height:58px;font-size:20px">Start the test</button>
+      <p id="formmsg" style="color:var(--no);font-weight:700" role="status" hidden></p>
+    </form>
+  </div>
+  <div id="past"></div>
+  <p id="save0" class="soft" style="margin-top:26px"></p>
+</main>
+
+<main id="run" hidden>
+  <div id="left"><div id="stage"><div id="code" role="img" aria-label="Test code"></div><div id="blank"><div id="blanktext"></div></div></div></div>
+  <div id="right">
+    <div id="ask">
+      <h2 id="q">Does the phone show this link?</h2>
+      <div id="id" aria-live="polite"></div>
+      <div id="bar"><b></b></div>
+      <p id="hint" role="status"></p>
+      <div class="big"><button id="b-no">Does not read<kbd>N</kbd></button><button id="b-slow">Takes a while<kbd>W</kbd></button><button id="b-yes">Reads at once<kbd>R</kbd></button></div>
+      <div id="sizes" hidden><p><b>First a plain code, to check the set-up.</b> Hold the phone 20 to 40 cm away, with the whole code in view. If you like, change the size now. After this it stays the same.</p><div class="row" style="margin-top:9px"><button id="smaller" type="button">Smaller</button><button id="larger" type="button">Larger</button></div></div>
+      <div class="row"><button id="b-unsure" class="quiet">Not sure<kbd>S</kbd></button><button id="b-undo" class="quiet">Undo<kbd>U</kbd></button><button id="b-stop" class="quiet">Stop and see results</button></div>
+    </div>
+    <div id="help" hidden></div>
+    <div id="live"></div>
+    <p id="save" role="status"></p>
+  </div>
+</main>
+
+<main id="sum" class="page" hidden></main>
+
+<script src="codes.js"></script>
+<script src="priors.js"></script>
+<script src="engine.js"></script>
+<script src="csv.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

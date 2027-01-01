@@ -1,0 +1,55 @@
+# How far can a QR code be bent until Apple's detector gives up? See apple_test/limits.py.
+# The main findings are in the run's annotations, everything else in its artifacts.
+# Stops by itself after all questions, or after 20 minutes. Every job does the main questions first, so each one is useful alone.
+name: Apple limits
+on:
+  push:
+    branches: [apple_limits]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  limits:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # extra: the extra question this job starts with, see apple_test/lab.py
+          - {job: macos-26-a, mac: macos-26, seed: 1, extra: 9}
+          - {job: macos-15, mac: macos-15, seed: 2, extra: 13}
+          - {job: macos-26-b, mac: macos-26, seed: 3, extra: 11}
+    name: ${{ matrix.job }}
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 30
+    steps:
+      - run: echo "JOB_START=$(date +%s)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Build the helper three ways and install, all at once
+        timeout-minutes: 4
+        run: |
+          mkdir -p builds results
+          (swiftc -O -swift-version 5 -D RICH apple_test/detector.swift -o builds/rich > results/build_rich.txt 2>&1 || true) &
+          (swiftc -O -swift-version 5 -D RICH apple_test/detector_trial.swift -o builds/trial > results/build_trial.txt 2>&1 || true) &
+          (swiftc -O -swift-version 5 apple_test/detector.swift -o builds/basic > results/build_basic.txt 2>&1 || true) &
+          packages="numpy==2.6.0 pillow==13.0.0 opencv-python-headless==5.1.0.95 zxing-cpp==3.2.3"
+          pip install --only-binary :all: $packages || pip install --only-binary :all: $packages
+          wait
+      - name: Experiments
+        timeout-minutes: 20
+        run: |
+          python apple_test/limits.py results --start "$JOB_START" --end 1120 \
+            --seed ${{ matrix.seed }} --first-extra ${{ matrix.extra }} --mac ${{ matrix.job }} 2>&1 | tee results/output.txt
+      - name: Report
+        if: always()
+        timeout-minutes: 1
+        run: python apple_test/report.py results
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: apple-limits-${{ matrix.job }}
+          path: results

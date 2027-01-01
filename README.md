@@ -2,12 +2,24 @@
 
 Inspired by [this talk by Lyra Rebane at the 40C3](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this), I embarked on a little late-night vibe coding adventure with Claude to see how far I could push QR codes creatively. All of the codes here link to the website of an electric truck-charging startup I'm working at, so that is a theme you will see throughout all images here; but I felt like there were such cool ideas and the workflow developed is worth sharing.
 
-<!-- Demo image -->
+<p align="center">
+  <img src="gallery/depotcharge_qr_they_didnt_hear_it_coming_sheep.png" width="600" alt="Seen from above at night: an electric truck lights up a flock of sheep on the road. The whole picture is a QR code."><br>
+  <em>&quot;They didn't hear it coming&quot;<br>An electric truck pushes through a flock of sheep at night</em>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" valign="top"><img src="docs/images/sheep-dots.png" width="400" alt="The same picture with a light or dark dot in the middle of every point, and red dots where the picture differs from the code"><br><em>What the scanner looks at<br>(red: sacrificed)</em></td>
+    <td align="center" valign="top"><img src="docs/images/sheep-code.png" width="400" alt="The same code as a classic black and white QR code"><br><em>The standard QR code underneath<br>Note how close it is to the final image</em></td>
+  </tr>
+</table>
+
+### [At the bottom, you can find the gallery of many examples](#the-gallery)
 
 ## Why does this work
 
 QR Codes are more flexible than people realize.
-- **Most of these QR codes is filler.** The data, usually a web address, is short, and scanners never check the rest. By intentionally selecting a QR-size that is larger than necessary, and the smallest error correction level, we have a lot of filler. We can then choose the filler until the code looks like the picture we want to draw. And by clever tricks, we can also partly choose the content of the error-correction area.
+- **Large parts of these QR codes are filler.** The data, usually a web address, is short, and scanners never check the rest. By intentionally selecting a QR-size that is larger than necessary, and the smallest error correction level, we have a lot of filler. We can then choose the filler until the code looks like the picture we want to draw. And by clever tricks, we can also partly choose the content of the error-correction area.
 - **Scanners read only the middle of each point.** Whatever is drawn around it is free, so points can become sheep, waves or lines of text.
 - **Only light and dark count.** Colours are free to choose as long as the contrast still works.
 - **Much of the standard can be ignored.** E.g. the shape of the corner-elements is surprisingly flexible. Almost no reader actually checks the alternating checkerboard lines on the left and the top, so they are free to change. Even the extra alignment markers on larger codes barely matter, except for the bottom-right one.

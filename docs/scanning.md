@@ -8,6 +8,8 @@ What a scanner really needs from a QR code, how we use the freedom that leaves, 
 
 What you put into a QR code is usually short, for example a web address. A large code holds far more than that, and the rest is filler that scanners never check. So the filler can be anything, and we choose it so that the points form our picture. Your data stays exactly the same.
 
+The standard prescribes a fixed pattern for the filler, but scanners stop reading at the end mark, and none we tested checks what follows.
+
 The idea comes from Russ Cox's [QArt codes](https://research.swtch.com/qart).
 
 The points aren't independent, because the error correction is calculated from the content. But this calculation only uses XOR, so "I want this point dark" becomes a linear equation over 0 and 1. The solver takes your wishes, most important first, and fulfils as many as possible.

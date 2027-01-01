@@ -12,7 +12,7 @@ import cv2
 import numpy as np
 
 from creative_qr_bending import solve
-from creative_qr_bending.picture import load_picture
+from creative_qr_bending.picture import load_picture, save_picture
 
 POINT = 20  # pixels per point
 BORDER = 4  # light border in points
@@ -60,7 +60,8 @@ def main():
     parser.add_argument("picture")
     parser.add_argument("url")
     parser.add_argument("output")
-    parser.add_argument("--version", type=int, default=10, help="1 to 40, size of the grid")
+    parser.add_argument("--version", type=int, default=10, choices=range(1, 41),
+                        metavar="N", help="1 to 40, size of the grid")
     parser.add_argument("--level", choices="LMQH", default="L",
                         help="error correction; L leaves the most freedom for the picture")
     options = parser.parse_args()
@@ -69,8 +70,8 @@ def main():
     try:
         solution = solve(options.url, target, weight, options.level)
     except ValueError as problem:
-        raise SystemExit(f"{problem}; try a higher --version")
-    cv2.imwrite(options.output, draw(dark, solution))
+        raise SystemExit(str(problem))
+    save_picture(options.output, draw(dark, solution))
     free = (solution.layout.kind == "").sum()
     print(f"{options.output}: {free - solution.missed.sum()} of {free} points follow the picture")
 

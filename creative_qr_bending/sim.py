@@ -10,6 +10,8 @@ import cv2
 import numpy as np
 import zxingcpp
 
+from .zxing import one_line
+
 SCREEN_WIDTH = {"large": 698, "small": 345}  # width of the picture in monitor pixels
 
 # how the camera turns light into grey tones
@@ -268,7 +270,8 @@ def read_frame(app, grey, reader, number):
         return [b.text for b in found[:1]]
     if app is APPS["f"]:  # reads all barcode formats, and alternately normal and inverted
         return [text for _, text in reader.read(grey, inverted=True)]
-    return [text for kind, text in reader.read(grey) if kind == "QR_CODE"]
+    # the one camera app that we tested on a phone reads inverted codes too
+    return [text for kind, text in reader.read(grey, inverted=True) if kind == "QR_CODE"]
 
 
 def scan(scene, reader, url, limit=15):
@@ -278,7 +281,7 @@ def scan(scene, reader, url, limit=15):
     for i in range(limit * scene.app.looks):
         seconds = (i + 0.5) / scene.app.looks
         for text in read_frame(scene.app, scene.frame(seconds), reader, i):
-            if text == url:
+            if one_line(text) == one_line(url):
                 return seconds + FIRST_LOOK_DELAY, wrong
             wrong.append(text)
     return None, wrong

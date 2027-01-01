@@ -5,6 +5,7 @@ codes that a person scanned there (see data/phone_live_artworks.csv).
 - Codes at normal size: fast / unreliable / fails is usually right. In the first test round
   the share of successful tries was within a third of the real one for 93% of the codes, in a
   second round that was not used for tuning for 81%.
+- Inverted codes (light on dark): the real apps read them, but the simulation was never compared.
 - Small codes: unreliable, in both directions. Try them on a real phone.
 - Camera app: closed source. Plain ZXing stands in for it, an approximation only (87% and 50%).
 - Binary Eye: simulated with the current zxing-cpp and the app's settings. There was no
@@ -26,8 +27,8 @@ import cv2
 import numpy as np
 
 from . import zxing
-from .check import WEAK, draw_map, read_code
-from .picture import load_frames
+from .check import WEAK, draw_map, find_code
+from .picture import load_frames, on_square, save_picture
 from .sim import APPS, PHONES, Scene, scan
 
 
@@ -46,7 +47,7 @@ def _tries(job):
 
 def _single_frames(job):
     """Single camera pictures as QR Scanner sees them: share read, stages, misread maps."""
-    picture, size, code, count, texture, lens = job
+    picture, size, code, inverted, count, texture, lens = job
     reads, estimates, maps = 0, [], []
     stages = {"corners": 0, "gridsize": 0, "grid": 0}
     with _reader() as reader:
@@ -55,7 +56,8 @@ def _single_frames(job):
             if i % 2 == 0:
                 scene.start()
             grey = scene.frame(1 + 2.5 * (i % 2))
-            good = ("QR_CODE", code.text) in reader.read(grey)
+            grey = 255 - grey if inverted else grey
+            good = ("QR_CODE", zxing.one_line(code.text)) in reader.read(grey)
             stage, estimate, grid = reader.detect(grey)
             if stage == "grid" and grid.shape != code.matrix.shape:
                 stage = "gridsize"
@@ -106,8 +108,8 @@ def _print_reasons(size, picture, code, frames, on_paper, out, name):
         out.mkdir(parents=True, exist_ok=True)
         path = out / f"{name}_{size}_why.png"
         weakness = np.mean(maps, axis=0)
-        cv2.imwrite(str(path), draw_map(picture, code, weakness, per_block,
-                                        f"Misread in {WEAK:.0%} or more of the pictures"))
+        save_picture(path, draw_map(picture, code, weakness, per_block,
+                                     f"Misread in {WEAK:.0%} or more of the pictures"))
         print(f"         map: {path}")
     # the simulated estimate runs high, so only a clearly low one is worth a warning
     if estimate and estimate < code.layout.size - 0.3:
@@ -122,7 +124,7 @@ def _worst_frame(frames, code_of, size, pool, lens):
     if zxing.missing():
         print("  animation: only the first frame is tested, choosing the worst one needs ZXing")
         return 0
-    jobs = [(f, size, c, 6, True, lens) for f, c in zip(frames, code_of)]
+    jobs = [(f, size, *c, 6, True, lens) for f, c in zip(frames, code_of)]
     shares = [r[0] for r in pool.map(_single_frames, jobs)]
     print("  sampled frames read: " + " ".join(f"{s:.0%}" for s in shares) + ", testing the worst")
     return int(np.argmin(shares))
@@ -132,8 +134,9 @@ def test(path, options, pool):
     """Test one file, print the results, return whether every tested app reads it."""
     print(f"\n{Path(path).name}")
     sizes = ["large", "small"] if options.size == "both" else [options.size]
-    frames = load_frames(path, 3 if options.quick else 6)
-    codes = [read_code(f) for f in frames]
+    frames = [on_square(f) for f in load_frames(path, 3 if options.quick else 6)]
+    found = [find_code(f) for f in frames]
+    codes = [code for code, _ in found]
     if None in codes:
         print("  FAIL  doesn't read even as a clean picture")
         return False
@@ -141,9 +144,9 @@ def test(path, options, pool):
     if any(c.text != url for c in codes):
         print(f"  FAIL  wrong address: {next(c.text for c in codes if c.text != url)}")
         return False
-    print(f"  {url}")
-    worst = _worst_frame(frames, codes, sizes[-1], pool, options.lens)
-    picture, code = frames[worst], codes[worst]
+    print(f"  {url}" + "  (inverted)" * any(inverted for _, inverted in found))
+    worst = _worst_frame(frames, found, sizes[-1], pool, options.lens)
+    picture, (code, inverted) = frames[worst], found[worst]
     jobs = [(picture, size, app, url, 5 if options.quick else 12, options.lens)
             for size in sizes for app in options.app]
     good = [_print_tries(job[1], job[2], result) for job, result in zip(jobs, pool.map(_tries, jobs))]
@@ -151,7 +154,7 @@ def test(path, options, pool):
         count = 14 if options.quick else 36
         for size in sizes:
             normal, paper = pool.map(_single_frames, [
-                (picture, size, code, count, texture, options.lens) for texture in (True, False)])
+                (picture, size, code, inverted, count, texture, options.lens) for texture in (True, False)])
             _print_reasons(size, picture, code, normal, paper[0], options.out, Path(path).stem)
     print("  PASS" if all(good) else "  FAIL")
     return all(good)

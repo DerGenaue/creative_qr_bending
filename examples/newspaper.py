@@ -18,7 +18,7 @@ import numpy as np
 from newspaper_picture import INK, PAPER, WIDTH, path, picture
 from creative_qr_bending import Layout
 from creative_qr_bending.check import Code, WEAK, look
-from creative_qr_bending.picture import svg_to_picture
+from creative_qr_bending.picture import save_picture, svg_to_picture
 from creative_qr_bending.solve import Solver
 
 ASSETS = Path(__file__).parent / "assets"
@@ -303,7 +303,7 @@ def main():
     options = parser.parse_args()
     svg = build(options.url, options.rounds)
     if options.output.endswith(".png"):
-        cv2.imwrite(options.output, svg_to_picture(svg, 2200))
+        save_picture(options.output, svg_to_picture(svg, 2200))
     else:
         with open(options.output, "w", encoding="utf-8") as file:
             file.write(svg)

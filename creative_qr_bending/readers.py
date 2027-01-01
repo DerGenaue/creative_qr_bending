@@ -29,6 +29,8 @@ from pathlib import Path
 import cv2
 import numpy as np
 
+from .picture import load_frames
+
 HERE = Path(__file__).resolve().parent
 JS = ("jsqr", "zxing-js", "html5-qrcode", "qr-scanner", "zbar-wasm", "paulmillr-qr")
 PACKAGE = {"jsqr": "jsqr", "zxing-js": "@zxing/library", "html5-qrcode": "html5-qrcode",
@@ -185,18 +187,6 @@ class Readers:
             self._node.process.wait()
 
 
-def load(path):
-    picture = cv2.imread(str(path), cv2.IMREAD_UNCHANGED)
-    if picture is None:
-        raise SystemExit(f"cannot open {path}")
-    if picture.ndim == 2:
-        return cv2.cvtColor(picture, cv2.COLOR_GRAY2BGR)
-    if picture.shape[2] == 4:
-        share = picture[..., 3:] / 255
-        picture = (picture[..., :3] * share + 255 * (1 - share)).astype(np.uint8)
-    return picture
-
-
 def at_size(picture, width, border=40):
     """The picture as a clean file of this width, with a white border."""
     height = round(picture.shape[0] * width / picture.shape[1])
@@ -207,11 +197,11 @@ def at_size(picture, width, border=40):
 def main():
     parser = argparse.ArgumentParser(prog="python -m creative_qr_bending.readers", description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("picture")
+    parser.add_argument("picture", help="picture, SVG, or the first frame of a GIF or video")
     parser.add_argument("--all", action="store_true", help="also the readers outside the standard set")
     parser.add_argument("--js", help="folder that holds node_modules")
     options = parser.parse_args()
-    picture = load(options.picture)
+    picture = load_frames(options.picture, 1)[0]  # of an animation, the first frame
     with Readers(NAMES if options.all else STANDARD, options.js) as readers:
         answers = {size: readers.read(at_size(picture, size)) for size in SIZES}
         for name in readers.ready:

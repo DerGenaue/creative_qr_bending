@@ -8,3 +8,6 @@ dist/
 *.jar
 *.class
 /phone_maps/
+node_modules/
+/package.json
+/package-lock.json

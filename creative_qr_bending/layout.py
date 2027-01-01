@@ -209,7 +209,7 @@ def message_bits(url, version):
     data = url.encode("ascii")
     length_bits = 8 if version < 10 else 16
     if len(data) >= 1 << length_bits:
-        raise ValueError("the address is too long for this version")
+        raise ValueError("the address is too long for this version, try a higher one")
     text = f"0100{len(data):0{length_bits}b}" + "".join(f"{byte:08b}" for byte in data) + "0000"
     return np.array([bit == "1" for bit in text])
 

@@ -5,10 +5,12 @@ helper. A Java development kit (javac, version 11 or later) must be installed.
 """
 import hashlib
 import os
+import re
 import shutil
 import struct
 import subprocess
 import sys
+import tempfile
 import urllib.request
 from pathlib import Path
 
@@ -33,11 +35,20 @@ def _classes():
     return _folder() / ("classes-" + hashlib.sha256(SOURCE.read_bytes()).hexdigest()[:12])
 
 
+def _jar_is_good():
+    return _jar().exists() and hashlib.sha256(_jar().read_bytes()).hexdigest() == SHA256
+
+
+def one_line(text):
+    """The text as our helper answers it: every line break or tab is a space."""
+    return re.sub(r"\s", " ", text, flags=re.ASCII)
+
+
 def missing():
     """What keeps the ZXing checks from running, or None if everything is in place."""
     if not shutil.which("java"):
         return "Java is not installed"
-    if not _jar().exists() or not _classes().exists():
+    if not _jar_is_good() or not _classes().exists():
         return "ZXing is not set up (run: python -m creative_qr_bending.zxing)"
     return None
 
@@ -47,7 +58,7 @@ def setup():
     if not shutil.which("java") or not shutil.which("javac"):
         raise SystemExit("A Java development kit is needed (java and javac)")
     _folder().mkdir(parents=True, exist_ok=True)
-    if not _jar().exists():
+    if not _jar_is_good():  # missing or broken
         try:
             with urllib.request.urlopen(URL, timeout=60) as answer:
                 data = answer.read()
@@ -57,8 +68,11 @@ def setup():
         if hashlib.sha256(data).hexdigest() != SHA256:
             raise SystemExit("the downloaded file has the wrong checksum, nothing was installed")
         _jar().write_bytes(data)
-    subprocess.run(["javac", "--release", "11", "-cp", str(_jar()), "-d", str(_classes()),
-                    str(SOURCE)], check=True)
+    with tempfile.TemporaryDirectory(dir=_folder()) as new:  # so that a failure leaves nothing behind
+        subprocess.run(["javac", "--release", "11", "-cp", str(_jar()), "-d", f"{new}/classes",
+                        str(SOURCE)], check=True)
+        shutil.rmtree(_classes(), ignore_errors=True)
+        os.replace(f"{new}/classes", _classes())
 
 
 class Reader:

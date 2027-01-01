@@ -5,7 +5,10 @@ import numpy as np
 
 def svg_to_picture(svg, width):
     """Render SVG text on white."""
-    import cairosvg
+    try:
+        import cairosvg
+    except OSError:
+        raise SystemExit("SVG files need the Cairo library, see https://www.cairographics.org")
     data = cairosvg.svg2png(bytestring=svg.encode(), output_width=width, background_color="white")
     return cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR)
 
@@ -27,6 +30,25 @@ def load_picture(path):
         opacity = picture[..., 3:] / 255
         picture = (picture[..., :3] * opacity + 255 * (1 - opacity)).astype(np.uint8)
     return picture
+
+
+def save_picture(path, picture):
+    """Write a picture file, and stop with a clear message if that doesn't work."""
+    try:
+        saved = cv2.imwrite(str(path), picture)
+    except cv2.error:
+        raise SystemExit(f"cannot save {path}: the name must end in .png, .jpg or similar")
+    if not saved:
+        raise SystemExit(f"cannot save {path}: does the folder exist?")
+
+
+def on_square(picture):
+    """The whole picture in the middle of a white square."""
+    height, width = picture.shape[:2]
+    side = max(height, width)
+    top, left = (side - height) // 2, (side - width) // 2
+    return cv2.copyMakeBorder(picture, top, side - height - top, left, side - width - left,
+                              cv2.BORDER_CONSTANT, value=(255, 255, 255))
 
 
 def load_frames(path, count):

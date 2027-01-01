@@ -5,7 +5,6 @@ preset asks for, and its readers have to read them. The camera itself comes from
 readers from readers.py and zxing.py. The few rules about the drawing are checked in the clean
 picture.
 """
-import re
 from collections import Counter
 from contextlib import nullcontext
 from dataclasses import dataclass, field, replace
@@ -218,8 +217,7 @@ class Panel:
         answers = self.others.read(cv2.cvtColor(grey, cv2.COLOR_GRAY2BGR), packages.values())
         found = {name: answers[package] == text for name, package in packages.items()}
         if "ZXing" in names:
-            line = re.sub(r"\s", " ", text)  # the helper answers in one line
-            found["ZXing"] = ("QR_CODE", line) in self.java.read(grey, inverted=True)
+            found["ZXing"] = ("QR_CODE", zxing.one_line(text)) in self.java.read(grey, inverted=True)
         return found
 
 
@@ -424,8 +422,7 @@ def report(drawing, presets, asked=None):
     with Panel() as panel:
         verdicts = [judge(drawing, facts, preset, panel) for preset in presets]
         good = [v for v in verdicts if v.passed]
-        print("  level: " + (f"{good[0].preset.name} ({good[0].preset.subtitle})" if good else
-                             "none, it doesn't even pass the loosest preset"))
+        print("  level: " + _level(verdicts))
         for verdict in verdicts:
             preset, result = verdict.preset, {True: "yes", False: "no", None: "unknown"}
             title = f"{preset.name} ({preset.subtitle})"
@@ -434,10 +431,6 @@ def report(drawing, presets, asked=None):
             print(f"    {title:33} {result[verdict.passed]:8} camera pictures read: {counts or '-'}")
             for name, reason in verdict.missing.items():
                 print(f"      SKIPPED {name}: {reason}")
-        for verdict in verdicts:
-            if verdict.passed is None:
-                print(f"    {verdict.preset.name} stays unknown: a skipped reader never counts as "
-                      "passed")
         print(f"  reads up to {facts['reading offset']:.2f} points beside the middle of each point "
               "(real readers are often off by about 0.1)")
         _print_limits(drawing, presets[-1], panel)
@@ -450,6 +443,21 @@ def report(drawing, presets, asked=None):
             if verdict.passed is False:
                 _print_missing(drawing, verdict, panel)
     return next((v for v in verdicts if v.preset.name == asked), None)
+
+
+def _level(verdicts):
+    """The level in one line. Presets that a missing reader leaves open are named, because the code
+    may be better than what could be tested."""
+    passed = next((i for i, v in enumerate(verdicts) if v.passed), len(verdicts))
+    best = verdicts[passed].preset if passed < len(verdicts) else None
+    unknown = [v for v in verdicts[:passed] if v.passed is None]
+    if not unknown:
+        return f"{best.name} ({best.subtitle})" if best else \
+            "none, it doesn't even pass the loosest preset"
+    names = " and ".join(v.preset.name for v in unknown)
+    readers = ", ".join(dict.fromkeys(name for v in unknown for name in v.missing))
+    return (f"at least {best.name} ({best.subtitle}). " if best else "unknown. ") + \
+        f"Not tested for {names}, missing: {readers}"
 
 
 def _print_limits(drawing, preset, panel):

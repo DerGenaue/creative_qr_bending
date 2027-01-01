@@ -72,7 +72,8 @@ class Solver:
     def __init__(self, url, layout):
         message = message_bits(url, layout.version)
         if len(message) > layout.data_bits:
-            raise ValueError(f"the address doesn't fit into version {layout.version}-{layout.level}")
+            raise ValueError(f"the address doesn't fit into version {layout.version}-{layout.level}, "
+                             "try a higher version")
         self.layout = layout
         self.free_bits = layout.data_bits - len(message)
         self._blocks = list(_free_directions(layout, message))

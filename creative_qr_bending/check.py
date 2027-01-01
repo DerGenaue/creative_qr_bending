@@ -22,7 +22,7 @@ import zxingcpp
 
 from . import zxing
 from .layout import Layout
-from .picture import load_picture
+from .picture import load_picture, save_picture
 from .presets import DEFAULT, PRESETS, with_rules
 from .reedsolomon import TooManyErrors, repair
 
@@ -121,6 +121,15 @@ def read_code(picture):
     return None
 
 
+def find_code(picture):
+    """(code, inverted): like `read_code`, but also tries light on dark."""
+    code = read_code(picture)
+    if code:
+        return code, False
+    code = read_code(255 - picture)
+    return code, code is not None
+
+
 def look(picture, code):
     """(points misread in the clean picture, share of small and soft looks that misread each)."""
     clean = sample(_grey(picture, 1400), code) != code.matrix
@@ -135,12 +144,13 @@ def look(picture, code):
 def draw_map(picture, code, weakness, per_block, title):
     """The picture with its weak points: one colour per block, lines join points of one byte."""
     side, layout = 1400, code.layout
-    canvas = cv2.resize(picture, (side, side), interpolation=cv2.INTER_AREA)
+    height = round(side * picture.shape[0] / picture.shape[1])
+    canvas = cv2.resize(picture, (side, height), interpolation=cv2.INTER_AREA)
     grey = cv2.cvtColor(cv2.cvtColor(canvas, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR)
     canvas = (0.35 * canvas + 0.2 * grey).astype(np.uint8)
     weak = np.argwhere(weakness >= WEAK)
-    places = code.to_picture(weak[:, ::-1] + 0.5, side, side) if len(weak) else []
-    radius = 0.8 * side / layout.size
+    places = code.to_picture(weak[:, ::-1] + 0.5, side, height) if len(weak) else []
+    radius = 0.8 * side * np.linalg.norm(code.corners[1] - code.corners[0]) / layout.size
     limit, groups = layout.repairable, {}
     for (row, column), place in zip(weak, places):
         bit = layout.bit[row, column]
@@ -185,7 +195,7 @@ def print_zxing_sizes(picture, code):
                                       40, 40, 40, 40, cv2.BORDER_CONSTANT, value=255)
             stage, estimate, grid = reader.detect(grey)
             texts = [text for _, text in reader.read(grey)]
-            if code.text in texts:
+            if zxing.one_line(code.text) in texts:
                 result = "reads"
             elif stage == "grid" and grid.shape == code.matrix.shape:
                 wrong = min((grid != code.matrix, grid.T != code.matrix), key=np.sum)
@@ -224,9 +234,7 @@ def main(arguments=None):
         parser.error(str(problem))
 
     picture = load_picture(options.picture)
-    code, inverted = read_code(picture), False
-    if code is None:  # light on dark?
-        code, inverted = read_code(255 - picture), True
+    code, inverted = find_code(picture)
     original, picture = picture, 255 - picture if inverted else picture
     if code is None:
         print("FAIL  nothing reads, not even the clean picture")
@@ -241,7 +249,7 @@ def main(arguments=None):
     print("  wrong bytes per block, small and soft: " + " ".join(map(str, when_small)))
     print_zxing_sizes(picture, code)
     if options.map:
-        cv2.imwrite(options.map, draw_map(original, code, weakness, when_small, "Weak points"))
+        save_picture(options.map, draw_map(original, code, weakness, when_small, "Weak points"))
         print(f"  map: {options.map}")
     if options.url and code.text != options.url:
         print(f"FAIL  wrong address, expected {options.url}")
@@ -251,10 +259,13 @@ def main(arguments=None):
         return 1
     # half the limit is a good target: the camera needs the rest
     worst = max(in_clean.max(), when_small.max())
-    print("WEAK  a block goes over its limit when the code is small" if worst > limit else
-          "WEAK  a block uses more than half of its limit" if worst > limit / 2 else "GOOD")
+    weak = ("a block goes over its limit when the code is small" if worst > limit else
+            "a block uses more than half of its limit" if worst > limit / 2 else "")
     if options.quick:
+        print(f"WEAK  {weak}" if weak else "GOOD")
         return 0
+    if weak:  # only a hint, the camera pictures below decide
+        print(f"  careful: {weak}")
 
     from .level import Drawing, report  # here, because level.py needs this file
     for rule in options.rule:

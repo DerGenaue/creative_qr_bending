@@ -1,0 +1,32 @@
+# Trial: do Apple's QR detectors give the same results on GitHub's Macs as on a real one?
+# The answer is on the run's summary page. Green only means that the trial ran.
+name: Apple trial
+on:
+  push:
+    branches: [apple_trial]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  trial:
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      # Python doesn't look in Homebrew's folder, but it does look in ~/lib
+      - name: Install Cairo
+        run: |
+          HOMEBREW_NO_AUTO_UPDATE=1 brew install cairo
+          mkdir -p ~/lib
+          ln -s "$(brew --prefix cairo)/lib/libcairo.dylib" ~/lib/
+      - run: pip install .
+      - run: python apple_test/trial.py trial_results
+      - uses: actions/upload-artifact@v7
+        with:
+          name: apple-trial
+          path: trial_results

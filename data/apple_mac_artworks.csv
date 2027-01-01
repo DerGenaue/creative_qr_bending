@@ -1,0 +1,209 @@
+artwork,condition,macos,vision_r1,vision_r2,vision_r3,vision_r4,coreimage
+circuit,"file, 1000 px wide",26.6.2,yes,yes,yes,yes,yes
+circuit,"file, 500 px wide",26.6.2,yes,yes,yes,yes,yes
+circuit,"file, 300 px wide",26.6.2,yes,yes,yes,yes,yes
+circuit,turned 20 degrees,26.6.2,yes,yes,yes,yes,yes
+circuit,turned 45 degrees,26.6.2,yes,yes,yes,yes,yes
+circuit,tilted 30 degrees,26.6.2,yes,yes,yes,yes,yes
+circuit,blur 0.35 points,26.6.2,yes,yes,yes,yes,yes
+circuit,"photo, large, 1",26.6.2,yes,yes,yes,yes,yes
+circuit,"photo, large, 2",26.6.2,yes,yes,yes,yes,yes
+circuit,"photo, large, 3",26.6.2,no,no,no,no,no
+circuit,"photo, small, 1",26.6.2,yes,yes,yes,yes,yes
+circuit,"photo, small, 2",26.6.2,yes,yes,no,no,yes
+circuit,"photo, small, 3",26.6.2,no,no,no,no,no
+europe_at_night,"file, 1000 px wide",26.6.2,yes,yes,no,no,yes
+europe_at_night,"file, 500 px wide",26.6.2,no,no,no,no,no
+europe_at_night,"file, 300 px wide",26.6.2,yes,yes,no,no,yes
+europe_at_night,turned 20 degrees,26.6.2,yes,yes,no,no,yes
+europe_at_night,turned 45 degrees,26.6.2,yes,yes,no,no,yes
+europe_at_night,tilted 30 degrees,26.6.2,no,no,no,no,no
+europe_at_night,blur 0.35 points,26.6.2,no,no,no,no,no
+europe_at_night,"photo, large, 1",26.6.2,yes,yes,no,no,yes
+europe_at_night,"photo, large, 2",26.6.2,yes,yes,no,no,yes
+europe_at_night,"photo, large, 3",26.6.2,no,no,no,no,no
+europe_at_night,"photo, small, 1",26.6.2,yes,yes,no,no,yes
+europe_at_night,"photo, small, 2",26.6.2,no,no,no,no,no
+europe_at_night,"photo, small, 3",26.6.2,no,no,no,no,no
+first_snow_at_the_shared_depot,"file, 1000 px wide",26.6.2,yes,yes,no,no,yes
+first_snow_at_the_shared_depot,"file, 500 px wide",26.6.2,yes,yes,no,no,yes
+first_snow_at_the_shared_depot,"file, 300 px wide",26.6.2,yes,yes,no,no,yes
+first_snow_at_the_shared_depot,turned 20 degrees,26.6.2,yes,yes,no,no,yes
+first_snow_at_the_shared_depot,turned 45 degrees,26.6.2,yes,yes,no,no,yes
+first_snow_at_the_shared_depot,tilted 30 degrees,26.6.2,no,no,yes,yes,no
+first_snow_at_the_shared_depot,blur 0.35 points,26.6.2,no,no,no,no,no
+first_snow_at_the_shared_depot,"photo, large, 1",26.6.2,yes,yes,yes,yes,yes
+first_snow_at_the_shared_depot,"photo, large, 2",26.6.2,yes,yes,yes,yes,yes
+first_snow_at_the_shared_depot,"photo, large, 3",26.6.2,no,no,no,no,no
+first_snow_at_the_shared_depot,"photo, small, 1",26.6.2,yes,yes,yes,yes,yes
+first_snow_at_the_shared_depot,"photo, small, 2",26.6.2,no,no,no,no,no
+first_snow_at_the_shared_depot,"photo, small, 3",26.6.2,no,no,no,no,no
+liquid,"file, 1000 px wide",26.6.2,yes,yes,yes,yes,yes
+liquid,"file, 500 px wide",26.6.2,yes,yes,yes,yes,yes
+liquid,"file, 300 px wide",26.6.2,yes,yes,yes,yes,yes
+liquid,turned 20 degrees,26.6.2,yes,yes,yes,yes,yes
+liquid,turned 45 degrees,26.6.2,yes,yes,yes,yes,yes
+liquid,tilted 30 degrees,26.6.2,yes,yes,yes,yes,yes
+liquid,blur 0.35 points,26.6.2,yes,yes,yes,yes,yes
+liquid,"photo, large, 1",26.6.2,yes,yes,yes,yes,yes
+liquid,"photo, large, 2",26.6.2,yes,yes,yes,yes,yes
+liquid,"photo, large, 3",26.6.2,yes,yes,yes,yes,yes
+liquid,"photo, small, 1",26.6.2,yes,yes,yes,yes,yes
+liquid,"photo, small, 2",26.6.2,yes,yes,yes,yes,yes
+liquid,"photo, small, 3",26.6.2,no,no,no,no,no
+magnet_iron_filings_static,"file, 1000 px wide",26.6.2,yes,yes,no,no,yes
+magnet_iron_filings_static,"file, 500 px wide",26.6.2,yes,yes,no,no,yes
+magnet_iron_filings_static,"file, 300 px wide",26.6.2,yes,yes,no,no,yes
+magnet_iron_filings_static,turned 20 degrees,26.6.2,yes,yes,no,no,yes
+magnet_iron_filings_static,turned 45 degrees,26.6.2,yes,yes,no,no,yes
+magnet_iron_filings_static,tilted 30 degrees,26.6.2,yes,yes,no,no,yes
+magnet_iron_filings_static,blur 0.35 points,26.6.2,yes,yes,no,no,yes
+magnet_iron_filings_static,"photo, large, 1",26.6.2,yes,yes,no,no,yes
+magnet_iron_filings_static,"photo, large, 2",26.6.2,yes,yes,no,no,yes
+magnet_iron_filings_static,"photo, large, 3",26.6.2,no,no,no,no,no
+magnet_iron_filings_static,"photo, small, 1",26.6.2,yes,yes,no,no,yes
+magnet_iron_filings_static,"photo, small, 2",26.6.2,yes,yes,no,no,yes
+magnet_iron_filings_static,"photo, small, 3",26.6.2,no,no,no,no,no
+magnet_iron_filings_thick_lines,"file, 1000 px wide",26.6.2,yes,yes,yes,yes,yes
+magnet_iron_filings_thick_lines,"file, 500 px wide",26.6.2,yes,yes,yes,yes,yes
+magnet_iron_filings_thick_lines,"file, 300 px wide",26.6.2,no,no,no,no,no
+magnet_iron_filings_thick_lines,turned 20 degrees,26.6.2,yes,yes,yes,yes,yes
+magnet_iron_filings_thick_lines,turned 45 degrees,26.6.2,yes,yes,yes,yes,yes
+magnet_iron_filings_thick_lines,tilted 30 degrees,26.6.2,no,no,yes,yes,no
+magnet_iron_filings_thick_lines,blur 0.35 points,26.6.2,no,no,yes,yes,no
+magnet_iron_filings_thick_lines,"photo, large, 1",26.6.2,yes,yes,yes,yes,yes
+magnet_iron_filings_thick_lines,"photo, large, 2",26.6.2,yes,yes,yes,yes,yes
+magnet_iron_filings_thick_lines,"photo, large, 3",26.6.2,no,no,no,no,no
+magnet_iron_filings_thick_lines,"photo, small, 1",26.6.2,no,no,no,no,no
+magnet_iron_filings_thick_lines,"photo, small, 2",26.6.2,no,no,no,no,no
+magnet_iron_filings_thick_lines,"photo, small, 3",26.6.2,no,no,no,no,no
+moonlit_pass_mountains,"file, 1000 px wide",26.6.2,yes,yes,yes,yes,yes
+moonlit_pass_mountains,"file, 500 px wide",26.6.2,yes,yes,yes,yes,yes
+moonlit_pass_mountains,"file, 300 px wide",26.6.2,yes,yes,yes,yes,yes
+moonlit_pass_mountains,turned 20 degrees,26.6.2,yes,yes,no,no,yes
+moonlit_pass_mountains,turned 45 degrees,26.6.2,no,no,no,no,no
+moonlit_pass_mountains,tilted 30 degrees,26.6.2,no,no,yes,yes,no
+moonlit_pass_mountains,blur 0.35 points,26.6.2,yes,yes,yes,yes,yes
+moonlit_pass_mountains,"photo, large, 1",26.6.2,yes,yes,yes,yes,yes
+moonlit_pass_mountains,"photo, large, 2",26.6.2,yes,yes,yes,yes,yes
+moonlit_pass_mountains,"photo, large, 3",26.6.2,no,no,no,no,no
+moonlit_pass_mountains,"photo, small, 1",26.6.2,no,no,no,no,no
+moonlit_pass_mountains,"photo, small, 2",26.6.2,no,no,no,no,no
+moonlit_pass_mountains,"photo, small, 3",26.6.2,no,no,no,no,no
+newspaper,"file, 1000 px wide",26.6.2,yes,yes,no,no,yes
+newspaper,"file, 500 px wide",26.6.2,yes,yes,no,no,yes
+newspaper,"file, 300 px wide",26.6.2,no,no,no,no,no
+newspaper,turned 20 degrees,26.6.2,yes,yes,no,no,yes
+newspaper,turned 45 degrees,26.6.2,yes,yes,no,no,yes
+newspaper,tilted 30 degrees,26.6.2,yes,yes,no,no,yes
+newspaper,blur 0.35 points,26.6.2,yes,yes,no,no,yes
+newspaper,"photo, large, 1",26.6.2,yes,yes,no,no,yes
+newspaper,"photo, large, 2",26.6.2,yes,yes,no,no,yes
+newspaper,"photo, large, 3",26.6.2,no,no,no,no,no
+newspaper,"photo, small, 1",26.6.2,yes,yes,no,no,yes
+newspaper,"photo, small, 2",26.6.2,no,no,no,no,no
+newspaper,"photo, small, 3",26.6.2,no,no,no,no,no
+night_shift_truck,"file, 1000 px wide",26.6.2,yes,yes,no,no,yes
+night_shift_truck,"file, 500 px wide",26.6.2,yes,yes,no,no,yes
+night_shift_truck,"file, 300 px wide",26.6.2,yes,yes,no,no,yes
+night_shift_truck,turned 20 degrees,26.6.2,yes,yes,no,no,yes
+night_shift_truck,turned 45 degrees,26.6.2,yes,yes,no,no,yes
+night_shift_truck,tilted 30 degrees,26.6.2,yes,yes,no,no,yes
+night_shift_truck,blur 0.35 points,26.6.2,no,no,no,no,no
+night_shift_truck,"photo, large, 1",26.6.2,yes,yes,no,no,yes
+night_shift_truck,"photo, large, 2",26.6.2,yes,yes,no,no,yes
+night_shift_truck,"photo, large, 3",26.6.2,no,no,no,no,no
+night_shift_truck,"photo, small, 1",26.6.2,no,no,no,no,no
+night_shift_truck,"photo, small, 2",26.6.2,no,no,no,no,no
+night_shift_truck,"photo, small, 3",26.6.2,no,no,no,no,no
+nothing_but_the_bolt,"file, 1000 px wide",26.6.2,yes,yes,no,no,yes
+nothing_but_the_bolt,"file, 500 px wide",26.6.2,yes,yes,no,no,yes
+nothing_but_the_bolt,"file, 300 px wide",26.6.2,yes,yes,no,no,yes
+nothing_but_the_bolt,turned 20 degrees,26.6.2,yes,yes,no,no,yes
+nothing_but_the_bolt,turned 45 degrees,26.6.2,yes,yes,no,no,yes
+nothing_but_the_bolt,tilted 30 degrees,26.6.2,no,no,no,no,no
+nothing_but_the_bolt,blur 0.35 points,26.6.2,yes,yes,no,no,yes
+nothing_but_the_bolt,"photo, large, 1",26.6.2,yes,yes,no,no,yes
+nothing_but_the_bolt,"photo, large, 2",26.6.2,yes,yes,no,no,yes
+nothing_but_the_bolt,"photo, large, 3",26.6.2,no,no,no,no,no
+nothing_but_the_bolt,"photo, small, 1",26.6.2,yes,yes,no,no,yes
+nothing_but_the_bolt,"photo, small, 2",26.6.2,no,no,no,no,no
+nothing_but_the_bolt,"photo, small, 3",26.6.2,no,no,no,no,no
+ocean_dusk,"file, 1000 px wide",26.6.2,yes,yes,no,no,yes
+ocean_dusk,"file, 500 px wide",26.6.2,yes,yes,no,no,yes
+ocean_dusk,"file, 300 px wide",26.6.2,yes,yes,no,no,yes
+ocean_dusk,turned 20 degrees,26.6.2,yes,yes,no,no,yes
+ocean_dusk,turned 45 degrees,26.6.2,yes,yes,no,no,yes
+ocean_dusk,tilted 30 degrees,26.6.2,yes,yes,no,no,yes
+ocean_dusk,blur 0.35 points,26.6.2,yes,yes,no,no,yes
+ocean_dusk,"photo, large, 1",26.6.2,yes,yes,no,no,yes
+ocean_dusk,"photo, large, 2",26.6.2,yes,yes,no,no,yes
+ocean_dusk,"photo, large, 3",26.6.2,no,no,no,no,no
+ocean_dusk,"photo, small, 1",26.6.2,yes,yes,no,no,yes
+ocean_dusk,"photo, small, 2",26.6.2,no,no,no,no,no
+ocean_dusk,"photo, small, 3",26.6.2,no,no,no,no,no
+raked_sand,"file, 1000 px wide",26.6.2,yes,yes,yes,yes,yes
+raked_sand,"file, 500 px wide",26.6.2,yes,yes,yes,yes,yes
+raked_sand,"file, 300 px wide",26.6.2,no,no,no,no,no
+raked_sand,turned 20 degrees,26.6.2,yes,yes,no,no,yes
+raked_sand,turned 45 degrees,26.6.2,no,no,no,no,no
+raked_sand,tilted 30 degrees,26.6.2,no,no,no,no,no
+raked_sand,blur 0.35 points,26.6.2,no,no,no,no,no
+raked_sand,"photo, large, 1",26.6.2,yes,yes,no,no,yes
+raked_sand,"photo, large, 2",26.6.2,no,no,no,no,no
+raked_sand,"photo, large, 3",26.6.2,no,no,no,no,no
+raked_sand,"photo, small, 1",26.6.2,no,no,no,no,no
+raked_sand,"photo, small, 2",26.6.2,no,no,no,no,no
+raked_sand,"photo, small, 3",26.6.2,no,no,no,no,no
+ripple_water,"file, 1000 px wide",26.6.2,yes,yes,no,no,yes
+ripple_water,"file, 500 px wide",26.6.2,yes,yes,no,no,yes
+ripple_water,"file, 300 px wide",26.6.2,yes,yes,no,no,yes
+ripple_water,turned 20 degrees,26.6.2,yes,yes,yes,yes,yes
+ripple_water,turned 45 degrees,26.6.2,yes,yes,no,no,yes
+ripple_water,tilted 30 degrees,26.6.2,yes,yes,yes,yes,yes
+ripple_water,blur 0.35 points,26.6.2,yes,yes,no,no,yes
+ripple_water,"photo, large, 1",26.6.2,yes,yes,yes,yes,yes
+ripple_water,"photo, large, 2",26.6.2,yes,yes,yes,yes,yes
+ripple_water,"photo, large, 3",26.6.2,no,no,no,no,no
+ripple_water,"photo, small, 1",26.6.2,yes,yes,yes,yes,yes
+ripple_water,"photo, small, 2",26.6.2,yes,yes,yes,yes,yes
+ripple_water,"photo, small, 3",26.6.2,no,no,no,no,no
+they_didnt_hear_it_coming_sheep,"file, 1000 px wide",26.6.2,yes,yes,no,no,yes
+they_didnt_hear_it_coming_sheep,"file, 500 px wide",26.6.2,yes,yes,no,no,yes
+they_didnt_hear_it_coming_sheep,"file, 300 px wide",26.6.2,yes,yes,no,no,yes
+they_didnt_hear_it_coming_sheep,turned 20 degrees,26.6.2,yes,yes,no,no,yes
+they_didnt_hear_it_coming_sheep,turned 45 degrees,26.6.2,yes,yes,no,no,yes
+they_didnt_hear_it_coming_sheep,tilted 30 degrees,26.6.2,yes,yes,no,no,yes
+they_didnt_hear_it_coming_sheep,blur 0.35 points,26.6.2,yes,yes,no,no,yes
+they_didnt_hear_it_coming_sheep,"photo, large, 1",26.6.2,yes,yes,yes,yes,yes
+they_didnt_hear_it_coming_sheep,"photo, large, 2",26.6.2,yes,yes,yes,yes,yes
+they_didnt_hear_it_coming_sheep,"photo, large, 3",26.6.2,no,no,no,no,no
+they_didnt_hear_it_coming_sheep,"photo, small, 1",26.6.2,no,no,yes,yes,no
+they_didnt_hear_it_coming_sheep,"photo, small, 2",26.6.2,no,no,no,no,no
+they_didnt_hear_it_coming_sheep,"photo, small, 3",26.6.2,no,no,no,no,no
+windscreen_wiper,"file, 1000 px wide",26.6.2,no,no,yes,yes,no
+windscreen_wiper,"file, 500 px wide",26.6.2,yes,yes,yes,yes,yes
+windscreen_wiper,"file, 300 px wide",26.6.2,yes,yes,yes,yes,yes
+windscreen_wiper,turned 20 degrees,26.6.2,no,no,yes,yes,no
+windscreen_wiper,turned 45 degrees,26.6.2,yes,yes,yes,yes,yes
+windscreen_wiper,tilted 30 degrees,26.6.2,yes,yes,yes,yes,yes
+windscreen_wiper,blur 0.35 points,26.6.2,no,no,no,no,no
+windscreen_wiper,"photo, large, 1",26.6.2,yes,yes,yes,yes,yes
+windscreen_wiper,"photo, large, 2",26.6.2,no,no,yes,yes,no
+windscreen_wiper,"photo, large, 3",26.6.2,no,no,no,no,no
+windscreen_wiper,"photo, small, 1",26.6.2,no,no,yes,yes,no
+windscreen_wiper,"photo, small, 2",26.6.2,no,no,no,no,no
+windscreen_wiper,"photo, small, 3",26.6.2,no,no,no,no,no
+newspaper example,"file, 1000 px wide",26.6.2,yes,yes,no,no,yes
+newspaper example,"file, 500 px wide",26.6.2,yes,yes,no,no,yes
+newspaper example,"file, 300 px wide",26.6.2,yes,yes,no,no,yes
+newspaper example,turned 20 degrees,26.6.2,yes,yes,no,no,yes
+newspaper example,turned 45 degrees,26.6.2,no,no,no,no,no
+newspaper example,tilted 30 degrees,26.6.2,yes,yes,no,no,yes
+newspaper example,blur 0.35 points,26.6.2,no,no,no,no,no
+newspaper example,"photo, large, 1",26.6.2,yes,yes,no,no,yes
+newspaper example,"photo, large, 2",26.6.2,yes,yes,no,no,yes
+newspaper example,"photo, large, 3",26.6.2,no,no,no,no,no
+newspaper example,"photo, small, 1",26.6.2,yes,yes,no,no,yes
+newspaper example,"photo, small, 2",26.6.2,no,no,no,no,no
+newspaper example,"photo, small, 3",26.6.2,no,no,no,no,no

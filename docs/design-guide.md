@@ -20,7 +20,7 @@ Say in one sentence what a stranger should see. Then show a rough version, small
 Both are equally good, and so is anything in between.
 
 - **Each piece has its own rules.** Agents like to turn praise for one piece into a style for all of them. Praise and criticism belong to one piece only.
-- **Corner markers** are a ring around a filled centre. They can be round, square or an object with that structure. The three can differ and don't have to pretend to be anything, but they should fit the picture and each other. [Which shapes scan](elements.md#corner-markers).
+- **Corner markers** are a ring around a filled centre. They can be round, square or an object with that structure. The three can differ and don't have to pretend to be anything, but they should fit the picture and each other. [Which shapes scan](elements.md#corner-markers-finder-patterns).
 
 ## 2. Make it read, don't add to it
 

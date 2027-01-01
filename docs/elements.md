@@ -2,13 +2,13 @@
 
 What each part of a QR code is for, what scanners really measure there, and what that means when you play with its shape. For how scanning works as a whole, see [How it works, and why codes fail](scanning.md). For the visual side, see the [design guide](design-guide.md).
 
-A *point* is one square of the code grid, and all sizes are in points.
+A *point* is one square of the code grid, and all sizes are in points. The QR standard (ISO/IEC 18004) calls it a *module*. Where its names differ from ours, they are in brackets in the headings, so you can look them up.
 
 ![The parts of a QR code in colours](images/elements.png)
 
 The numbers below come from simulated photos of plain codes, with one change at a time. In a real picture, small losses add up.
 
-## Corner markers
+## Corner markers (finder patterns)
 
 **What they are for:** finding the code, and measuring how big a point is.
 
@@ -63,7 +63,7 @@ The libraries differ in what they do next:
 
 **But don't** make it bolder or thinner. On a 97 × 97 code, 0.1 points in width already matter.
 
-## The strip around the corner markers
+## The strip around the corner markers (separators)
 
 ![The strip around a corner marker, empty and filled](images/element-strip.png)
 
@@ -79,7 +79,7 @@ The libraries differ in what they do next:
 
 **So you can** shrink it from the standard 4 points to 2. Between the corner markers, the picture may even run off the edge. **But don't** let anything dark touch a corner marker.
 
-## Small markers
+## Small markers (alignment patterns)
 
 ![Which small markers matter, and what can be done with them](images/element-small-markers.png)
 
@@ -93,7 +93,7 @@ The libraries differ in what they do next:
 - make the dot wider than 1. It can then be mistaken for a corner marker. [Section 7](scanning.md#7-other-libraries) has one exception.
 - fill the others with something dark and solid. For zbar, that is worse than leaving them out.
 
-## Dotted lines
+## Dotted lines (timing patterns)
 
 ![The dotted lines, mixed up and drawn as solid lines](images/element-dotted-lines.png)
 
@@ -107,17 +107,17 @@ The libraries differ in what they do next:
 
 ![The two copies of the format information, one drawn over, one inverted](images/element-format.png)
 
-**What it is for:** 15 points that say which mask and which repair level the code uses. There are two copies.
+**What it is for:** 15 points that say which mask and which repair level (*error correction level*) the code uses. There are two copies.
 
 **What is measured:** the scanner compares both copies with the 32 valid values and takes the nearest.
 
 **So you can** destroy one copy, or have 2 wrong points in each. **But don't** damage a copy so that it looks like *another valid value*, for example by inverting it. Scanners then trust the wrong one.
 
-## Size information
+## Size information (version information)
 
 ![The two copies of the size information, one drawn over, one with wrong points](images/element-size.png)
 
-**What it is for:** 18 points that state the size of the grid, from 45 × 45 points on. There are two copies.
+**What it is for:** 18 points that state the size of the grid, from 45 × 45 points on. The standard calls the sizes *versions*, from 1 (21 × 21) to 40 (177 × 177). There are two copies.
 
 **So you can** destroy one copy. **But don't** have more than 3 wrong points in both.
 
@@ -125,9 +125,9 @@ The libraries differ in what they do next:
 
 ![The always-dark point](images/element-dark-point.png)
 
-It sits beside the bottom-left corner marker. No library we checked uses it, so it is yours.
+It sits beside the bottom-left corner marker, and is often called the *dark module*. The standard gives it no name, only the rule that it is always dark. No library we checked uses it, so it is yours.
 
-## Your data, filler, repair bytes
+## Your data, filler, repair bytes (data, pad and error correction codewords)
 
 ![One byte, eight wrong points in one byte, and scattered wrong points](images/element-data.png)
 
@@ -137,7 +137,7 @@ It sits beside the bottom-left corner marker. No library we checked uses it, so 
 
 **So you can** choose the filler freely, and break some bytes completely. Even the bytes of your data may be damaged, because they get repaired like all the others. **But don't** scatter single wrong points, and leave some repair capacity for the camera. See [section 4](scanning.md#4-why-codes-fail).
 
-## The mask
+## The mask (data mask pattern)
 
 ![Data, mask and result](images/element-mask-use.png)
 
@@ -147,7 +147,7 @@ It sits beside the bottom-left corner marker. No library we checked uses it, so 
 
 **So you can** use whichever suits your picture. No scanner checks whether it was a good choice. **But don't** forget to state its number in the format information.
 
-## The whole code, inverted
+## The whole code, inverted (reflectance reversal)
 
 **What it is:** light points on a dark background, with everything swapped, including the quiet zone. The standard allows it.
 
@@ -174,7 +174,7 @@ It sits beside the bottom-left corner marker. No library we checked uses it, so 
 
 **Often better:** a normal code that looks dark. Every free point may be dark, so whole areas can be nearly black with a few lights in them. Only the corner markers need their light strip.
 
-## The points
+## The points (modules)
 
 ![What is read in each point, and shapes that work or fail](images/element-points.png)
 

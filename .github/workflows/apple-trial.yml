@@ -1,5 +1,7 @@
 # Trial: do Apple's QR detectors give the same results on GitHub's Macs as on a real one?
-# The answer is on the run's summary page. Green only means that the trial ran.
+# Several kinds of Mac, because some get no machine for hours. macos-26 is the one that counts.
+# The answer is on the run's summary page, the short version in its annotations.
+# Green only means that the trial ran.
 name: Apple trial
 on:
   push:
@@ -9,8 +11,14 @@ permissions:
   contents: read
 jobs:
   trial:
-    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-26, macos-15, macos-26-intel]
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 20
+    env:
+      PIP_ONLY_BINARY: numpy,opencv-python-headless,zxing-cpp,pillow
     steps:
       - uses: actions/checkout@v7
         with:
@@ -18,15 +26,37 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
+      - run: pip install .
+      - name: Compile the richer helper, two ways
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          mkdir -p builds trial_results
+          swiftc -O -swift-version 5 -D RICH apple_test/detector.swift -o builds/rich > builds/rich.log 2>&1 &
+          swiftc -O -swift-version 5 apple_test/detector.swift -o builds/basic > builds/basic.log 2>&1 &
+          wait
+      - name: Short check of the detectors
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python apple_test/helper_check.py builds | tee trial_results/helper_check.txt
       # Python doesn't look in Homebrew's folder, but it does look in ~/lib
       - name: Install Cairo
         run: |
           HOMEBREW_NO_AUTO_UPDATE=1 brew install cairo
           mkdir -p ~/lib
           ln -s "$(brew --prefix cairo)/lib/libcairo.dylib" ~/lib/
-      - run: pip install .
       - run: python apple_test/trial.py trial_results
+      - name: Say the result where it can be read without a login
+        if: always()
+        run: |
+          [ -f trial_results/summary.md ] || exit 0
+          text=$(grep -E '^(\*\*|- |\| (artworks|test codes|vision|coreimage)|Time)' trial_results/summary.md | head -c 3300)
+          text="${text//'%'/%25}"; text="${text//$'\n'/%0A}"
+          echo "::notice title=Trial on ${{ matrix.mac }}::$text"
       - uses: actions/upload-artifact@v7
+        if: always()
         with:
-          name: apple-trial
-          path: trial_results
+          name: apple-trial-${{ matrix.mac }}
+          path: |
+            trial_results
+            builds/*.log

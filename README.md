@@ -1,26 +1,28 @@
 # Creative QR Bending: How far can we push QR Codes creatively while still scanning?
 
-Inspired by [this talk by Lyra Rebane at the 40C3](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this), I embarked on a little late-night vibe coding adventure with Claude to see how far I could push QR codes creatively. All of the codes here link to the website of an electric truck-charging startup I'm working at, so they all follow this theme, but I felt like there were such cool ideas and the workflow developed is worth sharing.
+Inspired by [this talk by Lyra Rebane at the 40C3](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this), I embarked on a little late-night vibe coding adventure with Claude to see how far I could push QR codes creatively. All of the codes here link to the website of an electric truck-charging startup I'm working at, so that is a theme you will see throughout all images here; but I felt like there were such cool ideas and the workflow developed is worth sharing.
 
 <!-- Demo image -->
 
 ## Why does this work
 
-- **Most of a QR code is filler.** Your data, usually a web address, is short, and scanners never check the rest. So we choose the filler until the code looks like the picture. Your data stays exactly the same.
-- **Scanners read only the middle of each point.** Whatever is drawn between the middles is free, so points can become sheep, waves or lines of text.
-- **Only light and dark count.** Colours are up to you.
-- **Much of the standard can be ignored.** The dotted lines and most of the small markers can be drawn over. The three corners have to stay, but they can be a moon, a wheel or a flower.
-- **Codes can repair themselves, up to a point.** What counts is not how many points are wrong, but how many bytes are wrong in the weakest block.
+QR Codes are more flexible than people realize.
+- **Most of these QR codes is filler.** The data, usually a web address, is short, and scanners never check the rest. By intentionally selecting a QR-size that is larger than necessary, and the smallest error correction level, we have a lot of filler. We can then choose the filler until the code looks like the picture we want to draw. And by clever tricks, we can also partly choose the content of the error-correction area.
+- **Scanners read only the middle of each point.** Whatever is drawn around it is free, so points can become sheep, waves or lines of text.
+- **Only light and dark count.** Colours are free to choose as long as the contrast still works.
+- **Much of the standard can be ignored.** E.g. the shape of the corner-elements is surprisingly flexible. Almost no reader actually checks the alternating checkerboard lines on the left and the top, so they are free to change. Even the extra alignment markers on larger codes barely matter, except for the bottom-right one.
+- **Codes can repair themselves, up to a point.** We can intentionally sacrifice some points thanks to the error handling in the QR codes. We leave enough room for reading mistakes of the camera to still scan the code fast.
 
-The long version, with everything that makes codes fail: [How it works, and why codes fail](docs/scanning.md)
-
-What each part of a QR code does, and how far you can bend it: [The elements of a QR code](docs/elements.md)
+If you are interested in the details, you can read the docs:
+- [Everything that makes codes fail](docs/scanning.md)
+- [What each part of a QR code does, and how far you can bend it](docs/elements.md)
 
 ## Inspirations and related work
 
 - [youre telling me a QR coded this?](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this) by lyra rebane: the talk that started this. There are [slides](https://lyra.horse/slides/#2026-congress-qr) and a [QR code workshop](https://lyra.horse/tools/qr/) to play with.
 - [QArt Codes](https://research.swtch.com/qart) by Russ Cox: the idea of choosing the filler so that the code shows a picture.
 - [DrawOnQR](https://www.noel-friedrich.de/hqr/drawonqr/) by Noel Friedrich: draw on a code and watch how much damage each block takes.
+- You can also find a lot of stable diffusion based QR artwork on the internet, but that doesn't get close in my opinion ;)
 
 ### QR Code Readers and libraries
 - [Binary Eye](https://github.com/markusfisch/BinaryEye) and [QR Scanner (PFA)](https://github.com/SecUSo/privacy-friendly-qr-scanner): the most forgiving and the strictest app we tested with.
@@ -28,45 +30,87 @@ What each part of a QR code does, and how far you can bend it: [The elements of 
 
 Licences and details are in [CREDITS.md](CREDITS.md).
 
-## The workflow in our repo
+## The workflow for creating these
 
-1. **Find a concept.** Either play with the code openly, so that people think "that can't work", or hide it in a picture until nobody sees it. One sentence says what a stranger sees. The [design guide](docs/design-guide.md) covers ideas, tools and reviews.
-2. **Solve the code.** The solver finds a working code that follows your picture.
-3. **Draw over it.** The middle of each point has to stay light or dark, the rest is free. We combined code that draws vector shapes, shapes edited by hand, a diffusion model and a painting program. The design guide explains [when to use which](docs/design-guide.md#3-a-different-tool-for-each-part).
-4. **Find the weak spots** and fix them.
-5. **Choose how strict to be**, and check the code against it: strict, balanced or loose.
-6. **Simulate the scanner apps**, then try real phones. The simulation is good at normal size and unreliable for small codes.
+The following worked well for designing these codes:
+
+1. **Find a concept.** Either play with the code openly, so that people think "that can't work", or hide it in a picture until nobody sees it. The [design guide](docs/design-guide.md) covers ideas, tools and reviews.
+2. **Solve the code.** Generate a QR code that already is close to what the image should be.
+3. **Draw over it.** The middle of each point has to stay light or dark, the rest is free. We combined code that draws vector shapes, shapes edited by hand, a diffusion model and a painting program.
+4. **Simulate the scanner apps.** Using the big open-source libraries; with blur, bloom and exposure variations, to understand how robust the current drawing is to scan.
+5. **Iterate.** Find the weak spots and fix them; re-do the code solving and improve the image step-by-step.
+
+
+## What this repo provides
+
+### Documentation, for humans and AI
+- [docs/scanning.md to explain exactly how scanners work and what makes codes fail](docs/scanning.md)
+- [docs/elements.md showing the elements a QR code consists of and how much we can bend each according to our tests](docs/elements.md)
+- [docs/design-guide.md a good guideline esp. for AI to get creative with this](docs/design-guide.md)
+
+### Tooling
+
+The tools are written in Python (3.10 or newer) and follow the workflow above: solve, draw, check, simulate.
 
 ```sh
 pip install .
-python -m creative_qr_bending.zxing   # optional, needs Java: sets up the strict scanner
+python -m creative_qr_bending.zxing   # optional, needs a Java JDK: sets up the strict ZXing scanner
+```
 
+SVG files and the newspaper example also need the [Cairo](https://www.cairographics.org/) library.
+
+**1. Turn a picture into a code.** Simple, bold black and white pictures work best. The result is a good start to draw over.
+
+```sh
 python examples/picture_to_code.py picture.png https://example.com code.png
+```
+
+A higher `--version` gives more and smaller points: finer detail, but harder to scan.
+
+**2. Check your drawing.** This counts the wrong bytes in each block. The map shows which spots to fix.
+
+```sh
 python -m creative_qr_bending.check code.png --map map.png
+```
+
+It also tells you which of these levels the code reaches, and what is missing for the next one:
+
+| Level | Good for |
+|---|---|
+| **strict** | something that must work even on the worst scanners |
+| **balanced** (default) | modern phones, still works for most people, but the rules are bent a little further |
+| **loose** | showpieces, where scannability can suffer a little for the show |
+
+The codes in this gallery sit between balanced and loose.
+[What the levels mean, and how we chose them](docs/scanning.md#strict-balanced-or-loose)
+
+**3. Simulate the scanner apps.** This imitates screen, camera and app. `--why` shows where it fails. Most of it needs the ZXing setup from above.
+
+```sh
 python -m creative_qr_bending.phone code.png --why
+```
+
+**4. Try other QR libraries.** Those that aren't installed are skipped.
+
+```sh
 python -m creative_qr_bending.readers code.png
 ```
 
-`check` puts a code into one of three levels, and says what is missing for the next one:
+The simulation is good at normal size and unreliable for small codes, so a real phone is always recommended as a final test. [Our own phone results](data) are included.
 
-- **strict:** robust for all five libraries we test. For print, signs, and anything that has to work for everybody.
-- **balanced:** modern phones. The default.
-- **loose:** showpiece. For pictures that are shown large.
+**To build your own artwork in Python,** start with these:
 
-Whatever the level, a real phone is the final test. [What the levels mean, and how we chose them](docs/scanning.md#strict-balanced-or-loose)
+- [`examples/newspaper.py`](examples/newspaper.py): a complete piece, from the first line to the finished newspaper
+- [`creative_qr_bending/solve.py`](creative_qr_bending/solve.py): the solver. You say which points should be dark or light and how important each one is, and it finds a working code.
+- [`creative_qr_bending/presets.py`](creative_qr_bending/presets.py): the values behind strict, balanced and loose
 
-| | |
-|---|---|
-| [`examples/picture_to_code.py`](examples/picture_to_code.py) | turns any black and white picture into a code for your address |
-| [`examples/newspaper.py`](examples/newspaper.py) | a complete piece, from the first line to the finished newspaper |
-| [`creative_qr_bending/solve.py`](creative_qr_bending/solve.py) | the solver |
-| [`creative_qr_bending/check.py`](creative_qr_bending/check.py) | counts wrong bytes per block, marks the weak spots and shows the level |
-| [`creative_qr_bending/presets.py`](creative_qr_bending/presets.py) | the values behind strict, balanced and loose |
-| [`creative_qr_bending/phone.py`](creative_qr_bending/phone.py) | imitates screen, camera and scanner apps |
-| [`creative_qr_bending/readers.py`](creative_qr_bending/readers.py) | tries other QR libraries, as far as they are installed |
-| [`data/`](data) | our results on a real phone |
 
-The code is MIT licensed. The pictures, the logo and the name are [not](LICENSE-ARTWORK.md).
+### Data
+
+Some data collected on different apps, what they scan well and where they fail.
+
+### License 
+Everything here is [MIT licensed](LICENSE), except the Depotcharge logo and name, and the pictures that show the logo. [Details](LICENSE-ARTWORK.md)
 
 ## The Gallery
 

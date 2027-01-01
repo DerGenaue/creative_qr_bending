@@ -1,0 +1,61 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>iPhone camera test</title>
+<style>
+  body { font: 16px system-ui, sans-serif; text-align: center; margin: 1em; background: #fff; color: #111 }
+  #code svg, #code img { width: min(72vh, 92vw); height: min(72vh, 92vw); object-fit: contain }
+  button, input { font: inherit; padding: .5em 1em; margin: .3em }
+</style>
+<p>Point the iPhone <b>Camera app</b> at the code. If the yellow link box appears, it works. Don't tap it.<br>
+  Give up after about 10 seconds. Move the phone away between codes.</p>
+<p><input id="phone" placeholder="iPhone model" > <input id="ios" placeholder="iOS version"></p>
+<div id="code"></div>
+<p id="count"></p>
+<p>
+  <button data-a="at once">Reads at once (R)</button>
+  <button data-a="takes a while">Takes a while (W)</button>
+  <button data-a="no">Does not read (N)</button>
+  <button id="back">Back (B)</button>
+  <button id="save">Download results (CSV)</button>
+</p>
+<script>
+  const ITEMS = /*ITEMS*/[];
+  const answers = [];
+  let shownAt = 0;
+  const $ = id => document.getElementById(id);
+  function show() {
+    const i = answers.length;
+    $('code').innerHTML = i < ITEMS.length ? ITEMS[i].html : '<h2>Done. Download the results.</h2>';
+    $('count').textContent = `${Math.min(i + 1, ITEMS.length)} of ${ITEMS.length}`;
+    shownAt = Date.now();
+  }
+  function answer(a) {
+    if (answers.length >= ITEMS.length) return;
+    answers.push({ a, ms: Date.now() - shownAt });
+    show();
+  }
+  function back() { answers.pop(); show(); }
+  function save() {
+    const quote = v => `"${String(v).replace(/"/g, '""')}"`;
+    const head = ['phone', 'ios', 'order', 'part', 'change', 'points_per_side', 'read', 'speed', 'ms', 'mac_classic', 'mac_new'];
+    const rows = answers.map(({ a, ms }, i) => {
+      const t = ITEMS[i];
+      return [$('phone').value, $('ios').value, i + 1, t.part, t.change, t.grid,
+        a === 'no' ? 'no' : 'yes', a === 'no' ? '' : a, ms, t.classic, t.new].map(quote).join(',');
+    });
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(new Blob([[head.join(','), ...rows].join('\n') + '\n'], { type: 'text/csv' }));
+    link.download = 'apple_iphone.csv';
+    link.click();
+  }
+  document.querySelectorAll('[data-a]').forEach(b => { b.onclick = () => { b.blur(); answer(b.dataset.a); }; });
+  $('back').onclick = back;
+  $('save').onclick = save;
+  document.onkeydown = e => {
+    if (e.target.tagName === 'INPUT') return;
+    const a = { r: 'at once', w: 'takes a while', n: 'no' }[e.key.toLowerCase()];
+    if (a) answer(a);
+    if (e.key.toLowerCase() === 'b') back();
+  };
+  show();
+</script>

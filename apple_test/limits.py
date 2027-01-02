@@ -210,7 +210,7 @@ def main():
     parser.add_argument("--end", type=float, default=1120, help="seconds after the start at which everything is over")
     parser.add_argument("--seconds", type=float, help="the same, counted from now")
     parser.add_argument("--files", default=",".join(FILES), help="files with experiments")
-    parser.add_argument("--only", help="names of experiments; also skips the controls")
+    parser.add_argument("--only", help="names of experiments; with --detector also skips the controls")
     parser.add_argument("--mac", default=platform.node())
     args = parser.parse_args()
     cv2.setNumThreads(1)
@@ -226,7 +226,7 @@ def main():
         except Exception:  # the other files still run
             lab.write(kind="bug", experiment=file, error=traceback.format_exc()[-1500:])
     lab.draw_with(["limits", *args.files.split(",")], min(3, os.cpu_count()))
-    if args.only:
+    if args.only and args.detector:
         lab.start_queue()
         lab.use([(Detector(args.detector), Detector(args.old) if args.old else None) for _ in range(args.workers or 3)])
     else:

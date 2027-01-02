@@ -187,7 +187,10 @@ It isn't a general cure: a second code, even emptier, wasn't read with any numbe
 - **Surroundings don't count, and words aren't understood.** Each code is judged by its own area.
 - **It doesn't have to be a QR code.** Noise does the same, if it is fine enough. What helps is irregular texture.
 - **It can be very faint:** for two artworks with a lot of white, 6% was enough, and ZXing still read them. With 10%, ZXing lost some.
-- **Darkening light areas is what works.** A veil that only lightens helped none.
+- **The pattern does it, not the darkness.** Evenly darkening the code by 5 to 60%, or pulling it towards mid-grey by 10 to 70%, helped only one of nine artworks, and not reliably. Darkening noise of 8 to 15% helped up to four.
+- **Greying only the empty areas** by 40% helped two artworks every time. It leaves irregular light edges around the details, so it adds a pattern as well.
+- **A veil that only lightens** helped none.
+- **ZXing minds an edge between a grey code and a white border,** not the grey: with the page greyed as well, it read all nine.
 - **Three artworks hardly reacted to any decoy.** All three read with specks between the points.
 - Not tested with simulated phone views yet.
 

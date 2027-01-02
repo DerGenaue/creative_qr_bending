@@ -13,10 +13,12 @@ WHAT = {"untouched": {}, "corner markers, no border": {"big": 0}, "corner marker
 
 
 @maker
-def pasted(name, big=None, small=False, lines=False, page=False, quiet=0):
+def pasted(name, big=None, small=False, lines=False, page=False, quiet=0, data=0):
     """Pure black and white. big: corner markers with this many points of white around them (outside the code, too)."""
     a = pictures.load(name)
     out, n = a.pic.copy(), a.n
+    if data:  # so opaque lies the plain code over the data
+        out[a.data] = ((1 - data) * a.pic[a.data].astype(float) + data * a.own_plain[a.data] + .5).astype(np.uint8)
     if page:
         out[(a.u < 0) | (a.v < 0) | (a.u > n) | (a.v > n)] = 255
     kind = pictures.Layout((n - 17) // 4).kind[a.r, a.c]

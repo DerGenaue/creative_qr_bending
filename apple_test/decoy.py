@@ -1,0 +1,63 @@
+"""Daniel's idea: black and white specks that look like a QR code from afar, but lie where nothing is read, between the points.
+Does Apple find the artworks then, and still read the picture underneath?"""
+import numpy as np
+
+import pictures
+from lab import Ask, experiment, maker
+from small import GOOD, HARD, small
+
+STYLES = {"nothing": {}, "even, 0.3 wide": {"wide": .3}, "even, 0.45 wide": {"wide": .45}, "even, 0.6 wide": {"wide": .6},
+          "random, 0.45 wide": {"wide": .45, "order": "random"}, "random, half of them": {"wide": .45, "order": "random", "some": .5},
+          "only black, 0.45 wide": {"wide": .45, "order": "black"}, "only white, 0.45 wide": {"wide": .45, "order": "white"}}
+
+
+@maker
+def decoy(name, wide=0, order="even", some=1, markers=False, data=0):
+    """Squares `wide` points wide on the corners where four points meet; "even": black and white in turn, so they cancel out.
+    some: share of the corners. markers: clean small markers. data: how opaque the plain code lies under it."""
+    a = pictures.load(name)
+    out = small(name, which=None if markers else [], data=data)
+    if not wide:
+        return out
+    r, c = np.rint(a.v).astype(int), np.rint(a.u).astype(int)
+    here = a.data & (np.maximum(abs(a.v - r), abs(a.u - c)) < wide / 2)
+    rng = np.random.default_rng(5)
+    shape = (a.n + 1, a.n + 1)
+    white = {"even": np.indices(shape).sum(0) % 2 > 0, "random": rng.random(shape) < .5,
+             "black": np.zeros(shape, bool), "white": np.ones(shape, bool)}[order]
+    here[here] = (rng.random(shape) < some)[r[here], c[here]]
+    out[here] = np.where(white[r[here], c[here]], 255, 0)[:, None]
+    return out
+
+
+@experiment(order=.5, most=700)
+def decoys(lab):
+    jobs = [(n, m, s, k) for n in GOOD + HARD for m in (False, True) for s in STYLES for k in range(3)]
+    got = yield [Ask("decoy", {"name": n, "markers": m, **STYLES[s]}, pictures.TEXT, jitter=10 * lab.seed + k) for n, m, s, k in jobs]
+    for n in GOOD + HARD:
+        for m in (False, True):
+            lab.finding("decoys", f"{n}, small markers {'clean' if m else 'untouched'}: specks between the points, of 3 views read",
+                        {s: sum(bool(g.read) for (a, b, t, _), g in zip(jobs, got) if (a, b, t) == (n, m, s)) for s in STYLES})
+
+
+@experiment(order=.6, most=80)
+def harmless(lab):
+    """Do the specks disturb a code that reads anyway?"""
+    jobs = [(n, s) for n in ("sheep", "bolt", "ocean") for s in STYLES for _ in range(2)]
+    got = yield [Ask("decoy", {"name": n, "markers": True, "data": 1, **STYLES[s]}, pictures.TEXT, jitter=10 * lab.seed + i % 2) for i, (n, s) in enumerate(jobs)]
+    for n in ("sheep", "bolt", "ocean"):
+        lab.finding("harmless", f"{n} as a plain code: with specks, of 2 views read", {s: sum(bool(g.read) for j, g in zip(jobs, got) if j == (n, s)) for s in STYLES})
+
+
+@experiment(order=.4, most=150)
+def frame(lab):
+    """Plain data and clean small markers, and still not read: what else has to be clean?"""
+    import paste  # its maker
+    series = {"nothing else": {}, "corner markers": {"big": 1}, "lines": {"lines": True}, "outline": {"page": True}, "outline 4 wide": {"page": True, "quiet": 4},
+              "corners, lines": {"big": 1, "lines": True}, "corners, outline": {"big": 1, "page": True}, "lines, outline": {"lines": True, "page": True},
+              "all": {"big": 1, "lines": True, "page": True}, "all, outline 4 wide": {"big": 1, "lines": True, "page": True, "quiet": 4}}
+    names = ("ocean", "newspaper", "night")
+    jobs = [(n, s, k) for n in names for s in series for k in range(3)]
+    got = yield [Ask("pasted", {"name": n, "small": True, "data": 1, **series[s]}, pictures.TEXT, jitter=10 * lab.seed + k) for n, s, k in jobs]
+    for n in names:
+        lab.finding("frame", f"{n}: plain data, small markers and ... clean, of 3 views read", {s: sum(bool(g.read) for (a, b, _), g in zip(jobs, got) if (a, b) == (n, s)) for s in series})

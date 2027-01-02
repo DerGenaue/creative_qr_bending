@@ -14,9 +14,10 @@ STYLES = {"nothing": {}, "even, 0.3 wide": {"wide": .3}, "even, 0.45 wide": {"wi
 
 
 @maker
-def decoy(name, wide=0, order="even", some=1, markers=False, data=0, share=1, colours="pure", seed=5, tiles=None, area=None):
+def decoy(name, wide=0, order="even", some=1, markers=False, data=0, share=1, colours="pure", seed=5, tiles=None, area=None, single=None):
     """Squares `wide` points wide on the corners where four points meet; "even": black and white in turn, so they cancel out.
     some: share of the corners. share: how opaque the specks are. colours: "pure" or the picture's "own" light and dark. tiles: only in these of the 8 x 8 parts.
+    single: exactly these corners, as packed bits in hex (see singles.py).
     area: only where the picture is "empty" (one tone for 3 points all around) or "busy". markers: clean small markers. data: how opaque the plain code lies under it."""
     a = pictures.load(name)
     out = small(name, which=None if markers else [], data=data)
@@ -32,6 +33,8 @@ def decoy(name, wide=0, order="even", some=1, markers=False, data=0, share=1, co
     if tiles is not None:
         row, column = (np.arange(a.n + 1) * 8 // (a.n + 1) for _ in range(2))
         chosen &= np.isin(row[:, None] * 8 + column, tiles)
+    if single:
+        chosen = np.unpackbits(np.frombuffer(bytes.fromhex(single), np.uint8))[:chosen.size].reshape(shape) > 0
     if area:
         m = np.pad(np.array(a.m, bool), 1, mode="edge").astype(np.float32)  # the four points around every corner and 3 more
         dark = cv2.blur(m, (8, 8), borderType=cv2.BORDER_REPLICATE)[1:, 1:]

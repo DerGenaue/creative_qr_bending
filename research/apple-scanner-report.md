@@ -188,7 +188,7 @@ It isn't a general cure: a second code, even emptier, wasn't read with any numbe
 - **It doesn't have to be a QR code.** Noise does the same, if it is fine enough. What helps is irregular texture.
 - **It can be very faint:** for two artworks with a lot of white, 6% was enough, and ZXing still read them. With 10%, ZXing lost some.
 - **Darkening light areas is what works.** A veil that only lightens helped none.
-- **Three artworks resisted every decoy,** and only specks between the points made them read.
+- **Three artworks hardly reacted to any decoy.** All three read with specks between the points.
 - Not tested with simulated phone views yet.
 
 **Our reading of it:** the new scanner first judges whether this is a QR code and where, probably with a neural network, and is stricter there than in reading. Apple says itself that barcode detection has been [based on machine learning](https://developer.apple.com/videos/play/wwdc2022/10024/) since iOS 16. Whether it rejects the code or only fails to place the grid precisely, we can't tell from outside.

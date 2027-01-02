@@ -259,3 +259,70 @@ def closer(lab):
     got = yield [Ask("close", {"name": n, **CLOSE[s]}, pictures.TEXT, jitter=10 * lab.seed + k) for n, s, k in jobs]
     for n in NAMES:
         lab.finding("closer", f"{n}: with words in the white space, of 3 views read", {s: sum(pictures.TEXT in g.texts for (a, b, _), g in zip(jobs, got) if (a, b) == (n, s)) for s in CLOSE})
+
+
+# Fourth round. A faint fake over the whole picture helps. Because it looks like a QR code, or would any pattern do? And how faint may it be?
+
+def pattern(kind, n, seed=0):
+    """True = dark. "fake": a code with random data, "noise": without markers and lines, "markers": only the three corner markers, "chess", "stripes\""""
+    if kind in ("fake", "markers"):
+        dark = fake((n - 17) // 4, seed)
+        if kind == "markers":
+            keep = np.zeros((n, n), bool)
+            keep[:8, :8] = keep[:8, -8:] = keep[-8:, :8] = True
+            dark &= keep
+        return dark
+    r, c = np.indices((n, n))
+    return (r + c) % 2 == 0 if kind == "chess" else r % 2 == 0 if kind == "stripes" else np.random.default_rng(seed).random((n, n)) < .5
+
+
+@maker
+def veil(name, kind="fake", n=21, strength=.1, seed=0, only=""):
+    """only: "dark" the veil only darkens, "light" only lightens"""
+    a = pictures.load(name)
+    out = a.pic.astype(np.float32)
+    side, top, left = round(a.n * a.px), round(min(c[1] for c in a.corners)), round(min(c[0] for c in a.corners))
+    dark = cv2.resize(pattern(kind, n, seed).astype(np.uint8), (side, side), interpolation=cv2.INTER_NEAREST)[..., None] > 0
+    part = out[top:top + side, left:left + side]
+    dark = dark[:part.shape[0], :part.shape[1]]
+    new = part * (1 - strength) + np.where(dark, 0, 255) * strength
+    part[:] = np.where(dark, new, part) if only == "dark" else np.where(dark, part, new) if only == "light" else new
+    return np.round(out).astype(np.uint8)
+
+
+@maker
+def seats(name, kind="fake", wide=5, seed=0):
+    """a tiny picture on every small marker: fake = QR code, noise, ring = one clean small marker of the same size, grey"""
+    from small import spots
+    a = pictures.load(name)
+    out = a.pic.copy()
+    flip = cv2.getPerspectiveTransform(np.float32([[0, 0], [a.n, 0], [a.n, a.n], [0, a.n]]), np.float32(a.corners))
+    for i, (r, c) in enumerate(spots(a.n)):
+        x, y = cv2.perspectiveTransform(np.float32([[[c + .5, r + .5]]]), flip)[0, 0]
+        side = round(wide * a.px)
+        if kind == "grey":
+            m = np.indices((21, 21)).sum(0) % 2 == 0
+        elif kind == "ring":
+            d = np.maximum(*np.abs(np.indices((5, 5)) - 2))
+            m = (d == 0) | (d == 2)
+        else:
+            m = tiny(kind, i + 10 * seed)
+        draw(out, m, y - side / 2, x - side / 2, side, 1, 0 if kind == "ring" else 1)
+    return out
+
+
+V = lambda **k: ("veil", k)
+VEILS = {"nothing": V(strength=0), **{f"fake 21, {s:.0%}": V(strength=s) for s in (.02, .04, .06, .08, .1)},
+         "fake 21, 10%, other data": V(seed=1), "fake 21, 10%, third data": V(seed=2), "fake 21, 10%, only darker": V(only="dark"), "fake 21, 10%, only lighter": V(only="light"),
+         "noise 21, 10%": V(kind="noise"), "noise 21, 10%, other": V(kind="noise", seed=1), "only 3 markers, 10%": V(kind="markers"), "chessboard 21, 10%": V(kind="chess"), "stripes 21, 10%": V(kind="stripes"),
+         "fake 45, 5%": V(n=45, strength=.05), "noise 45, 10%": V(kind="noise", n=45), "noise 9, 10%": V(kind="noise", n=9), "noise 97, 10%": V(kind="noise", n=97), "chessboard 45, 10%": V(kind="chess", n=45),
+         "seats: fake": ("seats", {}), "seats: other fakes": ("seats", {"seed": 1}), "seats: noise": ("seats", {"kind": "noise"}), "seats: fine chessboard": ("seats", {"kind": "grey"}), "seats: clean small marker": ("seats", {"kind": "ring"}),
+         "seats: fake, 4 wide": ("seats", {"wide": 4}), "seats: fake, 6 wide": ("seats", {"wide": 6})}
+
+
+@experiment(order=.7, most=900)
+def veils(lab):
+    jobs = [(n, s, k) for k in range(3) for n in NAMES for s in VEILS]
+    got = yield [Ask(VEILS[s][0], {"name": n, **VEILS[s][1]}, pictures.TEXT, jitter=10 * lab.seed + k) for n, s, k in jobs]
+    for n in NAMES:
+        lab.finding("veils", f"{n}: under faint patterns, of 3 views read", {s: sum(pictures.TEXT in g.texts for (a, b, _), g in zip(jobs, got) if (a, b) == (n, s)) for s in VEILS})

@@ -152,3 +152,43 @@ def lures(lab):
     got = yield [Ask("lure", {"name": n, **LURES[s]}, pictures.TEXT, jitter=10 * lab.seed + k) for n, s, k in jobs]
     for n in NAMES:
         lab.finding("lures", f"{n}: with other decoys, of 3 views read", {s: sum(pictures.TEXT in g.texts for (a, b, _), g in zip(jobs, got) if (a, b) == (n, s)) for s in LURES})
+
+
+# Third round, Daniel's idea as well: just write "QR code" next to it. BANANA shows whether the meaning matters.
+
+@maker
+def label(name, text="", where="below", tall=6, dark=False, frame=False):
+    """text next to the artwork on a white (or dark) page, capital letters `tall` points high. frame: a thick rounded frame around both."""
+    a = pictures.load(name)
+    edge, ink, paper = round(20 * a.px), (255,) * 3 if dark else (0,) * 3, (25,) * 3 if dark else (255,) * 3
+    out = cv2.copyMakeBorder(a.pic, edge, edge, edge, edge, cv2.BORDER_CONSTANT, value=paper)
+    h, w = out.shape[:2]
+    if text:
+        font, one = cv2.FONT_HERSHEY_DUPLEX, 22  # capitals are about 22 pixels high at scale 1
+        size = min(tall * a.px / one, .92 * w / cv2.getTextSize(text, font, 1, 2)[0][0])
+        thick = max(1, round(size * 2.5))
+        (wide, high), _ = cv2.getTextSize(text, font, size, thick)
+        for side in ("below", "above") if where == "both" else (where,):
+            y = (h - edge // 2 if side == "below" else edge // 2) + high // 2
+            if side == "on it":
+                y = h // 2 + high // 2
+                cv2.rectangle(out, ((w - wide) // 2 - high // 2, y - high * 3 // 2), ((w + wide) // 2 + high // 2, y + high // 2), paper, -1)
+            cv2.putText(out, text, ((w - wide) // 2, y), font, size, ink, thick, cv2.LINE_AA)
+    if frame:
+        cv2.rectangle(out, (round(a.px * 2),) * 2, (w - round(a.px * 2), h - round(a.px * 2)), ink, round(a.px * 1.5))
+    return out
+
+
+LABELS = {"page, no text": {}, "QR CODE below": {"text": "QR CODE"}, "QR CODE above": {"text": "QR CODE", "where": "above"}, "QR CODE above and below": {"text": "QR CODE", "where": "both"},
+          "QR CODE, large": {"text": "QR CODE", "tall": 12}, "QR CODE, small": {"text": "QR CODE", "tall": 3}, "QR CODE on it": {"text": "QR CODE", "where": "on it", "tall": 4},
+          "SCAN ME below": {"text": "SCAN ME"}, "SCAN ME in a frame": {"text": "SCAN ME", "frame": True}, "only the frame": {"frame": True},
+          "This is a QR code. Please scan it.": {"text": "This is a QR code. Please scan it."}, "the web address": {"text": "https://depotcharge.com", "tall": 4},
+          "QR CODE, dark page": {"text": "QR CODE", "dark": True}, "dark page, no text": {"dark": True}, "BANANA below": {"text": "BANANA"}, "NOT A QR CODE": {"text": "NOT A QR CODE"}}
+
+
+@experiment(order=.5, most=600)
+def labels(lab):
+    jobs = [(n, s, k) for n in NAMES for s in LABELS for k in range(3)]
+    got = yield [Ask("label", {"name": n, **LABELS[s]}, pictures.TEXT, jitter=10 * lab.seed + k) for n, s, k in jobs]
+    for n in NAMES:
+        lab.finding("labels", f"{n}: with words next to it, of 3 views read", {s: sum(pictures.TEXT in g.texts for (a, b, _), g in zip(jobs, got) if (a, b) == (n, s)) for s in LABELS})

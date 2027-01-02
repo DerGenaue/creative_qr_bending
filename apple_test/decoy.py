@@ -2,6 +2,7 @@
 Does Apple find the artworks then, and still read the picture underneath?"""
 import numpy as np
 
+import paste  # noqa: F401, its maker
 import pictures
 from lab import Ask, experiment, maker
 from small import GOOD, HARD, small
@@ -52,7 +53,6 @@ def harmless(lab):
 @experiment(order=.4, most=150)
 def frame(lab):
     """Plain data and clean small markers, and still not read: what else has to be clean?"""
-    import paste  # its maker
     series = {"nothing else": {}, "corner markers": {"big": 1}, "lines": {"lines": True}, "outline": {"page": True}, "outline 4 wide": {"page": True, "quiet": 4},
               "corners, lines": {"big": 1, "lines": True}, "corners, outline": {"big": 1, "page": True}, "lines, outline": {"lines": True, "page": True},
               "all": {"big": 1, "lines": True, "page": True}, "all, outline 4 wide": {"big": 1, "lines": True, "page": True, "quiet": 4}}

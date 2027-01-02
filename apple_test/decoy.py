@@ -1,5 +1,6 @@
 """Daniel's idea: black and white specks that look like a QR code from afar, but lie where nothing is read, between the points.
 Does Apple find the artworks then, and still read the picture underneath?"""
+import cv2
 import numpy as np
 
 import paste  # noqa: F401, its maker
@@ -13,9 +14,10 @@ STYLES = {"nothing": {}, "even, 0.3 wide": {"wide": .3}, "even, 0.45 wide": {"wi
 
 
 @maker
-def decoy(name, wide=0, order="even", some=1, markers=False, data=0, share=1, colours="pure", seed=5):
+def decoy(name, wide=0, order="even", some=1, markers=False, data=0, share=1, colours="pure", seed=5, tiles=None, area=None):
     """Squares `wide` points wide on the corners where four points meet; "even": black and white in turn, so they cancel out.
-    some: share of the corners. share: how opaque the specks are. colours: "pure" or the picture's "own" light and dark. markers: clean small markers. data: how opaque the plain code lies under it."""
+    some: share of the corners. share: how opaque the specks are. colours: "pure" or the picture's "own" light and dark. tiles: only in these of the 8 x 8 parts.
+    area: only where the picture is "empty" (one tone for 3 points all around) or "busy". markers: clean small markers. data: how opaque the plain code lies under it."""
     a = pictures.load(name)
     out = small(name, which=None if markers else [], data=data)
     if not wide:
@@ -26,7 +28,16 @@ def decoy(name, wide=0, order="even", some=1, markers=False, data=0, share=1, co
     shape = (a.n + 1, a.n + 1)
     white = {"even": np.indices(shape).sum(0) % 2 > 0, "random": rng.random(shape) < .5,
              "black": np.zeros(shape, bool), "white": np.ones(shape, bool)}[order]
-    here[here] = (rng.random(shape) < some)[r[here], c[here]]
+    chosen = rng.random(shape) < some
+    if tiles is not None:
+        row, column = (np.arange(a.n + 1) * 8 // (a.n + 1) for _ in range(2))
+        chosen &= np.isin(row[:, None] * 8 + column, tiles)
+    if area:
+        m = np.pad(np.array(a.m, bool), 1, mode="edge").astype(np.float32)  # the four points around every corner and 3 more
+        dark = cv2.blur(m, (8, 8), borderType=cv2.BORDER_REPLICATE)[1:, 1:]
+        empty = cv2.dilate(((dark < .001) | (dark > .999)).astype(np.uint8), np.ones((7, 7), np.uint8)) > 0
+        chosen &= empty if area == "empty" else ~empty
+    here[here] = chosen[r[here], c[here]]
     light = white[r[here], c[here]][:, None]
     new = np.where(light, 255., 0.) if colours == "pure" else np.where(light, a.own[False][here], a.own[True][here])
     out[here] = ((1 - share) * out[here] + share * new).clip(0, 255) + .5

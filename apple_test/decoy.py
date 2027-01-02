@@ -13,21 +13,23 @@ STYLES = {"nothing": {}, "even, 0.3 wide": {"wide": .3}, "even, 0.45 wide": {"wi
 
 
 @maker
-def decoy(name, wide=0, order="even", some=1, markers=False, data=0):
+def decoy(name, wide=0, order="even", some=1, markers=False, data=0, share=1, colours="pure", seed=5):
     """Squares `wide` points wide on the corners where four points meet; "even": black and white in turn, so they cancel out.
-    some: share of the corners. markers: clean small markers. data: how opaque the plain code lies under it."""
+    some: share of the corners. share: how opaque the specks are. colours: "pure" or the picture's "own" light and dark. markers: clean small markers. data: how opaque the plain code lies under it."""
     a = pictures.load(name)
     out = small(name, which=None if markers else [], data=data)
     if not wide:
         return out
     r, c = np.rint(a.v).astype(int), np.rint(a.u).astype(int)
     here = a.data & (np.maximum(abs(a.v - r), abs(a.u - c)) < wide / 2)
-    rng = np.random.default_rng(5)
+    rng = np.random.default_rng(seed)
     shape = (a.n + 1, a.n + 1)
     white = {"even": np.indices(shape).sum(0) % 2 > 0, "random": rng.random(shape) < .5,
              "black": np.zeros(shape, bool), "white": np.ones(shape, bool)}[order]
     here[here] = (rng.random(shape) < some)[r[here], c[here]]
-    out[here] = np.where(white[r[here], c[here]], 255, 0)[:, None]
+    light = white[r[here], c[here]][:, None]
+    new = np.where(light, 255., 0.) if colours == "pure" else np.where(light, a.own[False][here], a.own[True][here])
+    out[here] = ((1 - share) * out[here] + share * new).clip(0, 255) + .5
     return out
 
 

@@ -226,7 +226,7 @@ def main():
         except Exception:  # the other files still run
             lab.write(kind="bug", experiment=file, error=traceback.format_exc()[-1500:])
     lab.draw_with(["limits", *args.files.split(",")], min(3, os.cpu_count()))
-    if args.only and args.detector:
+    if args.only and args.detector != "apple":
         lab.start_queue()
         lab.use([(Detector(args.detector), Detector(args.old) if args.old else None) for _ in range(args.workers or 3)])
     else:

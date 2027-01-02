@@ -192,3 +192,70 @@ def labels(lab):
     got = yield [Ask("label", {"name": n, **LABELS[s]}, pictures.TEXT, jitter=10 * lab.seed + k) for n, s, k in jobs]
     for n in NAMES:
         lab.finding("labels", f"{n}: with words next to it, of 3 views read", {s: sum(pictures.TEXT in g.texts for (a, b, _), g in zip(jobs, got) if (a, b) == (n, s)) for s in LABELS})
+
+
+@maker
+def close(name, text="QR CODE", sides=("below",), tall=2.5, gap=.5, calm=False):
+    """text in the white border, `gap` points from the code's edge. calm: in the picture's largest one-tone area instead."""
+    a = pictures.load(name)
+    edge = round(8 * a.px)
+    out = cv2.copyMakeBorder(a.pic, edge, edge, edge, edge, cv2.BORDER_CONSTANT, value=(255, 255, 255))
+    font, x0, y0 = cv2.FONT_HERSHEY_DUPLEX, min(c[0] for c in a.corners) + edge, min(c[1] for c in a.corners) + edge
+    side = a.n * a.px
+
+    def word(room, ink):
+        size = min(tall * a.px / 22, room / cv2.getTextSize(text, font, 1, 2)[0][0])
+        thick = max(1, round(size * 2.5))
+        (wide, high), low = cv2.getTextSize(text, font, size, thick)
+        mask = np.zeros((high + 2 * thick, wide + 2 * thick), np.uint8)  # no letters below the line in capitals
+        cv2.putText(mask, text, (thick, high + thick), font, size, 255, thick, cv2.LINE_AA)
+        return mask
+
+    def put(mask, y, x, ink):
+        y, x = round(y), round(x)
+        part = out[y:y + mask.shape[0], x:x + mask.shape[1]]
+        m = mask[:part.shape[0], :part.shape[1], None] / 255.
+        part[:] = np.round(part * (1 - m) + ink * m).astype(np.uint8)
+
+    if calm:
+        grey = cv2.cvtColor(out, cv2.COLOR_BGR2GRAY).astype(np.float32)
+        best = None
+        for wide in range(40, 8, -2):  # the widest place, 3.5 times as wide as high, with hardly any change
+            w, h = round(wide * a.px), round(wide * a.px / 5)
+            mean = cv2.boxFilter(grey, -1, (w, h), anchor=(0, 0)); dev = cv2.boxFilter(grey ** 2, -1, (w, h), anchor=(0, 0)) - mean ** 2
+            inside = dev[round(y0 + 8 * a.px):round(y0 + side - h - 8 * a.px), round(x0 + 2 * a.px):round(x0 + side - w - 2 * a.px)]
+            if inside.size and inside.min() < 150:
+                y, x = np.unravel_index(inside.argmin(), inside.shape)
+                best = y + round(y0 + 8 * a.px), x + round(x0 + 2 * a.px), w, h
+                break
+        if best:
+            y, x, w, h = best
+            ink = 0 if grey[y:y + h, x:x + w].mean() > 128 else 255
+            mask = word(w * .95, ink)
+            put(mask, y + (h - mask.shape[0]) / 2, x + (w - mask.shape[1]) / 2, ink)
+        return out
+    for s in sides:
+        mask = word(side, 0)
+        if s in ("left", "right"):
+            mask = np.rot90(mask, 1 if s == "left" else 3)
+        h, w = mask.shape
+        y = {"below": y0 + side + gap * a.px, "above": y0 - gap * a.px - h}.get(s, y0 + (side - h) / 2)
+        x = {"left": x0 - gap * a.px - w, "right": x0 + side + gap * a.px}.get(s, x0 + (side - w) / 2)
+        put(mask, y, x, 0)
+    return out
+
+
+ROUND = ("above", "right", "below", "left")
+CLOSE = {"no text": {"sides": ()}, "QR CODE in the border, below": {}, "QR CODE in the border, above": {"sides": ("above",)}, "QR CODE in the border, all around": {"sides": ROUND},
+         "QR CODE touching the code": {"gap": 0}, "QR CODE touching, all around": {"gap": 0, "sides": ROUND}, "large, touching": {"gap": 0, "tall": 6},
+         "a whole line of it, all around": {"text": "QR CODE QR CODE QR CODE QR CODE", "sides": ROUND, "gap": .3}, "SCAN ME, all around": {"text": "SCAN ME", "sides": ROUND},
+         "QR CODE in the empty area": {"calm": True}, "the same, large": {"calm": True, "tall": 5}, "BANANA in the border, all around": {"text": "BANANA", "sides": ROUND},
+         "BANANA in the empty area": {"text": "BANANA", "calm": True}}
+
+
+@experiment(order=.6, most=500)
+def closer(lab):
+    jobs = [(n, s, k) for n in NAMES for s in CLOSE for k in range(3)]
+    got = yield [Ask("close", {"name": n, **CLOSE[s]}, pictures.TEXT, jitter=10 * lab.seed + k) for n, s, k in jobs]
+    for n in NAMES:
+        lab.finding("closer", f"{n}: with words in the white space, of 3 views read", {s: sum(pictures.TEXT in g.texts for (a, b, _), g in zip(jobs, got) if (a, b) == (n, s)) for s in CLOSE})

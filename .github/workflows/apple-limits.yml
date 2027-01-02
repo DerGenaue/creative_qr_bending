@@ -1,6 +1,6 @@
 # How far can a QR code be bent until Apple's detector gives up? See apple_test/limits.py.
 # The main findings are in the run's annotations, everything else in its artifacts.
-# This run: the general limits and the reading rule (apple_test/general.py), one job for each of Apple's detectors.
+# This run: the artworks as test cases (apple_test/gallery.py), one job for each of Apple's detectors. Before: general.
 # Stops by itself after all questions, or after 20 minutes. Each job is useful alone.
 name: Apple limits
 on:
@@ -49,7 +49,7 @@ jobs:
       - name: Experiments
         timeout-minutes: 20
         run: |
-          python apple_test/limits.py results --version ${{ matrix.version }} --files general --only "$GENERAL" --start "$JOB_START" --end 1120 \
+          python apple_test/limits.py results --version ${{ matrix.version }} --files gallery --only untouched,raw_codes,frame,decoys,patches,clean_markers,which_one,how_good,bold,phones,detail_steps,moving_phone --start "$JOB_START" --end 1120 \
             --seed ${{ matrix.seed }} --first-extra ${{ matrix.extra }} --mac ${{ matrix.job }} 2>&1 | tee results/output.txt
       - name: Report
         if: always()

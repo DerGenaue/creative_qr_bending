@@ -326,3 +326,52 @@ def veils(lab):
     got = yield [Ask(VEILS[s][0], {"name": n, **VEILS[s][1]}, pictures.TEXT, jitter=10 * lab.seed + k) for n, s, k in jobs]
     for n in NAMES:
         lab.finding("veils", f"{n}: under faint patterns, of 3 views read", {s: sum(pictures.TEXT in g.texts for (a, b, _), g in zip(jobs, got) if (a, b) == (n, s)) for s in VEILS})
+
+
+# Fifth round, Daniel's question: does the veil need a pattern, or is it enough to darken the code evenly?
+
+@maker
+def shade(name, strength=.1, where="code", noise=0., n=45, seed=0, to=0):
+    """Mixes in black evenly, or the grey level `to`. where: "code" = the whole code, its border stays white, "data" = without the corner markers, "light" = only its light areas, "page" = everything.
+    "calm" = only where nothing happens within 2 points. noise: how opaque a darkening noise of n points across is, on top."""
+    a = pictures.load(name)
+    out = a.pic.astype(np.float32)
+    h, w = out.shape[:2]
+    top, left, side = min(c[1] for c in a.corners), min(c[0] for c in a.corners), a.n * a.px
+    r, c = np.indices((h, w))
+    r, c = (r - top) / a.px, (c - left) / a.px  # in points
+    inside = (r >= 0) & (c >= 0) & (r < a.n) & (c < a.n)
+    place = np.ones((h, w), bool) if where == "page" else inside
+    if where == "data":
+        place = inside & ~((r < 8) & (c < 8)) & ~((r < 8) & (c >= a.n - 8)) & ~((r >= a.n - 8) & (c < 8))
+    if where == "light":
+        place = inside & (cv2.cvtColor(a.pic, cv2.COLOR_BGR2GRAY) > 150)
+    if where == "calm":
+        grey, k = cv2.cvtColor(a.pic, cv2.COLOR_BGR2GRAY), np.ones((round(4 * a.px),) * 2, np.uint8)
+        flat = (cv2.dilate(grey, k).astype(int) - cv2.erode(grey, k) < 40).astype(np.uint8)
+        place = inside & (cv2.dilate(flat, np.ones((round(2 * a.px),) * 2, np.uint8)) > 0)
+    much = np.where(place, strength, 0.)
+    out = out * (1 - much[..., None]) + to * much[..., None]
+    much = np.zeros((h, w))
+    if noise:
+        dark = np.random.default_rng(seed).random((n, n)) < .5
+        y, x = np.clip((r / a.n * n).astype(int), 0, n - 1), np.clip((c / a.n * n).astype(int), 0, n - 1)
+        much = np.where(inside & dark[y, x], noise, 0)
+    return np.round(out * (1 - much[..., None])).astype(np.uint8)
+
+
+SHADES = {"nothing": {"strength": 0}, **{f"evenly, {s:.0%}": {"strength": s} for s in (.05, .1, .15, .2, .3, .4, .6)},
+          **{f"only the data, {s:.0%}": {"strength": s, "where": "data"} for s in (.1, .2, .4)}, **{f"only light areas, {s:.0%}": {"strength": s, "where": "light"} for s in (.1, .2, .4)},
+          **{f"to the middle, {s:.0%}": {"strength": s, "to": 128} for s in (.1, .2, .35, .5, .7)}, "the page too, to the middle, 50%": {"strength": .5, "to": 128, "where": "page"},
+          **{f"empty areas to the middle, {s:.0%}": {"strength": s, "to": 128, "where": "calm"} for s in (.1, .2, .4, .7)}, **{f"light areas to the middle, {s:.0%}": {"strength": s, "to": 128, "where": "light"} for s in (.2, .4)},
+          "the page as well, 10%": {"where": "page"}, "the page as well, 30%": {"where": "page", "strength": .3},
+          **{f"only noise, {s:.0%}": {"strength": 0, "noise": s} for s in (.04, .06, .08, .1, .15)}, "evenly 10% and noise 6%": {"noise": .06}, "evenly 20% and noise 6%": {"strength": .2, "noise": .06},
+          "other noise, 8%": {"strength": 0, "noise": .08, "seed": 1}, "noise 69, 8%": {"strength": 0, "noise": .08, "n": 69}, "noise 33, 8%": {"strength": 0, "noise": .08, "n": 33}}
+
+
+@experiment(order=.8, most=1100)
+def shades(lab):
+    jobs = [(n, s, k) for k in range(3) for n in NAMES for s in SHADES]
+    got = yield [Ask("shade", {"name": n, **SHADES[s]}, pictures.TEXT, jitter=10 * lab.seed + k) for n, s, k in jobs]
+    for n in NAMES:
+        lab.finding("shades", f"{n}: darkened, of 3 views read", {s: sum(pictures.TEXT in g.texts for (a, b, _), g in zip(jobs, got) if (a, b) == (n, s)) for s in SHADES})

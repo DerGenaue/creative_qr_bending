@@ -1,12 +1,13 @@
 # How far can a QR code be bent until Apple's detector gives up? See apple_test/limits.py.
 # The main findings are in the run's annotations, everything else in its artifacts.
-# This run: the exact rule by which a point is read (apple_test/rule.py). Before: parts,detail. For the limits, leave out --files.
+# This run: the exact rule by which a point is read (apple_test/rule.py) and when a code gets lost (apple_test/lose.py). Before: parts,detail. For the limits, leave out --files.
 # Stops by itself after all questions, or after 20 minutes. Each job is useful alone.
 name: Apple limits
 on:
   push:
     branches: [apple_limits]
   workflow_dispatch:
+concurrency: {group: apple-limits, cancel-in-progress: true}  # a new question replaces waiting jobs
 permissions:
   contents: read
 jobs:
@@ -17,7 +18,9 @@ jobs:
         include:
           # extra: the extra question this job starts with, see apple_test/lab.py
           - {job: macos-26-a, mac: macos-26, seed: 1, extra: 9}
-          - {job: macos-26-b, mac: macos-26, seed: 3, extra: 11}
+          - {job: macos-26-b, mac: macos-26, seed: 3, extra: 9}
+          - {job: macos-26-c, mac: macos-26, seed: 4, extra: 9}
+          - {job: macos-15, mac: macos-15, seed: 5, extra: 9}
     name: ${{ matrix.job }}
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 30
@@ -42,7 +45,7 @@ jobs:
       - name: Experiments
         timeout-minutes: 20
         run: |
-          python apple_test/limits.py results --files rule --start "$JOB_START" --end 1120 \
+          python apple_test/limits.py results --files lose --start "$JOB_START" --end 1120 \
             --seed ${{ matrix.seed }} --first-extra ${{ matrix.extra }} --mac ${{ matrix.job }} 2>&1 | tee results/output.txt
       - name: Report
         if: always()

@@ -1,6 +1,6 @@
 # How far can a QR code be bent until Apple's detector gives up? See apple_test/limits.py.
 # The main findings are in the run's annotations, everything else in its artifacts.
-# This run: the artworks as test cases (apple_test/gallery.py), one job for each of Apple's detectors. Before: general.
+# This run: does a tiny QR code on or next to an artwork make Apple look? (apple_test/sticker.py)
 # Stops by itself after all questions, or after 20 minutes. Each job is useful alone.
 name: Apple limits
 on:
@@ -18,11 +18,8 @@ jobs:
       matrix:
         include:
           # extra: the extra question this job starts with, see apple_test/lab.py
-          - {job: r4, mac: macos-26, seed: 1, extra: 9, version: apple-r4}
-          - {job: r3, mac: macos-26, seed: 1, extra: 9, version: apple-r3}
-          - {job: r2, mac: macos-26, seed: 1, extra: 9, version: apple-r2}
-          - {job: r1, mac: macos-26, seed: 1, extra: 9, version: apple-r1}
-          - {job: ci, mac: macos-26, seed: 1, extra: 9, version: apple-ci}
+          - {job: a, mac: macos-26, seed: 1, extra: 9, version: apple-r4}
+          - {job: b, mac: macos-26, seed: 2, extra: 9, version: apple-r4}
     name: ${{ matrix.job }}
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 30
@@ -49,7 +46,7 @@ jobs:
       - name: Experiments
         timeout-minutes: 20
         run: |
-          python apple_test/limits.py results --version ${{ matrix.version }} --files gallery --only untouched,raw_codes,frame,decoys,patches,clean_markers,which_one,how_good,bold,phones,detail_steps,moving_phone --start "$JOB_START" --end 1120 \
+          python apple_test/limits.py results --version ${{ matrix.version }} --files sticker --only stickers --start "$JOB_START" --end 1120 \
             --seed ${{ matrix.seed }} --first-extra ${{ matrix.extra }} --mac ${{ matrix.job }} 2>&1 | tee results/output.txt
       - name: Report
         if: always()

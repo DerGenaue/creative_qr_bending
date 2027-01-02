@@ -46,7 +46,7 @@ jobs:
       - name: Experiments
         timeout-minutes: 20
         run: |
-          python apple_test/limits.py results --version ${{ matrix.version }} --files sticker --only stickers --start "$JOB_START" --end 1120 \
+          python apple_test/limits.py results --version ${{ matrix.version }} --files sticker --only lures --start "$JOB_START" --end 1120 \
             --seed ${{ matrix.seed }} --first-extra ${{ matrix.extra }} --mac ${{ matrix.job }} 2>&1 | tee results/output.txt
       - name: Report
         if: always()

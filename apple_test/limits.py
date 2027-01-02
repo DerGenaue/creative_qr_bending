@@ -124,14 +124,15 @@ def choose_detectors(args, lab):
         binary = args.builds / build
         if not binary.exists():
             continue
-        for name in ("apple-r4", "apple-r1"):  # a broken r4 still leaves something to learn
+        for name in [args.version] if args.version else ["apple-r4", "apple-r1"]:  # a broken r4 still leaves something to learn
             detector = Detector(name, [str(binary)])
             got = lab.look(Ask("control_code", {}, TEXT, {"fresh": True}), detector, name="first question")
             lab.write(kind="machine", build=build, detector=name, works=got.read, hello=detector.hello)
             detector.close()
             if got.read:
-                devices = {"cpu": [str(binary), "cpu"], "gpu": [str(binary), "gpu"]} if build != "basic" else {"normal": [str(binary)]}
-                return name, "apple-r1" if name == "apple-r4" else None, devices, [str(binary)]
+                both = build != "basic" and name in ("apple-r3", "apple-r4")  # the others have no choice
+                devices = {"cpu": [str(binary), "cpu"], "gpu": [str(binary), "gpu"]} if both else {"normal": [str(binary)]}
+                return name, args.beside or ("apple-r1" if name == "apple-r4" and not args.version else None), devices, [str(binary)]
     raise SystemExit("none of Apple's detectors works here")
 
 
@@ -211,6 +212,8 @@ def main():
     parser.add_argument("--seconds", type=float, help="the same, counted from now")
     parser.add_argument("--files", default=",".join(FILES), help="files with experiments")
     parser.add_argument("--only", help="names of experiments; with --detector also skips the controls")
+    parser.add_argument("--version", choices=APPLE, help="which of Apple's detectors is asked; default: the newest, with the oldest beside it")
+    parser.add_argument("--beside", choices=APPLE, help="a second one that gets the same pictures")
     parser.add_argument("--mac", default=platform.node())
     args = parser.parse_args()
     cv2.setNumThreads(1)
